@@ -112,10 +112,10 @@
           <input id="pers" type="number" inputmode="numeric" min="0" max="30" step="1" autocomplete="off">
         </div>
         <p class="hint"><span lang="ro">Numărul îl găsiți pe factura IMGFL, coloana „Consum”, la „Lift” și „Transportare deșeuri”. Cifra nu se salvează și nu se trimite nicăieri. Cine este scutit de plata ascensorului stabilește Guvernul (Hotărârea nr. 281/2024, pct. 88–89), nu asociația; scutirea o aplică cel care emite factura.</span><span lang="ru">Это число указано в счёте IMGFL, в колонке «Consum», в строках «Lift» и «Transportare deșeuri». Оно нигде не сохраняется и никуда не отправляется. Кто освобождён от оплаты лифта, определяет Правительство (Постановление № 281/2024, п. 88–89), а не ассоциация; освобождение применяет тот, кто выставляет счёт.</span></p>
-        <p class="hint"><span lang="ro">Suma se calculează după suprafața din registrul cadastral și după bugetul 2026 propus Adunării Generale din 29 octombrie 2026; hotărârea se anunță pe canalul Viber „Anunțuri APC Deleanu 3”.</span><span lang="ru">Сумма рассчитывается по площади из кадастрового реестра и по бюджету 2026, вынесенному на Общее собрание 29 октября 2026; решение будет объявлено в Viber-канале «Anunțuri APC Deleanu 3».</span></p>
+        <p class="hint"><span lang="ro">Suma se calculează după suprafața din registrul cadastral și după bugetul propus pentru anul 2026.</span><span lang="ru">Сумма рассчитывается по площади из кадастрового реестра и по бюджету, предложенному на 2026 год.</span></p>
         <div class="result" id="dues-out" aria-live="polite">
-          <p lang="ro">Cotizația din bugetul 2026 propus Adunării Generale din 29 octombrie 2026 este de 3,70 lei pe m² pe lună: 2,70 lei asociației și 1,00 lei către IMGFL. La ea se adaugă ascensorul și deșeurile, care se plătesc pe persoană. Introduceți numărul apartamentului ca să vedeți suma exactă.</p>
-          <p lang="ru">Взнос по бюджету 2026, вынесенному на Общее собрание 29 октября 2026, — 3,70 лей за м² в месяц: 2,70 лей ассоциации и 1,00 лей IMGFL. К нему добавляются лифт и вывоз отходов, которые оплачиваются за каждого человека. Введите номер квартиры, чтобы увидеть точную сумму.</p>
+          <p lang="ro">Cotizația din bugetul propus pentru anul 2026 este de 3,70 lei pe m² pe lună: 2,70 lei asociației și 1,00 lei către IMGFL. La ea se adaugă ascensorul și deșeurile, care se plătesc pe persoană. Introduceți numărul apartamentului ca să vedeți suma exactă.</p>
+          <p lang="ru">Взнос по бюджету, предложенному на 2026 год, — 3,70 лей за м² в месяц: 2,70 лей ассоциации и 1,00 лей IMGFL. К нему добавляются лифт и вывоз отходов, которые оплачиваются за каждого человека. Введите номер квартиры, чтобы увидеть точную сумму.</p>
         </div>
         <details class="alt">
           <summary><span lang="ro">Calculați după suprafață (m²)</span><span lang="ru">Рассчитать по площади (м²)</span></summary>
@@ -310,6 +310,28 @@
   <section id="intrebari" class="faq">
     <h2 lang="ro">Întrebări frecvente</h2>
     <h2 lang="ru">Частые вопросы</h2>
+    <!-- întrebările despre buletinul de vot: ascunse până la următorul vot prin buletine; pentru a le arăta, scoateți „hidden” -->
+    <details class="vote-faq" hidden>
+      <summary><span lang="ro">Ce se întâmplă dacă nu votez?</span><span lang="ru">Что будет, если я не проголосую?</span><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-chevron-right"/></svg></summary>
+      <div>
+        <p lang="ro">Hotărârile trec doar dacă votează „Pro” mai mult de jumătate din toți proprietarii, adică cel puțin 112 din 222 de apartamente. Un buletin nepredat nu se numără la „Pro”, așa că fiecare vot lipsă face mai greu de adoptat bugetul și celelalte hotărâri. Un rând nemarcat pe buletin se consideră vot „contra”.</p>
+        <p lang="ru">Решения принимаются, только если «за» проголосует больше половины всех собственников — не менее 112 из 222 квартир. Несданный бюллетень не засчитывается как «за», поэтому каждый недостающий голос мешает принять бюджет и другие решения. Строка без отметки в бюллетене считается голосом «против».</p>
+      </div>
+    </details>
+    <details class="vote-faq" hidden>
+      <summary><span lang="ro">Nu am buletinul de vot. Ce fac?</span><span lang="ru">У меня нет бюллетеня. Что делать?</span><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-chevron-right"/></svg></summary>
+      <div>
+        <p lang="ro">Buletinul și anexele sunt afișate pe panoul informativ de la etajul 1 al fiecărei scări și în comunitatea Viber a asociației. Scrieți-ne la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a> sau în comunitate și vă ajutăm să-l primiți.</p>
+        <p lang="ru">Бюллетень и приложения висят на информационном стенде на 1-м этаже каждого подъезда и опубликованы в Viber-сообществе ассоциации. Напишите нам на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a> или в сообщество — поможем его получить.</p>
+      </div>
+    </details>
+    <details class="vote-faq" hidden>
+      <summary><span lang="ro">Pot vota în locul proprietarului?</span><span lang="ru">Можно ли проголосовать вместо собственника?</span><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-chevron-right"/></svg></summary>
+      <div>
+        <p lang="ro">Da, dacă anexați la buletin împuternicirea scrisă a proprietarului. O rudă de gradul I poate vota fără împuternicire. Coproprietarii aceluiași apartament completează un singur buletin.</p>
+        <p lang="ru">Да, если приложить к бюллетеню письменную доверенность собственника. Родственник первой степени может голосовать без доверенности. Совладельцы одной квартиры заполняют один бюллетень.</p>
+      </div>
+    </details>
     <details>
       <summary><span lang="ro">Ce este IMGFL?</span><span lang="ru">Что такое IMGFL?</span><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-chevron-right"/></svg></summary>
       <div>
@@ -506,7 +528,7 @@
     }
     drawFacade(); facadeLabel();
     if (area === null) {
-      out.appendChild(line('', t('Cotizația din bugetul 2026 propus Adunării Generale din 29 octombrie 2026 este de 3,70 lei pe m² pe lună: 2,70 lei asociației și 1,00 lei către IMGFL. La ea se adaugă ascensorul și deșeurile, care se plătesc pe persoană. Introduceți numărul apartamentului ca să vedeți suma exactă.', 'Взнос по бюджету 2026, вынесенному на Общее собрание 29 октября 2026, — 3,70 лей за м² в месяц: 2,70 лей ассоциации и 1,00 лей IMGFL. К нему добавляются лифт и вывоз отходов, которые оплачиваются за каждого человека. Введите номер квартиры, чтобы увидеть точную сумму.')));
+      out.appendChild(line('', t('Cotizația din bugetul propus pentru anul 2026 este de 3,70 lei pe m² pe lună: 2,70 lei asociației și 1,00 lei către IMGFL. La ea se adaugă ascensorul și deșeurile, care se plătesc pe persoană. Introduceți numărul apartamentului ca să vedeți suma exactă.', 'Взнос по бюджету, предложенному на 2026 год, — 3,70 лей за м² в месяц: 2,70 лей ассоциации и 1,00 лей IMGFL. К нему добавляются лифт и вывоз отходов, которые оплачиваются за каждого человека. Введите номер квартиры, чтобы увидеть точную сумму.')));
       money(0); return;
     }
     var apc = r2(area * RATE), im = r2(area * IMGFL), byArea = r2(apc + im);
