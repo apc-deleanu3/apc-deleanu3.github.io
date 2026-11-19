@@ -24,26 +24,26 @@ description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 
 - **Regula:** o hotărâre este adoptată dacă au votat „pentru” mai mult de jumătate din toți proprietarii, adică **cel puțin 112** (art. 37 alin. (1) și (3) din Legea nr. 187/2022). Pentru acordarea dreptului de folosință asupra părților comune sunt necesare **cel puțin 2/3, adică 148** (art. 37 alin. (2) lit. e)).
 </div>
 
-> Versiune publică, fără date personale: numai totalurile. Legea cunoaște doar votul „pentru” și „împotrivă”; un rând nemarcat pe buletin se socotește „împotrivă” (art. 38 alin. (10)). Textul în limba română este textul oficial.
+> Versiune publică, fără date personale: numai totalurile. Rândurile nemarcate pe buletin sunt trecute ca abțineri. Textul în limba română este textul oficial.
 
 ## Rezultatele
 
 <table class="stack">
-<thead><tr><th>Punctul</th><th>Pentru</th><th>Împotrivă</th><th>Rezultat</th></tr></thead>
+<thead><tr><th>Punctul</th><th>Pentru</th><th>Împotrivă</th><th>Abțineri</th><th>Rezultat</th></tr></thead>
 <tbody>
-<tr><td>1.1 Președintele adunării</td><td data-label="Pentru">126</td><td data-label="Împotrivă">4</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>1.2 Secretarul adunării</td><td data-label="Pentru">127</td><td data-label="Împotrivă">3</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>2.1 Bugetul pentru 2026 (<a href="buget-2026.html">Bugetul 2026</a>)</td><td data-label="Pentru">123</td><td data-label="Împotrivă">7</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>2.2 Bugetul pentru 2027, în aceeași structură și cuantumuri ca pentru 2026</td><td data-label="Pentru">124</td><td data-label="Împotrivă">6</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>3.1 Revocarea unui membru al Consiliului</td><td data-label="Pentru">101</td><td data-label="Împotrivă">29</td><td data-label="Rezultat"><strong>neadoptată</strong></td></tr>
-<tr><td>3.2 Alegerea unui membru nou al Consiliului</td><td data-label="Pentru">120</td><td data-label="Împotrivă">10</td><td data-label="Rezultat">ales</td></tr>
-<tr><td>3.3 Alegerea unui membru nou al Consiliului</td><td data-label="Pentru">124</td><td data-label="Împotrivă">6</td><td data-label="Rezultat">ales</td></tr>
-<tr><td>4.1 Regulamentul condominiului (<a href="regulament.html">Regulamentul</a>)</td><td data-label="Pentru">129</td><td data-label="Împotrivă">1</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>5.1 Participarea la programul „Curtea Europeană”</td><td data-label="Pentru">127</td><td data-label="Împotrivă">3</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>6.1 Parcarea de uz comun din fața scărilor 2 și 3, aprobare de principiu</td><td data-label="Pentru">122</td><td data-label="Împotrivă">8</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>7.1 Atragerea de finanțări nerambursabile pentru amenajarea teritoriului</td><td data-label="Pentru">128</td><td data-label="Împotrivă">2</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>8.1 Contribuția unică de 100 lei pentru fiecare apartament</td><td data-label="Pentru">123</td><td data-label="Împotrivă">7</td><td data-label="Rezultat">numărată adoptată; validitatea se verifică</td></tr>
-<tr><td>8.2 Accesul furnizorilor de internet, televiziune și telefonie pe părțile comune numai prin contract, cu tariful vărsat în fondul de reparație și dezvoltare</td><td data-label="Pentru">121</td><td data-label="Împotrivă">9</td><td data-label="Rezultat"><strong>neadoptată</strong> (necesar 148)</td></tr>
+<tr><td>1.1 Președintele adunării</td><td data-label="Pentru">126</td><td data-label="Împotrivă">2</td><td data-label="Abțineri">2</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>1.2 Secretarul adunării</td><td data-label="Pentru">127</td><td data-label="Împotrivă">1</td><td data-label="Abțineri">2</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>2.1 Bugetul pentru 2026 (<a href="buget-2026.html">Bugetul 2026</a>)</td><td data-label="Pentru">123</td><td data-label="Împotrivă">5</td><td data-label="Abțineri">2</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>2.2 Bugetul pentru 2027, în aceeași structură și cuantumuri ca pentru 2026</td><td data-label="Pentru">124</td><td data-label="Împotrivă">4</td><td data-label="Abțineri">2</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>3.1 Revocarea unui membru al Consiliului</td><td data-label="Pentru">101</td><td data-label="Împotrivă">25</td><td data-label="Abțineri">4</td><td data-label="Rezultat"><strong>neadoptată</strong></td></tr>
+<tr><td>3.2 Alegerea unui membru nou al Consiliului</td><td data-label="Pentru">120</td><td data-label="Împotrivă">6</td><td data-label="Abțineri">4</td><td data-label="Rezultat">ales</td></tr>
+<tr><td>3.3 Alegerea unui membru nou al Consiliului</td><td data-label="Pentru">124</td><td data-label="Împotrivă">4</td><td data-label="Abțineri">2</td><td data-label="Rezultat">ales</td></tr>
+<tr><td>4.1 Regulamentul condominiului (<a href="regulament.html">Regulamentul</a>)</td><td data-label="Pentru">129</td><td data-label="Împotrivă">1</td><td data-label="Abțineri">0</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>5.1 Participarea la programul „Curtea Europeană”</td><td data-label="Pentru">127</td><td data-label="Împotrivă">2</td><td data-label="Abțineri">1</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>6.1 Parcarea de uz comun din fața scărilor 2 și 3, aprobare de principiu</td><td data-label="Pentru">122</td><td data-label="Împotrivă">7</td><td data-label="Abțineri">1</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>7.1 Atragerea de finanțări nerambursabile pentru amenajarea teritoriului</td><td data-label="Pentru">128</td><td data-label="Împotrivă">2</td><td data-label="Abțineri">0</td><td data-label="Rezultat">adoptată</td></tr>
+<tr><td>8.1 Contribuția unică de 100 lei pentru fiecare apartament</td><td data-label="Pentru">123</td><td data-label="Împotrivă">5</td><td data-label="Abțineri">2</td><td data-label="Rezultat">numărată adoptată; validitatea se verifică</td></tr>
+<tr><td>8.2 Accesul furnizorilor de internet, televiziune și telefonie pe părțile comune numai prin contract, cu tariful vărsat în fondul de reparație și dezvoltare</td><td data-label="Pentru">121</td><td data-label="Împotrivă">5</td><td data-label="Abțineri">4</td><td data-label="Rezultat"><strong>neadoptată</strong> (necesar 148)</td></tr>
 </tbody>
 </table>
 
