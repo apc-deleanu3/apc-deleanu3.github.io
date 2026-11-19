@@ -1,13 +1,13 @@
 ---
 title: "Adunarea Generală din 29 octombrie 2026 — rezultatele votului"
 title_ru: "Общее собрание 29 октября 2026 — итоги голосования"
-description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 29 octombrie 2026 (buletine primite până la 18 noiembrie 2026): voturi „pentru” și „împotrivă” la fiecare punct."
+description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 29 octombrie 2026 (vot prin corespondență până la 18 noiembrie 2026): voturi „pentru” și „împotrivă” la fiecare punct."
 ---
 
 <div class="summary" lang="ru" markdown="1">
 ### Кратко по-русски
 
-Общее собрание собственников прошло **29 октября 2026** перед подъездом 5 в смешанной форме; бюллетени принимались до **18 ноября 2026, 20:00**. Сдано **130 бюллетеней из 222 квартир**, все действительны. Решение принято, если «за» проголосовали более половины всех собственников — **не менее 112**.
+Общее собрание собственников прошло **29 октября 2026** перед подъездом 5 в смешанной форме; заочное голосование (по переписке) продолжалось до **18 ноября 2026, 20:00**. Сдано **130 бюллетеней из 222 квартир**, все действительны. Решение принято, если «за» проголосовали более половины всех собственников — **не менее 112**.
 
 - **Приняты:** председатель и секретарь собрания; бюджет на 2026 год и такой же бюджет на 2027 год; Правила кондоминиума; участие в программе «Curtea Europeană»; привлечение безвозмездного финансирования; принципиальное одобрение парковки перед подъездами 2 и 3; доступ операторов связи к общим частям дома только по договору, плата — в фонд ремонта и развития.
 - **Единовременный взнос 100 леев с квартиры:** по подсчёту принят (123 голоса «за»), но его законность ещё проверяется. Платить не нужно до отдельного объявления.
@@ -20,7 +20,7 @@ description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 
 <div class="facts" lang="ro" markdown="1">
 - **Buletine de vot: 130 din 222 de apartamente** (58,6 %), toate valabile.
 - **Rezultate preliminare**, până la semnarea procesului-verbal al adunării.
-- **Forma:** mixtă — ședința din 29 octombrie 2026, ora 18:00, în fața scării 5, și buletine de vot primite până la 18 noiembrie 2026, ora 20:00.
+- **Forma:** mixtă — ședința din 29 octombrie 2026, ora 18:00, în fața scării 5, și vot prin corespondență până la 18 noiembrie 2026, ora 20:00.
 - **Regula:** o hotărâre este adoptată dacă au votat „pentru” mai mult de jumătate din toți proprietarii, adică **cel puțin 112** (art. 37 alin. (1) și (3) din Legea nr. 187/2022).
 </div>
 
