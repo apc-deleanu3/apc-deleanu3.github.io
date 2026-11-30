@@ -5,8 +5,8 @@ description: "Ordinea de zi a Adunării Generale 2026 a A.P.C. A0120-0351, cum s
 ---
 
 <div class="facts" data-from="2026-10-05T20:00:00+03:00">
-<p lang="ro"><strong>Votul s-a încheiat luni, 5 octombrie 2026, ora 20:00.</strong> Rezultatele se anunță pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ de la etajul 1 al fiecărei scări.</p>
-<p lang="ru"><strong>Голосование завершилось в понедельник, 5 октября 2026, в 20:00.</strong> Результаты будут объявлены в Viber-канале «Anunțuri APC Deleanu 3» и на информационном стенде на 1-м этаже каждого подъезда.</p>
+<p lang="ro"><strong>Termenul de vot din această convocare a fost 5 octombrie 2026, ora 20:00.</strong> Adunarea Generală a fost convocată din nou pentru 29 octombrie 2026: vezi <a href="rezultate-adunare-2026-10-29.html">rezultatele votului</a>.</p>
+<p lang="ru"><strong>Срок голосования по этому созыву — 5 октября 2026, 20:00.</strong> Общее собрание было созвано повторно на 29 октября 2026: см. <a href="rezultate-adunare-2026-10-29.html">итоги голосования</a>.</p>
 </div>
 
 <div class="summary" lang="ru" markdown="1">

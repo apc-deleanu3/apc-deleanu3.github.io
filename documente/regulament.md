@@ -1,13 +1,13 @@
 ---
 title: "Regulamentul de ordine internă"
 title_ru: "Правила внутреннего распорядка"
-description: "Proiectul Regulamentului de ordine internă al A.P.C. A0120-0351, cu regulile de zi cu zi pe scurt, în română și rusă."
+description: "Regulamentul de ordine internă al A.P.C. A0120-0351, aprobat de Adunarea Generală (vot încheiat la 18.11.2026), cu regulile de zi cu zi pe scurt, în română și rusă."
 ---
 
 <div class="summary" lang="ro" markdown="1">
 ### Pe scurt: regulile de zi cu zi
 
-*Proiect — se aplică numai dacă Adunarea Generală îl aprobă și intră în vigoare la o lună după aprobare.*
+*Aprobat de Adunarea Generală: vot încheiat la 18.11.2026, 129 de voturi „pentru” (procesul-verbal nr. 02AB din 23.11.2026). Intră în vigoare la o lună după aprobare; pct. 31, de la 01.01.2028 (pct. 71).*
 
 - **Animale:** câinii mari și cei predispuși la agresivitate se plimbă cu lesă și botniță. Strângeți după animalul dvs. (pct. 20)
 - **Gunoi:** gunoiul se duce doar la tomberoane, sortat la necesitate. Nu aruncați nimic pe geam și nimic în canalizare: scutece, ulei, resturi de mâncare, șervețele umede. (pct. 25, 26, 52)
@@ -22,7 +22,7 @@ description: "Proiectul Regulamentului de ordine internă al A.P.C. A0120-0351, 
 <div class="summary" lang="ru" markdown="1">
 ### Кратко по-русски
 
-*Проект — действует, только если его утвердит Общее собрание, и вступает в силу через месяц после утверждения. Официальный текст — на румынском языке.*
+*Утверждены Общим собранием: голосование завершено 18.11.2026, 129 голосов «за» (протокол № 02AB от 23.11.2026). Вступают в силу через месяц после утверждения; п. 31 — с 01.01.2028 (п. 71). Официальный текст — на румынском языке.*
 
 - **Животные:** крупных собак и собак, склонных к агрессии, выгуливают на поводке и в наморднике. Убирайте за своим животным. (п. 20)
 - **Мусор:** только в контейнеры, при необходимости с сортировкой. Ничего не выбрасывайте из окна и в канализацию: подгузники, масло, остатки еды, влажные салфетки. (п. 25, 26, 52)
@@ -35,7 +35,7 @@ description: "Proiectul Regulamentului de ordine internă al A.P.C. A0120-0351, 
 </div>
 
 <blockquote data-until="2026-10-05T20:00:00+03:00"><p><strong>Proiect supus aprobării Adunării Generale — nu este încă în vigoare.</strong> Votul are loc prin buletine până la 5 octombrie 2026. Mențiunile din text despre aprobarea „din 20.09.2026” provin din proiect și vor fi valabile doar dacă Adunarea Generală îl aprobă. Versiune publică, fără date personale (27.09.2026).</p></blockquote>
-<blockquote data-from="2026-10-05T20:00:00+03:00"><p><strong>Proiect supus votului Adunării Generale până la 5 octombrie 2026.</strong> Rezultatul votului se anunță pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ; până atunci regulamentul nu este în vigoare. Mențiunile din text despre aprobarea „din 20.09.2026” provin din proiect. Versiune publică, fără date personale (27.09.2026).</p></blockquote>
+<blockquote data-from="2026-10-05T20:00:00+03:00"><p><strong>Aprobat de Adunarea Generală</strong>, în varianta propusă (Anexa nr. 2 la buletinul de vot): vot încheiat la 18.11.2026, 129 de voturi „pentru” (procesul-verbal nr. 02AB din 23.11.2026). Intră în vigoare la o lună după aprobare (pct. 71). Mențiunea de pe pagina de titlu despre aprobarea „din 20.09.2026” provine din proiect: adunarea din 20.09.2026 nu a întrunit cvorumul. Versiune publică, fără date personale (27.09.2026).</p></blockquote>
 
 <div class="doc-cover" markdown="1">
 Asociația Proprietarilor din Condominiu APC „ A0120-0351”  

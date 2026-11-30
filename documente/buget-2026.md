@@ -1,18 +1,18 @@
 ---
 title: "Bugetul asociației 2026"
 title_ru: "Бюджет ассоциации на 2026 год"
-description: "Bugetul 2026 al A.P.C. A0120-0351: cotizația lunară pe m², cheltuielile, fondul de reparație și taxa de aderare."
+description: "Bugetul 2026 al A.P.C. A0120-0351, aprobat de Adunarea Generală (același și pentru 2027): cotizația lunară pe m², cheltuielile, fondul de reparație și taxa de aderare."
 ---
 
 <div class="summary" lang="ru" markdown="1">
 ### Кратко по-русски
 
-Проект бюджета, вынесенный на голосование (Приложение № 1 к бюллетеню). Ежемесячный взнос: 1,00 лей/м² (IMGFL) + 2,70 лей/м² (ассоциация) = 3,70 лей/м². Из 2,70 лей: 1,35 — фонд ремонта и развития (отдельный счёт), 0,10 — резервный фонд, остальное — уборка и содержание (0,96), бухгалтерия (0,24) и непредвиденные расходы (0,05). Вступительный взнос — 100 лей с квартиры, один раз. Приложение № 1 рассчитано на 12 700 м²; фактическая площадь по кадастру — 12 779,5 м². Тарифы за м² не меняются: при 2,70 лей/м² ежемесячные платежи составляют 34 504,65 лей.
+Бюджет утверждён Общим собранием (голосование завершено 18.11.2026; Приложение № 1 к бюллетеню), такой же бюджет — на 2027 год. Месяц, с которого начинается оплата, будет объявлен отдельно. Ежемесячный взнос: 1,00 лей/м² (IMGFL) + 2,70 лей/м² (ассоциация) = 3,70 лей/м². Из 2,70 лей: 1,35 — фонд ремонта и развития (отдельный счёт), 0,10 — резервный фонд, остальное — уборка и содержание (0,96), бухгалтерия (0,24) и непредвиденные расходы (0,05). Вступительный взнос — 100 лей с квартиры, один раз; не платится до отдельного объявления (итоги собрания, п. 8.1). Приложение № 1 рассчитано на 12 700 м²; фактическая площадь по кадастру — 12 779,5 м². Тарифы за м² не меняются: при 2,70 лей/м² ежемесячные платежи составляют 34 504,65 лей.
 
 В счёте есть и услуги вне бюджета ассоциации, за которые не голосуют: их тарифы устанавливают поставщики. Лифт — 24,15 лей и вывоз отходов — 17,50 лей за каждого человека (Постановление Правительства № 281/2024, п. 87 и 94), радио — 8,46 лей за радиоточку. Тарифы — из счёта IMGFL за август 2026 года. Пример: квартира площадью 50 м², 2 человека — 135,00 + 50,00 + 2 × 41,65 = 268,30 лей в месяц.
 </div>
 
-> Propus spre aprobare la Adunarea Generală din 2026 (Anexa nr. 1 la buletinul de vot), cu menținerea aceleiași structuri pentru 2027. Sumele din tabel sunt cele din Anexa nr. 1, calculată pentru 12.700 m² și 222 de apartamente.
+> Aprobat de Adunarea Generală (vot încheiat la 18.11.2026): bugetul pentru 2026 cu 123 de voturi „pentru” și același buget pentru 2027 cu 124, în varianta din Anexa nr. 1 la buletinul de vot. Sumele din tabel sunt cele din Anexa nr. 1, calculată pentru 12.700 m² și 222 de apartamente. Luna de la care se plătește se anunță separat.
 
 ## Cotizația lunară
 
@@ -55,6 +55,8 @@ Anexa nr. 1 a fost calculată pentru 12.700 m². Suprafața reală a celor 222 d
 ## Taxa de aderare
 
 O singură dată: **100 lei / apartament** (222 × 100 = 22.200 lei).
+
+**Nu se plătește până la un anunț separat** (vezi [rezultatele adunării](rezultate-adunare-2026-10-29.html), pct. 8.1).
 
 ## Ce mai este pe factură, în afara bugetului
 
