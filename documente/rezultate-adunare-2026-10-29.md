@@ -10,7 +10,7 @@ description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 
 Общее собрание собственников прошло **29 октября 2026** перед подъездом 5 в смешанной форме; заочное голосование (по переписке) продолжалось до **18 ноября 2026, 20:00**. Проголосовали собственники **130 из 222 квартир**: 64 очно и 66 заочно; все голоса действительны. Решение принято, если «за» проголосовали более половины всех собственников — **не менее 112**.
 
 - **Приняты:** председатель и секретарь собрания; бюджет на 2026 год и такой же бюджет на 2027 год; Правила кондоминиума; участие в программе «Curtea Europeană»; привлечение безвозмездного финансирования; принципиальное одобрение парковки перед подъездами 2 и 3; доступ операторов связи к общим частям дома только по договору, плата — в фонд ремонта и развития.
-- **Единовременный взнос 100 леев с квартиры:** по подсчёту принят (123 голоса «за»), но его законность ещё проверяется. Платить не нужно до отдельного объявления.
+- **Единовременный взнос 100 леев с квартиры:** принят (123 голоса «за»). Платить не нужно до отдельного объявления.
 - **Не принят:** отзыв члена Совета (101 голос «за» при необходимых 112). Он остаётся в Совете.
 - **Избраны в Совет два новых члена** (124 и 120 голосов «за»), сроком на 1 год. В Совете теперь 11 членов.
 
@@ -42,7 +42,7 @@ description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 
 <tr><td>5 Participarea la programul „Curtea Europeană”</td><td data-label="Pentru">127</td><td data-label="Împotrivă">2</td><td data-label="Abțineri">1</td><td data-label="Rezultat">adoptată</td></tr>
 <tr><td>6 Parcarea de uz comun din fața scărilor 2 și 3, aprobare de principiu</td><td data-label="Pentru">122</td><td data-label="Împotrivă">7</td><td data-label="Abțineri">1</td><td data-label="Rezultat">adoptată</td></tr>
 <tr><td>7 Atragerea de finanțări nerambursabile pentru amenajarea teritoriului</td><td data-label="Pentru">128</td><td data-label="Împotrivă">2</td><td data-label="Abțineri">0</td><td data-label="Rezultat">adoptată</td></tr>
-<tr><td>8.1 Contribuția unică de 100 lei pentru fiecare apartament</td><td data-label="Pentru">123</td><td data-label="Împotrivă">5</td><td data-label="Abțineri">2</td><td data-label="Rezultat">numărată adoptată; validitatea se verifică</td></tr>
+<tr><td>8.1 Contribuția unică de 100 lei pentru fiecare apartament</td><td data-label="Pentru">123</td><td data-label="Împotrivă">5</td><td data-label="Abțineri">2</td><td data-label="Rezultat">adoptată</td></tr>
 <tr><td>8.2 Accesul furnizorilor de internet, televiziune și telefonie pe părțile comune numai prin contract, cu tariful vărsat în fondul de reparație și dezvoltare</td><td data-label="Pentru">121</td><td data-label="Împotrivă">5</td><td data-label="Abțineri">4</td><td data-label="Rezultat">adoptată</td></tr>
 </tbody>
 </table>
@@ -53,6 +53,6 @@ description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 
 - **Bugetul.** Bugetul pentru 2026 și același buget pentru 2027 sunt aprobate (art. 37 alin. (3)). Cotizația pe m² este cea din [Bugetul 2026](buget-2026.html); luna de la care se aplică se anunță separat.
 - **Furnizorii de internet, televiziune și telefonie (8.2).** Accesul lor pe părțile comune ale blocului se face numai prin contract scris cu administratorul, cu un tarif negociat; tariful merge în fondul de reparație și dezvoltare.
 - **Parcarea.** Este o aprobare de principiu. Schița și sursa de finanțare vor fi supuse unui vot separat.
-- **Contribuția unică de 100 lei (8.1)** a strâns 123 de voturi „pentru”, dar a fost votată la punctul „Diverse” și se verifică dacă hotărârea este valabilă. **Nu se plătește până la un anunț separat** pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ.
+- **Contribuția unică de 100 lei (8.1)** a fost adoptată cu 123 de voturi „pentru”. **Nu se plătește până la un anunț separat** pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ.
 
 Hotărârile adoptate se afișează pe panoul informativ de la etajul 1 al fiecărei scări. Procesul-verbal al adunării se păstrează la administratorul asociației (art. 39 alin. (3)); nu se publică pe site, fiindcă conține date personale.
