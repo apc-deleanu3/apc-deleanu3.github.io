@@ -279,6 +279,22 @@ footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .doc ol > li > ul.litere { padding-left: 0; margin: .3rem 0 .6rem; }
 .doc ul.liniute > li, .doc ul.litere > li { margin: .3rem 0; }
 .doc ul.litere > li { padding-left: 1.35em; text-indent: -1.35em; }
+/* statute: point numbers in their own column, sub-points (a), 1)) indented under the text */
+.doc p.pct { padding-left: 3.4em; text-indent: -3.4em; margin: 0 0 .9rem; }
+.doc p.pct.d3 { margin-left: 3.4em; padding-left: 4.2em; text-indent: -4.2em; }
+.doc p.pct .nr { display: inline-block; min-width: 3.4em; text-indent: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.doc p.pct.d3 .nr { min-width: 4.2em; }
+.doc p.sub { margin: -.4rem 0 .5rem 3.4em; padding-left: 1.35em; text-indent: -1.35em; }
+.doc p.sub.in3 { margin-left: 7.6em; }
+.doc p.sub.sub2 { margin-left: 4.75em; }
+@media (max-width: 640px) {
+  .doc p.pct, .doc p.pct.d3 { padding-left: 0; text-indent: 0; }
+  .doc p.pct.d3 { margin-left: 1.2em; }
+  .doc p.pct .nr, .doc p.pct.d3 .nr { min-width: 0; margin-right: .3em; }
+  .doc p.sub { margin-left: 1.2em; }
+  .doc p.sub.in3 { margin-left: 2.4em; }
+  .doc p.sub.sub2 { margin-left: 2.4em; }
+}
 .doc blockquote { margin: 0 0 1rem; padding: .7rem 1rem; border-left: 5px solid var(--pin); background: var(--paper); }
 .doc blockquote p { margin: 0; }
 .summary { border: 1px solid var(--green); background: var(--green-tint); border-radius: var(--radius-lg); padding: 1rem 1.1rem; margin: 0 0 1.25rem; }
