@@ -55,32 +55,34 @@ aprobat de Adunarea Generală a membrilor A.P.C. A0120-0351 din 20.09.2026
 
 ## Cap 1. Prevederi generale
 
-1. Regulamentul de ordine internă (în continuare ”Regulament”), este un document intern al Asociației Proprietarilor din Condominiu (A.P.C.) nr. A0120-0351 (în continuare "Asociație”), aprobat de Adunarea Generală a membrilor Asociației (în continuare ”Adunare”), prin care se stabilesc reguli privind ordinea în cadrul condominiului pentru asigurarea unei conviețuiri normale și civilizate a locatarilor (proprietari, chiriași, persoane aflate în vizită, prestatori de servicii etc.), precum și aprobarea tarifelor pentru cheltuieli de administrare, fond de rezervă, salarizare a angajaților, cheltuieli de întreținere a blocului, a rețelelor inginerești, terenului aferent, obligațiuni, restricții drepturi, penalități.
+1.  Regulamentul de ordine internă (în continuare ”Regulament”), este un document intern al Asociației Proprietarilor din Condominiu (A.P.C.) nr. A0120-0351 (în continuare "Asociație”), aprobat de Adunarea Generală a membrilor Asociației (în continuare ”Adunare”), prin care se stabilesc reguli privind ordinea în cadrul condominiului pentru asigurarea unei conviețuiri normale și civilizate a locatarilor (proprietari, chiriași, persoane aflate în vizită, prestatori de servicii etc.), precum și aprobarea tarifelor pentru cheltuieli de administrare, fond de rezervă, salarizare a angajaților, cheltuieli de întreținere a blocului, a rețelelor inginerești, terenului aferent, obligațiuni, restricții drepturi, penalități.
 
-2. Prezentul Regulament are ca obiectiv general stabilirea regulilor de bază aplicabile proprietarilor apartamentelor, spațiilor comerciale, locurilor de parcare, debarale etc. - aflate în gestiunea A.P.C. A0120-0351, amplasat pe adresa: mun. Chisinău, str. Liviu Deleanu 3.
+2.  Prezentul Regulament are ca obiectiv general stabilirea regulilor de bază aplicabile proprietarilor apartamentelor, spațiilor comerciale, locurilor de parcare, debarale etc. - aflate în gestiunea A.P.C. A0120-0351, amplasat pe adresa: mun. Chisinău, str. Liviu Deleanu 3.
 
-3. Regulamentul stabilește regulile de comportament, conviețuire în comun, gestionare eficientă a întregii Asociației, în vederea menținerii unui confort a calității standardului de viață.
+3.  Regulamentul stabilește regulile de comportament, conviețuire în comun, gestionare eficientă a întregii Asociației, în vederea menținerii unui confort a calității standardului de viață.
 
-4. La baza elaborării Regulamentului stau prevederile Legii nr.187 din 14.07.2022 cu privire la condominiu, Codul Contravențional RM, Codul Penal RM, Codul Civil RM, Statutul A.P.C. A0120-0351, precum și următoarele principii:
+4.  La baza elaborării Regulamentului stau prevederile Legii nr.187 din 14.07.2022 cu privire la condominiu, Codul Contravențional RM, Codul Penal RM, Codul Civil RM, Statutul A.P.C. A0120-0351, precum și următoarele principii:
 
-- egalitatea în drepturi și obligații a tuturor proprietarilor, indiferent de statutul social;
-- colaborarea și ajutorarea reciprocă;
-- conformarea obligatorie cu hotărârile și deciziile Adunării generale, adoptate cu respectarea cadrului legal pe segmentul calculării majorității voturilor;
-- participarea liber consimțită la creșterea siguranței si securității proprietarilor și Asociației per ansamblu;
-- transparență totală în acțiunile în coraport cu Asociația;
-- adoptarea unei atitudini corecte și civilizate în toate raporturile din cadrul Asociației.
+    - egalitatea în drepturi și obligații a tuturor proprietarilor, indiferent de statutul social;
+    - colaborarea și ajutorarea reciprocă;
+    - conformarea obligatorie cu hotărârile și deciziile Adunării generale, adoptate cu respectarea cadrului legal pe segmentul calculării majorității voturilor;
+    - participarea liber consimțită la creșterea siguranței si securității proprietarilor și Asociației per ansamblu;
+    - transparență totală în acțiunile în coraport cu Asociația;
+    - adoptarea unei atitudini corecte și civilizate în toate raporturile din cadrul Asociației.
+    {: .liniute}
 
-5. Blocul locativ cu adresa Liviu Deleanu 3 va fi administrat de către Asociație prin intermediul unui “Administrator” (persoana fizică sau juridică), desemnat de Adunarea generală.
+5.  Blocul locativ cu adresa Liviu Deleanu 3 va fi administrat de către Asociație prin intermediul unui “Administrator” (persoana fizică sau juridică), desemnat de Adunarea generală.
 
-6. Prezentul Regulament privește atât utilizarea spațiilor comune cât și a altor încăperi și este obligatoriu pentru toți proprietarii din Condominiu a apartamentelor înregistrate în registrul bunurilor imobile, pentru succesorii legali ai acestora, precum și pentru toate persoanele care utilizează apartamentele si/sau spatiile comune ori părți ale acestora, indiferent de titlul în baza căruia ocupă apartamentele (chiriași, comodatari, rude etc.) sau pe durata șederii lor în bloc.
+6.  Prezentul Regulament privește atât utilizarea spațiilor comune cât și a altor încăperi și este obligatoriu pentru toți proprietarii din Condominiu a apartamentelor înregistrate în registrul bunurilor imobile, pentru succesorii legali ai acestora, precum și pentru toate persoanele care utilizează apartamentele si/sau spatiile comune ori părți ale acestora, indiferent de titlul în baza căruia ocupă apartamentele (chiriași, comodatari, rude etc.) sau pe durata șederii lor în bloc.
 
 ## Cap 2. Raporturile dintre proprietari/chiriași cu Asociația
 
-7. Locuitorii Asociației, indiferent de statutul lor (proprietari, chiriași, membri ai familiei), vor susține activitatea Asociației și a organelor de conducere (Consiliul Asociației, Comisia de Cenzori, Administrator), în situațiile, formele și metodele convenite și conforme cu prevederile documentelor aprobate de Adunarea Generală (Statut, Regulament, etc.).
+{: start="7"}
+7.  Locuitorii Asociației, indiferent de statutul lor (proprietari, chiriași, membri ai familiei), vor susține activitatea Asociației și a organelor de conducere (Consiliul Asociației, Comisia de Cenzori, Administrator), în situațiile, formele și metodele convenite și conforme cu prevederile documentelor aprobate de Adunarea Generală (Statut, Regulament, etc.).
 
-8. Proprietarii sunt obligați să însușească și respecte, cu bunăvoință, corect și sincer, drepturile și obligațiile ce le revin în cadrul Asociației, precum și cele prevăzute în prezentul Regulament și să le aplice mereu în practică.
+8.  Proprietarii sunt obligați să însușească și respecte, cu bunăvoință, corect și sincer, drepturile și obligațiile ce le revin în cadrul Asociației, precum și cele prevăzute în prezentul Regulament și să le aplice mereu în practică.
 
-9. Chiriașii au în raport cu Asociația, aceleași drepturi și obligații, numai în cazul în care drepturile proprietarului sunt delegate către aceștia prin contractul de închiriere.
+9.  Chiriașii au în raport cu Asociația, aceleași drepturi și obligații, numai în cazul în care drepturile proprietarului sunt delegate către aceștia prin contractul de închiriere.
 
 10. Respectarea drepturilor și obligațiilor individuale, constituie un imperativ pentru fiecare proprietar, având, pe lângă unele consecințe materiale și o conotație morală prin faptul că se evită astfel orice discuție sau conflict privind tendința unor proprietari de a beneficia de avantaje, în defavoarea altora.
 
@@ -92,6 +94,7 @@ aprobat de Adunarea Generală a membrilor A.P.C. A0120-0351 din 20.09.2026
 
 ## Cap 3. Reguli
 
+{: start="14"}
 14. Curtea blocului, precum și spațiile comune vor fi supravegheate cu camere video, pentru a monitoriza traficul auto și pietonal, pentru a oferi suport organelor de drept în activitatea acestora de prevenire, combatere și descoperire a infracțiunilor, pentru obținerea probelor sub formă de imagini video în cazurile deteriorării automobilelor/bunurilor, precum și pentru disciplinarea locatarilor și altor persoane ce se află pe întreg perimetrul Asociației. Imaginile video de pe camerele de supraveghere pot servi ca probe pentru depistarea automobilelor/persoanelor care au depășit regulele pe teritoriu sau a altor reguli prevăzute de prezentul capitol și, ca rezultat, pentru aplicarea penalităților. Informațiile/imaginile/videourile vor fi utilizate și prelucrate în strictă conformitate cu legislația privind protecția datelor cu caracter personal.
 
 15. Este interzisă obținerea accesului locatarilor direct la sistemul de control-video/arhiva. În scopul obținerii imaginilor video din sistemul de supraveghere, urmează a fi depusă o cerere în adresa Administratorului. După examinarea legalității demersului, persoana urmează a fi informată despre posibilitatea/imposibilitatea prezentării imaginilor video. La fel imaginile video urmează a fi transmise direct organelor de drept în scop de serviciu conform legislației în vigoare în cazul în care aceste organe au fost sesizate de către locatari despre producerea pe teritoriul acordat Asociației a unor incidente/infracțiuni/contravenții.
@@ -106,24 +109,25 @@ aprobat de Adunarea Generală a membrilor A.P.C. A0120-0351 din 20.09.2026
 
 20. Deținerea animalelor de companie se va efectua în conformitate cu legislația în vigoare și respectînd regulile de igienă și sanitație.
 
-Este interzisă creșterea/înmulțirea animalelor în spațiile de uz comun ale condominiului, inclusiv în zonele de parcări și debarale.
+    Este interzisă creșterea/înmulțirea animalelor în spațiile de uz comun ale condominiului, inclusiv în zonele de parcări și debarale.
 
-Deșeurile reziduale și gunoiul produs de animalele de companie pe spațiile comune vor fi curățate/înlăturate obligatoriu de proprietarul respectivului animal (atât pe spațiul asfaltat/pavat, cât și pe spațiile verzi, terenuri de joacă din condominiu).
+    Deșeurile reziduale și gunoiul produs de animalele de companie pe spațiile comune vor fi curățate/înlăturate obligatoriu de proprietarul respectivului animal (atât pe spațiul asfaltat/pavat, cât și pe spațiile verzi, terenuri de joacă din condominiu).
 
-Deșeurile și gunoiul produs de către locatari în urma hrănirii animalelor străzii, pe spațiile comune, va fi curățat/înlăturat obligatoriu de persoana care a condiționat această murdarie/deșeuri.
+    Deșeurile și gunoiul produs de către locatari în urma hrănirii animalelor străzii, pe spațiile comune, va fi curățat/înlăturat obligatoriu de persoana care a condiționat această murdarie/deșeuri.
 
-În cazul în care se va depista și demonstra încălcarea acestor reguli, se va aplica penalitate conform Anexei nr. 2, cu includerea în factura lunară și cu informarea preventivă a locatarului despre încălcarea efectuată.
+    În cazul în care se va depista și demonstra încălcarea acestor reguli, se va aplica penalitate conform Anexei nr. 2, cu includerea în factura lunară și cu informarea preventivă a locatarului despre încălcarea efectuată.
 
-Proprietarii de câini de talie mică/medie predispuși spre agresivitate și de câini de talie mare, sunt obligați să-și îmbrace câinii cu botnițe și lesă.
+    Proprietarii de câini de talie mică/medie predispuși spre agresivitate și de câini de talie mare, sunt obligați să-și îmbrace câinii cu botnițe și lesă.
 
-În cazul apariției câinilor vagabonzi agresivi se vor contacta de urgență serviciile speciale pentru ca aceștia să fie capturați/izolați în instituții destinate în acest sens.
+    În cazul apariției câinilor vagabonzi agresivi se vor contacta de urgență serviciile speciale pentru ca aceștia să fie capturați/izolați în instituții destinate în acest sens.
 
 21. Păstrarea curățeniei pe întreg perimetrul Blocului locativ este obligația tuturor locatarilor, atît în proprietatea individuală, cît si în proprietatea comună (în devălmășie), respectând următoarele:
 
-- sortarea deșeurilor menajere și depozitarea lor exclusiv în locurile special amenajate la necesitate;
-- menținerea curățeniei în spațiile comune;
-- interzicerea aruncării de gunoaie în spațiile comune (spațiile de joacă ale copiilor, de parcare sau spații verzi) – în acest sens fiind instalate tomberoane și coșuri de gunoi;
-- locatarii, deținătorii animalelor de companie, care vor efectua plimbări cu animalele în spatiile comune, vor avea cu sine obligatoriu ustensile de dezinfecție și pentru strânsul dejecțiilor (punga, făras, mătură) și vor curăța obligatoriu dejecțiile propriilor animale, inclusiv pe spatiile verzi.
+    - sortarea deșeurilor menajere și depozitarea lor exclusiv în locurile special amenajate la necesitate;
+    - menținerea curățeniei în spațiile comune;
+    - interzicerea aruncării de gunoaie în spațiile comune (spațiile de joacă ale copiilor, de parcare sau spații verzi) – în acest sens fiind instalate tomberoane și coșuri de gunoi;
+    - locatarii, deținătorii animalelor de companie, care vor efectua plimbări cu animalele în spatiile comune, vor avea cu sine obligatoriu ustensile de dezinfecție și pentru strânsul dejecțiilor (punga, făras, mătură) și vor curăța obligatoriu dejecțiile propriilor animale, inclusiv pe spatiile verzi.
+    {: .liniute}
 
 22. Este strict interzisă introducerea și/sau depozitarea în cadrul blocului a substanțelor chimice periculoase, a explozibililor, a substanțelor poluante, a deșeurilor, precum și a oricăror materiale și/sau bunuri care prin natura lor sau printr-o greșită întrebuințare pot conduce la apariția unor situații periculoase, punând astfel în pericol viața locatarilor și/sau integritatea blocului locativ.
 
@@ -137,28 +141,30 @@ Proprietarii de câini de talie mică/medie predispuși spre agresivitate și de
 
 27. Se interzice fumatul:
 
-- în toate locurile de uz comun din condominiu (scară, ascensor, subsol);
-- pe balcoanele comune;
-- pe terenurile de joacă pentru copii;
-- pe terenurile de sport;
-- în raza de 10 metri în jurul blocului;
-- este interzisă aruncarea mucurilor sau scrumului de țigări peste fereastră sau LUC (locuri de uz comun).
+    - în toate locurile de uz comun din condominiu (scară, ascensor, subsol);
+    - pe balcoanele comune;
+    - pe terenurile de joacă pentru copii;
+    - pe terenurile de sport;
+    - în raza de 10 metri în jurul blocului;
+    - este interzisă aruncarea mucurilor sau scrumului de țigări peste fereastră sau LUC (locuri de uz comun).
+    {: .liniute}
 
-Pentru încălcările de mai sus se va aplica o penalitate conform Anexei nr. 2.
+    Pentru încălcările de mai sus se va aplica o penalitate conform Anexei nr. 2.
 
 28. Intervenția neautorizată de administrator în spatiile de uz comun asupra instalațiilor inginerești din condominiu este interzisă. În categoria acestor instalații se includ:
 
-- rețeaua de apă potabilă;
-- sistemul de canalizare (evacuarea apelor menajere);
-- sistemul de canalizare pluvială;
-- rețeaua electrică pentru iluminatul LUC și pentru ascensoare;
-- rețeaua de telecomunicații si de Interfon;
-- rețeaua de aprovizionare cu gaze naturale;
-- sistemul de ventilație;
-- sistemul de supraveghere video;
-- precum și alte rețele inginerești de uz comun.
+    - rețeaua de apă potabilă;
+    - sistemul de canalizare (evacuarea apelor menajere);
+    - sistemul de canalizare pluvială;
+    - rețeaua electrică pentru iluminatul LUC și pentru ascensoare;
+    - rețeaua de telecomunicații si de Interfon;
+    - rețeaua de aprovizionare cu gaze naturale;
+    - sistemul de ventilație;
+    - sistemul de supraveghere video;
+    - precum și alte rețele inginerești de uz comun.
+    {: .liniute}
 
-În caz contrar se va aplica o penalitate conform Anexei nr. 2.
+    În caz contrar se va aplica o penalitate conform Anexei nr. 2.
 
 29. Căile de acces, terenul liber de construcții, gazonul, zona de joacă pentru copii, zona de odihnă - reprezintă proprietatea comună a Asociației și a tuturor membrilor acesteia. Aceste spații vor fi utilizate în comun, iar cheltuielile de întreținere vor fi suportate de toți proprietarii, cheltuielile fiind divizate conform bugetului.
 
@@ -168,17 +174,13 @@ Pentru încălcările de mai sus se va aplica o penalitate conform Anexei nr. 2.
 
 32. De asemenea este interzis:
 
-a) Parcarea vehiculului pe spațiile verzi;
-
-b) Păstrarea/depozitarea buteliilor pe gaz pe întreg perimetrul Condominiului – această încălcare va fi obligatoriu raportată organelor de resort;
-
-c) Aruncarea deșeurilor sau scuturarea rufelor (haine, covorașe, albituri, fețe de masă, etc,) peste fereastră sau balcon;
-
-d) Aruncarea deșeurilor casnice (pachetelor de deseuri din apartament) în urnele de gunoi din jurul casei sau în oricare alte locuri decît zona destinată amplasării tomberoanelor de gunoi;
-
-e) Exercitarea necesităților fiziologice de către locatari sau vizitatorii lor (urinare, defecație, etc.) în zona LUC, zona de salubrizare;
-
-f) Conectarea hotelor în canalul de ventilare comun sau fântâna coșului de fum (de la cazane).
+    - a) Parcarea vehiculului pe spațiile verzi;
+    - b) Păstrarea/depozitarea buteliilor pe gaz pe întreg perimetrul Condominiului – această încălcare va fi obligatoriu raportată organelor de resort;
+    - c) Aruncarea deșeurilor sau scuturarea rufelor (haine, covorașe, albituri, fețe de masă, etc,) peste fereastră sau balcon;
+    - d) Aruncarea deșeurilor casnice (pachetelor de deseuri din apartament) în urnele de gunoi din jurul casei sau în oricare alte locuri decît zona destinată amplasării tomberoanelor de gunoi;
+    - e) Exercitarea necesităților fiziologice de către locatari sau vizitatorii lor (urinare, defecație, etc.) în zona LUC, zona de salubrizare;
+    - f) Conectarea hotelor în canalul de ventilare comun sau fântâna coșului de fum (de la cazane).
+    {: .litere}
 
 33. Organizarea de comerț stradal precum și alte activități de comerț sau desfășurarea de alte activități sau servicii este permis doar cu acordul în scris al Consiliului Asociației.
 
@@ -188,15 +190,12 @@ f) Conectarea hotelor în canalul de ventilare comun sau fântâna coșului de f
 
 36. Fațada blocului locativ face parte din spațiile de uz comun. Pe fațada Blocului Locativ:
 
-a) se interzice montarea antenelor de telecomunicații;
-
-b) se interzice de a colora fațada blocului într-o altă culoare (decât în culoarea Blocului) și doar păstrînd aspectul de culoare existentă;
-
-c) se interzice locatarilor de la etajele 2 – 9 să atîrne vazoane cu flori în exterior la ferestre sau balcon (excepție etajul 1);
-
-d) se permite montarea părții exterioare a aparatului de climatizare;
-
-e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fațadei.
+    - a) se interzice montarea antenelor de telecomunicații;
+    - b) se interzice de a colora fațada blocului într-o altă culoare (decât în culoarea Blocului) și doar păstrînd aspectul de culoare existentă;
+    - c) se interzice locatarilor de la etajele 2 – 9 să atîrne vazoane cu flori în exterior la ferestre sau balcon (excepție etajul 1);
+    - d) se permite montarea părții exterioare a aparatului de climatizare;
+    - e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fațadei.
+    {: .litere}
 
 37. Orice prejudiciu provocat spațiilor comune ca urmare a amenajărilor sau modificărilor efectuate asupra acestora în mod neautorizat va fi imputat persoanei culpabile de producerea lui.
 
@@ -208,19 +207,21 @@ e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fa�
 
 41. După natura lor, cheltuielile ce vor fi suportate de membrii Asociației, în legătură cu proprietatea deținută sunt următoarele:
 
-- Cheltuieli legate de spațiile comune generale (teritoriul adiacent, acoperiș, subsol nefolosit, fațada);
-- Cheltuieli legate de spațiile comune ale blocului (scara casei, intrarea în bloc);
-- Cheltuielile aferente zonei de subsol/debarale vor fi repartizate doar între proprietarii cu proprietate/chirie amplasată în acea zonă.
+    - Cheltuieli legate de spațiile comune generale (teritoriul adiacent, acoperiș, subsol nefolosit, fațada);
+    - Cheltuieli legate de spațiile comune ale blocului (scara casei, intrarea în bloc);
+    - Cheltuielile aferente zonei de subsol/debarale vor fi repartizate doar între proprietarii cu proprietate/chirie amplasată în acea zonă.
+    {: .liniute}
 
 42. Spațiilor comune generale și ale blocului li se atribuie următoarele cheltuieli, ce vor fi suportate de toți membrii Asociației:
 
-- întreținerea și curățarea spațiilor verzi, a căilor de acces, a copacilor, arbuștilor, etc.;
-- întreținerea, curățarea și buna funcționarea echipamentelor și instalațiilor;
-- întreținerea, repararea și înlocuirea consumabilelor instalația de iluminat a LUC;
-- întreținerea, curățarea și buna funcționare a spațiului pentru depozitarea gunoiului menajer;
-- consumul de materiale pentru curățenie și întreținere;
-- cheltuieli aferente consumului de energie electrică si apă pentru curățenia spatiilor comune;
-- toate cheltuielile legate de salarizarea, remunerarea sau plata în orice mod a personalului ce prestează servicii legate de întreținerea spatiilor bocurilor locative.
+    - întreținerea și curățarea spațiilor verzi, a căilor de acces, a copacilor, arbuștilor, etc.;
+    - întreținerea, curățarea și buna funcționarea echipamentelor și instalațiilor;
+    - întreținerea, repararea și înlocuirea consumabilelor instalația de iluminat a LUC;
+    - întreținerea, curățarea și buna funcționare a spațiului pentru depozitarea gunoiului menajer;
+    - consumul de materiale pentru curățenie și întreținere;
+    - cheltuieli aferente consumului de energie electrică si apă pentru curățenia spatiilor comune;
+    - toate cheltuielile legate de salarizarea, remunerarea sau plata în orice mod a personalului ce prestează servicii legate de întreținerea spatiilor bocurilor locative.
+    {: .liniute}
 
 43. Adunarea generală este organul care stabilește și modifică cuantumul "Tarifului deservire bloc" și "Fond de reparație și dezvoltare". Aceste plăți sunt obligatorii pentru toți proprietarii din Condominiu.
 
@@ -230,6 +231,7 @@ e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fa�
 
 ## Cap 4. Reguli speciale în perioada efectuării lucrărilor de reparație
 
+{: start="46"}
 46. Pînă la începerea lucrărilor de reparație capitală, proprietarul este obligat să anunțe Administratorul despre inițierea lucrărilor. După caz, să instaleze în apartament un scaun WC și o chiuvetă cu un robinet, pentru asigurarea condițiilor de igienă minim necesare pentru lucrătorii ce vor efectua lucrările de reparație capitală.
 
 47. Este interzisă aruncarea gunoiului nemenajer (ghips, bucăți de beton, materiale de construcții, clei, resturi de mortar chit, grunt, adezivi etc.) în sistemul de canalizare. Persoanele care vor comite aceste fapte, sau proprietarii apartamentelor-membrii Asociației - vor fi obligate să asigure reparația sau să achite integral lucrările de reparație a daunelor produse. Deasemenea aceste persoane vor fi penalizate conform Anexei nr. 2, cu includerea acestor sume în factura lunară.
@@ -260,6 +262,7 @@ e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fa�
 
 ## Cap 5. Achitarea serviciilor. Modul de plată. Tarifele
 
+{: start="60"}
 60. Achitarea pentru serviciile prestate membrilor Asociației (apa potabilă, canalizare, lift deservire tehnică, deservire bloc locativ, reparații capitale, deservire încăperi nelocative, transportarea deșeuri, iluminare scara e.t.c) se va efectua în baza chitanțelor emise de SRL "Infocom” sau alt furnizor aprobat de Consiliul Asociației.
 
 61. Achitarea serviciilor se va efectua la orice instituție financiară din RM (Moldincombank, Moldovagroinbank (maib), OTPBank, etc.), la orice oficiu al Î.S. „Poșta Moldovei” sau prin internet banking, pînă în ultima zi lucrătoare a lunii curente pentru luna precedentă.
@@ -274,12 +277,14 @@ e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fa�
 
 ## Cap 6. Condiții de plasare legală a chiriașilor/locatarilor în Asociație
 
+{: start="66"}
 66. Membrii Asociației, care nu locuiesc în apartamentele lor și le dau în arendă (locațiune), se obligă să aducă la cunoștința chiriașilor prezentul Regulament.
 
 67. Proprietarul apartamentului/locator (membru la Asociației) va aduce la cunoștință în scris Administratorului despre faptul transmiterii în locațiune a apartamentului (în termen de 1 luna) și va încheia un contract cu chiriașul/locatarul.
 
 ## Cap 7. Penalități
 
+{: start="68"}
 68. În scopul disciplinării proprietarilor, chiriașilor, persoanelor aflate în vizită, prestatorilor de servicii etc., Asociația va aplica sancțiuni sub formă de penalități.
 
 69. Administratorul va expedia persoanei sancționate copia hotărârii de sancționare și va include penalizarea în următoarea factură (aviz de plată) a serviciilor.
@@ -290,6 +295,7 @@ e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fa�
 
 *(Notă a transcriitorului: Capitolul 8 lipsește în documentul sursă — numerotarea trece direct de la Cap. 7 la Cap. 9.)*
 
+{: start="71"}
 71. Prezentul Regulament este aprobat de Adunarea generală a membrilor A.P.C. A0120-0351 și va intra în vigoare în termen 1 lună de la aprobare, cu excepția pct. 31 care va intra în vigoare de la 01.01.2028.
 
 72. Termenul de acțiune al prezentului Regulament decurge până la lichidarea Asociației.
@@ -300,17 +306,17 @@ e) se permite montarea gratiilor și rulouri-jaluzele exterioare de culoarea fa�
 
 ## Anexa nr. 1. Modul de calcul și aplicare a tarifelor
 
-1. Tariful pentru utilizarea apei potabile și menageră se calculează conform volumului consumat și prețului unui m3 de apă, stabilit de S.A, ,,Apă Canal” (sau orice altă autoritate competentă);
+1.  Tariful pentru utilizarea apei potabile și menageră se calculează conform volumului consumat și prețului unui m3 de apă, stabilit de S.A, ,,Apă Canal” (sau orice altă autoritate competentă);
 
-2. Tariful pentru deservirea tehnică a ascensorului se aplică proporțional per locatar din apartament.
+2.  Tariful pentru deservirea tehnică a ascensorului se aplică proporțional per locatar din apartament.
 
-3. Tariful pentru deservirea Blocului locativ se aplică pentru toate apartamentele, fiind calculat în dependență de suprafața bunului.
+3.  Tariful pentru deservirea Blocului locativ se aplică pentru toate apartamentele, fiind calculat în dependență de suprafața bunului.
 
-4. Tariful pentru transportarea deșeurilor se aplică per locatar/m3.
+4.  Tariful pentru transportarea deșeurilor se aplică per locatar/m3.
 
-5. Tariful pentru deservirea interfonului se aplică per apartament, după caz.
+5.  Tariful pentru deservirea interfonului se aplică per apartament, după caz.
 
-6. Cuantumul contribuției obligatorii pentru fondul de reparație și dezvoltare se stabilește de către Adunarea Generală și se calculează pentru fiecare m2 apartament, în dependență de suprafața bunului.
+6.  Cuantumul contribuției obligatorii pentru fondul de reparație și dezvoltare se stabilește de către Adunarea Generală și se calculează pentru fiecare m2 apartament, în dependență de suprafața bunului.
 
 ## Anexa nr. 2. Penalități și Modul de aplicare a acestora
 
@@ -320,23 +326,23 @@ II. Penalitatea va fi inclusă în următoarea factură (aviz de plată) a servi
 
 III. Penalități aplicabile:
 
-1. Pentru necolectarea deșeurilor provenite de la animalele de companie și pentru încălcarea regulilor de îngrijire și deținere a animalelor – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale (încălcarea pct.20);
+1.  Pentru necolectarea deșeurilor provenite de la animalele de companie și pentru încălcarea regulilor de îngrijire și deținere a animalelor – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale (încălcarea pct.20);
 
-2. Pentru aruncarea gunoiului menajer și nemenajer (cum ar fi: pampers, pelinci, carpe, ulei, resturi de mâncare, șervețele umede și orice tip de gunoi de reparație) în căile de canalizare, sau depozitarea acestuia pe spațiile comune din condominiu – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale (încălcarea pct.26);
+2.  Pentru aruncarea gunoiului menajer și nemenajer (cum ar fi: pampers, pelinci, carpe, ulei, resturi de mâncare, șervețele umede și orice tip de gunoi de reparație) în căile de canalizare, sau depozitarea acestuia pe spațiile comune din condominiu – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale (încălcarea pct.26);
 
-3. Pentru fumatul în locuri interzise și aruncarea mucurilor/scrumului în locuri interzise – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.27);
+3.  Pentru fumatul în locuri interzise și aruncarea mucurilor/scrumului în locuri interzise – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.27);
 
-4. Pentru intervenția neautorizată asupra instalațiilor inginerești ale Asociației – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale și o penalitate de la 1 la 3 unități convenționale pentru fiecare zi de neinlăturare a încălcării (încălcarea pct.28);
+4.  Pentru intervenția neautorizată asupra instalațiilor inginerești ale Asociației – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale și o penalitate de la 1 la 3 unități convenționale pentru fiecare zi de neinlăturare a încălcării (încălcarea pct.28);
 
-5. Pentru parcarea vehiculului pe spațiile verzi – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.32 lit. a));
+5.  Pentru parcarea vehiculului pe spațiile verzi – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.32 lit. a));
 
-6. Pentru păstrarea/depozitarea buteliilor pe gaz pe întreg perimetrul Condominiului – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale (încălcarea pct.32 lit. b)), cu informarea organelor de resort;
+6.  Pentru păstrarea/depozitarea buteliilor pe gaz pe întreg perimetrul Condominiului – se va aplica o penalitate de la 10 unități pînă la 15 unități convenționale (încălcarea pct.32 lit. b)), cu informarea organelor de resort;
 
-7. Pentru aruncarea deșeurilor sau scuturarea rufelor (haine, covorașe, albituri, fețe de masă, etc,) peste fereastră sau balcon – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.32 lit. c));
+7.  Pentru aruncarea deșeurilor sau scuturarea rufelor (haine, covorașe, albituri, fețe de masă, etc,) peste fereastră sau balcon – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.32 lit. c));
 
-8. Pentru aruncarea deșeurilor casnice (pachetelor de deșeuri din apartament) în urnele de gunoi din jurul casei sau în oricare alte locuri decît zona destinată amplasării tomberoanelor de gunoi – se va aplica o penalitate de la 1 unități pînă la 5 unități convenționale (încălcarea pct.32 lit. d));
+8.  Pentru aruncarea deșeurilor casnice (pachetelor de deșeuri din apartament) în urnele de gunoi din jurul casei sau în oricare alte locuri decît zona destinată amplasării tomberoanelor de gunoi – se va aplica o penalitate de la 1 unități pînă la 5 unități convenționale (încălcarea pct.32 lit. d));
 
-9. Pentru exercitarea necesităților fiziologice de către locatari sau vizitatorii lor (urinare, defecație, etc.) în zona LUC, zona de salubrizare – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.32 lit. e));
+9.  Pentru exercitarea necesităților fiziologice de către locatari sau vizitatorii lor (urinare, defecație, etc.) în zona LUC, zona de salubrizare – se va aplica o penalitate de la 5 unități pînă la 10 unități convenționale (încălcarea pct.32 lit. e));
 
 10. Pentru conectarea hotelor în canalul de ventilare comun sau fântâna coșului de fum (de la cazane) – se va aplica o penalitate de la 20 unități pînă la 30 unități convenționale și o penalitate de la 1 la 3 unități convenționale pentru fiecare zi de neînlăturare a încălcării (încălcarea pct.32 lit. f));
 

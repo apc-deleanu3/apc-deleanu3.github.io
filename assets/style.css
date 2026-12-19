@@ -269,6 +269,16 @@ footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .doc table.stack td:first-child { display: block; padding-bottom: .3rem; font-weight: 700; }
 .doc table.stack td[data-label]::before { content: attr(data-label); color: var(--muted); font-weight: 400; white-space: normal; }
 .doc ol > li > ul { list-style: none; padding-left: .9rem; }
+/* numbered points of a regulation: number in the margin, sub-points indented under the text */
+.doc-body > ol { padding-left: 2.4rem; }
+.doc-body > ol > li { margin: 0 0 1rem; padding-left: .2rem; }
+.doc-body > ol > li::marker { font-weight: 700; font-variant-numeric: tabular-nums; }
+.doc-body > ol > li > p { margin: 0 0 .5rem; }
+.doc-body > ol > li > p:last-child { margin-bottom: 0; }
+.doc ol > li > ul.liniute { list-style: "–  "; padding-left: 1.3rem; margin: .3rem 0 .6rem; }
+.doc ol > li > ul.litere { padding-left: 0; margin: .3rem 0 .6rem; }
+.doc ul.liniute > li, .doc ul.litere > li { margin: .3rem 0; }
+.doc ul.litere > li { padding-left: 1.35em; text-indent: -1.35em; }
 .doc blockquote { margin: 0 0 1rem; padding: .7rem 1rem; border-left: 5px solid var(--pin); background: var(--paper); }
 .doc blockquote p { margin: 0; }
 .summary { border: 1px solid var(--green); background: var(--green-tint); border-radius: var(--radius-lg); padding: 1rem 1.1rem; margin: 0 0 1.25rem; }
