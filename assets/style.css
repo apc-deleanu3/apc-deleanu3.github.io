@@ -281,11 +281,11 @@ footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .doc ul.litere > li { padding-left: 1.35em; text-indent: -1.35em; }
 /* statute: point numbers in their own column, sub-points (a), 1)) indented under the text */
 .doc p.pct { padding-left: 3.4em; text-indent: -3.4em; margin: 0 0 .9rem; }
-.doc p.pct.d3 { margin-left: 3.4em; padding-left: 4.2em; text-indent: -4.2em; }
+.doc p.pct.d3 { margin-left: 1.5em; padding-left: 4.1em; text-indent: -4.1em; }
 .doc p.pct .nr { display: inline-block; min-width: 3.4em; text-indent: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
-.doc p.pct.d3 .nr { min-width: 4.2em; }
+.doc p.pct.d3 .nr { min-width: 4.1em; }
 .doc p.sub { margin: -.4rem 0 .5rem 3.4em; padding-left: 1.35em; text-indent: -1.35em; }
-.doc p.sub.in3 { margin-left: 7.6em; }
+.doc p.sub.in3 { margin-left: 5.6em; }
 .doc p.sub.sub2 { margin-left: 4.75em; }
 @media (max-width: 640px) {
   .doc p.pct, .doc p.pct.d3 { padding-left: 0; text-indent: 0; }
