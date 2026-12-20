@@ -1,12 +1,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% include csp.html %}
-<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title | default: page.titlu }} | {{ site.title }}{% endif %}</title>
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.titlu | default: page.title }} | {{ site.title }}{% endif %}</title>
 {% if page.description %}<meta name="description" content="{{ page.description | escape }}">
 {% endif %}{% if site.previzualizare %}<meta name="robots" content="noindex, nofollow">
 {% endif %}{% if page.robots %}<meta name="robots" content="{{ page.robots }}">
 {% endif %}<meta property="og:site_name" content="APC Deleanu 3">
-<meta property="og:title" content="{{ page.og_title | default: page.title | default: page.titlu | escape }}">
+<meta property="og:title" content="{{ page.og_title | default: page.titlu | default: page.title | escape }}">
 <meta property="og:description" content="{{ page.og_description | default: page.description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:type" content="website">
