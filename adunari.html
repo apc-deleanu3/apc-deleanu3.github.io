@@ -9,8 +9,21 @@ actualizat: 2026-12-06
   <main id="main" tabindex="-1">
   <h1 lang="ro">Adunările generale</h1>
   <h1 lang="ru">Общие собрания</h1>
-  <p lang="ro">Adunarea Generală a proprietarilor hotărăște bugetul, cotizațiile, lucrările și alege Consiliul. Aici găsiți următoarea adunare, cum se votează și rezultatele celor trecute.</p>
-  <p lang="ru">Общее собрание собственников решает бюджет, взносы, работы и избирает Совет. Здесь — ближайшее собрание, как голосовать и итоги прошлых собраний.</p>
+  <p lang="ro">Adunarea Generală a proprietarilor hotărăște bugetul, cotizațiile, lucrările și alege Consiliul. Aici găsiți rezultatele adunărilor trecute, următoarea adunare și cum se votează.</p>
+  <p lang="ru">Общее собрание собственников решает бюджет, взносы, работы и избирает Совет. Здесь — итоги прошедших собраний, ближайшее собрание и как голосовать.</p>
+
+  <section id="arhiva" aria-labelledby="arh-h">
+    <h2 id="arh-h"><span lang="ro">Adunările trecute</span><span lang="ru">Прошедшие собрания</span></h2>
+    <ul class="docs">
+{%- for a in site.data.adunari %}{% if a.stare == "incheiata" %}
+      <li class="card past">
+        <h3><span lang="ro">{{ a.titlu.ro }}</span><span lang="ru">{{ a.titlu.ru }}</span></h3>
+        <p><span lang="ro">{{ a.rezumat.ro }}</span><span lang="ru">{{ a.rezumat.ru }}</span></p>
+        <p class="links">{% for l in a.legaturi %}<a class="more" href="{{ l.url | relative_url }}"><span lang="ro">{{ l.ro }}</span><span lang="ru">{{ l.ru }}</span></a>{% endfor %}</p>
+      </li>
+{%- endif %}{% endfor %}
+    </ul>
+  </section>
 
 {% for a in site.data.adunari %}{% unless a.stare == "incheiata" %}
   <section class="notice assembly" id="urmatoarea" aria-labelledby="urm-h">
@@ -97,18 +110,5 @@ actualizat: 2026-12-06
       <img src="{{ site.baseurl }}/assets/qr-site.svg?v={{ site.versiune }}" alt="" width="110" height="110">
       <p><span lang="ro">Mai multe pe site: apc-deleanu3.github.io → Adunări</span><span lang="ru">Подробнее на сайте: apc-deleanu3.github.io → Собрания</span></p>
     </div>
-  </section>
-
-  <section id="arhiva" aria-labelledby="arh-h">
-    <h2 id="arh-h"><span lang="ro">Adunările trecute</span><span lang="ru">Прошедшие собрания</span></h2>
-    <ul class="docs">
-{%- for a in site.data.adunari %}{% if a.stare == "incheiata" %}
-      <li class="card past">
-        <h3><span lang="ro">{{ a.titlu.ro }}</span><span lang="ru">{{ a.titlu.ru }}</span></h3>
-        <p><span lang="ro">{{ a.rezumat.ro }}</span><span lang="ru">{{ a.rezumat.ru }}</span></p>
-        <p class="links">{% for l in a.legaturi %}<a class="more" href="{{ l.url | relative_url }}"><span lang="ro">{{ l.ro }}</span><span lang="ru">{{ l.ru }}</span></a>{% endfor %}</p>
-      </li>
-{%- endif %}{% endfor %}
-    </ul>
   </section>
   </main>

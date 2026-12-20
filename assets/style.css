@@ -71,7 +71,9 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 [id] { scroll-margin-top: 1rem; }
 a { color: var(--green-dark); text-underline-offset: .15em; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 6px var(--pin); }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+/* fields: a calm teal border and a soft halo instead of the yellow ring (Art, 20.12.2026) */
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: none; border-color: var(--green) !important; box-shadow: 0 0 0 3px var(--green-tint); }
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; }
 h1 { font-size: clamp(2rem, 6vw, 3rem); margin: .3rem 0 .6rem; letter-spacing: -.01em; }
 h2 { font-size: 1.55rem; margin: 0 0 .7rem; }

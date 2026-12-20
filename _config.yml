@@ -10,7 +10,7 @@ previzualizare: false
 markdown: kramdown
 # Versiunea fișierelor style.css, site.js, icons.svg și a celorlalte din assets/: după orice schimbare
 # a lor, puneți aici data zilei (AAAAMMZZ). Toate paginile o citesc de aici.
-versiune: "2026122013"
+versiune: "2026122014"
 defaults:
   - scope:
       path: "documente"
