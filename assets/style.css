@@ -694,8 +694,8 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
 }
 @media (max-width: 360px) { .site-head .brand { font-size: 0; gap: 0; } .site-head .brand .brand-ic { font-size: 1rem; } }
 
-/* desktop: when folded, the menu row is what stays */
-@media (min-width: 761px) {
+/* medium screens: when folded, the menu row is what stays (slimmer). The single row (≥1100px) never changes size (Art, 20.12.2026). */
+@media (min-width: 761px) and (max-width: 1099px) {
   html.head-mic .site-head .menu a { min-height: 2.75rem; }
 }
 
