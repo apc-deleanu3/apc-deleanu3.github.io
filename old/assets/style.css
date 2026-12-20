@@ -396,6 +396,6 @@ details.panel[open] > summary { margin-bottom: .6rem; }
 .btn, .warn a, .doc-link .t, #dues-out p, #ap-info, .call .who { overflow-wrap: anywhere; }
 
 /* Arhivă (20.12.2026): banda de sus a versiunii vechi a site-ului */
-.arhiva-bar { margin: 0; padding: .55rem 16px; background: #fff3c4; color: #3d2e00; border-bottom: 1px solid #e0c96a; text-align: center; font-size: .95rem; }
-.arhiva-bar a { color: #3d2e00; font-weight: 700; }
+.arhiva-bar { display: block; width: 100%; max-width: none; margin: 0; padding: .55rem 1rem; background: #f2c94c; color: #1d2733; text-align: center; font-size: .95rem; box-sizing: border-box; }
+.arhiva-bar a { color: #1d2733; }
 @media print { .arhiva-bar { display: none; } }
