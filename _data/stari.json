@@ -1,0 +1,8 @@
+{
+  "proiect":    { "cls": "draft", "ro": "Proiect — nu este în vigoare", "ru": "Проект — не действует" },
+  "adoptat":    { "cls": "ok",    "ro": "Adoptat", "ru": "Принят" },
+  "in_vigoare": { "cls": "ok",    "ro": "În vigoare", "ru": "Действует" },
+  "inlocuit":   { "cls": "old",   "ro": "Înlocuit de o versiune nouă", "ru": "Заменён новой редакцией" },
+  "rezultate":  { "cls": "info",   "ro": "Rezultate oficiale", "ru": "Официальные итоги" },
+  "arhiva":     { "cls": "old",   "ro": "Arhivă: convocare încheiată", "ru": "Архив: созыв завершён" }
+}

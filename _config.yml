@@ -1,14 +1,40 @@
 title: APC Deleanu 3
 description: Asociația de proprietari A.P.C. A0120-0351, str. Liviu Deleanu 3, Chișinău
 lang: ro
+url: https://apc-deleanu3.github.io
+# Site-ul oficial (din 20.12.2026 aici este site-ul nou). Copia de previzualizare din repo-ul apc-deleanu3/nou
+# are baseurl "/nou" și previzualizare: true (banda „Previzualizare”, noindex, formularul de sugestii oprit).
+# Versiunea veche a site-ului, păstrată ca arhivă, e în old/ (https://apc-deleanu3.github.io/old/).
+baseurl: ""
+previzualizare: false
 markdown: kramdown
+# Versiunea fișierelor style.css, site.js, icons.svg și a celorlalte din assets/: după orice schimbare
+# a lor, puneți aici data zilei (AAAAMMZZ). Toate paginile o citesc de aici.
+versiune: "2026122012"
 defaults:
   - scope:
       path: "documente"
     values:
       layout: doc
+  - scope:
+      path: "old/documente"
+    values:
+      layout: vechi-doc
+  - scope:
+      path: ""
+      type: "anunturi"
+    values:
+      layout: anunt
+      meniu: acasa
 exclude:
   - README.md
 
 kramdown:
   toc_levels: "2"
+
+# Anunțurile de durată (R5): un fișier _anunturi/AAAA-LL-ZZ-titlu.md fiecare; fiecare are pagina lui
+# (/anunturi/AAAA-LL-ZZ-titlu.html, _layouts/anunt.html), toate sunt pe anunturi.html, ultimele 3 pe pagina blocului.
+collections:
+  anunturi:
+    output: true
+    permalink: /anunturi/:name:output_ext

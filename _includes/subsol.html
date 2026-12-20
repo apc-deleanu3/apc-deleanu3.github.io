@@ -1,0 +1,27 @@
+<footer class="site-foot" id="contact" aria-labelledby="contact-h">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <p class="foot-name"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-4h4v4"/></svg>APC Deleanu 3</p>
+      <p class="addr"><span lang="ro">A.P.C. <span class="nw">A0120-0351</span><br>str. Liviu Deleanu&nbsp;3, <span class="nw">MD-2071</span>, Chișinău</span><span lang="ru">A.P.C. <span class="nw">A0120-0351</span><br>ул. Ливиу Деляну&nbsp;3, <span class="nw">MD-2071</span>, Кишинёв</span></p>
+    </div>
+    <div>
+      <h2 id="contact-h" class="foot-k"><span lang="ro">Contact</span><span lang="ru">Контакты</span></h2>
+      <p><a class="foot-mail" href="mailto:apc.deleanu3@gmail.com"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-mail"/></svg>apc.deleanu3@gmail.com</a></p>
+      <ul class="foot-list">
+        <li><a lang="ro" href="mailto:apc.deleanu3@gmail.com?subject=Problem%C4%83%20%C3%AEn%20p%C4%83r%C8%9Bile%20comune&amp;body=Ce%20nu%20func%C8%9Bioneaz%C4%83%20%28lift%2C%20lumin%C4%83%2C%20%C8%9Bevi%2C%20u%C8%99a%20de%20la%20intrare%20etc.%29%3A%0A%0AScara%3A%0AUnde%20%28etaj%2C%20subsol%2C%20intrare%29%3A%0A">Raportați o problemă în părțile comune</a><a lang="ru" href="mailto:apc.deleanu3@gmail.com?subject=%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0%20%D0%B2%20%D0%BE%D0%B1%D1%89%D0%B8%D1%85%20%D1%87%D0%B0%D1%81%D1%82%D1%8F%D1%85%20%D0%B4%D0%BE%D0%BC%D0%B0&amp;body=%D0%A7%D1%82%D0%BE%20%D0%BD%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%28%D0%BB%D0%B8%D1%84%D1%82%2C%20%D1%81%D0%B2%D0%B5%D1%82%2C%20%D1%82%D1%80%D1%83%D0%B1%D1%8B%2C%20%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B2%D0%B5%D1%80%D1%8C%20%D0%B8%20%D1%82.%20%D0%BF.%29%3A%0A%0A%D0%9F%D0%BE%D0%B4%D1%8A%D0%B5%D0%B7%D0%B4%3A%0A%D0%93%D0%B4%D0%B5%20%28%D1%8D%D1%82%D0%B0%D0%B6%2C%20%D0%BF%D0%BE%D0%B4%D0%B2%D0%B0%D0%BB%2C%20%D0%B2%D1%85%D0%BE%D0%B4%29%3A%0A">Сообщить о проблеме в общих частях дома</a><span class="hint"><span lang="ro">Lift, lumina de pe scară, țevi, ușa de la intrare: se deschide un e-mail gata completat.</span><span lang="ru">Лифт, свет в подъезде, трубы, входная дверь: откроется готовое письмо.</span></span></li>
+        <li><a href="{{ site.baseurl }}/contact.html#sugestie"><span lang="ro">Sugestie sau observație, fără nume</span><span lang="ru">Предложение или замечание без имени</span></a><span class="hint"><span lang="ro">O citesc membrii Consiliului; se șterge automat după 12 luni.</span><span lang="ru">Его читают члены Совета; удаляется автоматически через 12 месяцев.</span></span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="foot-k"><span lang="ro">Pe site</span><span lang="ru">На сайте</span></h2>
+      <ul class="foot-list">
+        <li><a class="foot-avarii" href="{{ site.baseurl }}/#avarii"><span lang="ro">Avarii și urgențe</span><span lang="ru">Аварии и экстренные службы</span></a></li>
+        <li><a href="{{ site.baseurl }}/anunturi.html"><span lang="ro">Anunțuri</span><span lang="ru">Объявления</span></a></li>
+        <li><a href="{{ site.baseurl }}/bani.html"><span lang="ro">Bani: bugetul și cum plătiți</span><span lang="ru">Деньги: бюджет и как оплатить</span></a></li>
+        <li><a href="{{ site.baseurl }}/documente.html"><span lang="ro">Documente</span><span lang="ru">Документы</span></a></li>
+        <li><a href="{{ site.baseurl }}/despre.html"><span lang="ro">Despre site: date, cookie-uri, erori</span><span lang="ru">О сайте: данные, cookie, ошибки</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot-note"><span lang="ro">Documentele se afișează și pe panoul informativ de la etajul 1 al fiecărei scări.</span><span lang="ru">Документы также висят на информационном стенде на 1-м этаже каждого подъезда.</span>{% if page.actualizat %} <span lang="ro">Pagina actualizată la {{ page.actualizat | date: "%d.%m.%Y" }}.</span><span lang="ru">Страница обновлена {{ page.actualizat | date: "%d.%m.%Y" }}.</span>{% endif %}</p>
+</footer>

@@ -2,10 +2,26 @@
 title: "Regulamentul de ordine internă"
 title_ru: "Правила внутреннего распорядка"
 description: "Regulamentul de ordine internă al A.P.C. A0120-0351, aprobat de Adunarea Generală (vot încheiat la 18.11.2026), cu regulile de zi cu zi pe scurt, în română și rusă."
+meniu: documente
+categorie: regulament
+ordine: 1
+stare: adoptat
+aprobat: "de Adunarea Generală în formă mixtă: ședința din 29.10.2026, vot prin corespondență încheiat la 18.11.2026, 129 de voturi „pentru” (proces-verbal nr. 02AB din 23.11.2026)"
+aprobat_ru: "Общим собранием в смешанной форме: заседание 29.10.2026, заочное голосование завершено 18.11.2026, 129 голосов «за» (протокол № 02AB от 23.11.2026)"
+in_vigoare: "„în termen de 1 lună de la aprobare” (pct. 71); pct. 31 – de la 01.01.2028"
+in_vigoare_ru: "«в течение 1 месяца со дня утверждения» (п. 71); п. 31 — с 01.01.2028"
+versiune: "versiune publică, fără date personale (27.09.2026)"
+versiune_ru: "публичная версия, без персональных данных (27.09.2026)"
+actualizat: 2026-11-30
+icon: i-list-details
+rezumat: "Aprobat de Adunarea Generală (vot încheiat la 18.11.2026), cu regulile de zi cu zi pe scurt"
+rezumat_ru: "Утверждены Общим собранием (голосование завершено 18.11.2026), с кратким изложением правил"
+acasa: true
+ordine_acasa: 3
 ---
 
 <div class="summary" lang="ro" markdown="1">
-### Pe scurt: regulile de zi cu zi
+<h2 class="sum-h">Pe scurt: regulile de zi cu zi</h2>
 
 *Aprobat de Adunarea Generală: vot încheiat la 18.11.2026, 129 de voturi „pentru” (procesul-verbal nr. 02AB din 23.11.2026). Intră în vigoare la o lună după aprobare; pct. 31, de la 01.01.2028 (pct. 71).*
 
@@ -20,7 +36,7 @@ description: "Regulamentul de ordine internă al A.P.C. A0120-0351, aprobat de A
 </div>
 
 <div class="summary" lang="ru" markdown="1">
-### Кратко по-русски
+<h2 class="sum-h">Кратко по-русски</h2>
 
 *Утверждены Общим собранием: голосование завершено 18.11.2026, 129 голосов «за» (протокол № 02AB от 23.11.2026). Вступают в силу через месяц после утверждения; п. 31 — с 01.01.2028 (п. 71). Официальный текст — на румынском языке.*
 

@@ -1,0 +1,6 @@
+{%- assign a = include.a -%}
+<li class="anunt" id="a-{{ a.date | date: '%Y-%m-%d' }}"{% if a.expira %} data-until="{{ a.expira }}"{% endif %}>
+  <p class="anunt-d"><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%d.%m.%Y" }}</time></p>
+  <h3><a href="{{ a.url | relative_url }}"><span lang="ro">{{ a.titlu }}</span><span lang="ru">{{ a.titlu_ru }}</span></a></h3>
+  {% if include.scurt %}<p class="anunt-more"><a href="{{ a.url | relative_url }}"><span lang="ro">Citiți anunțul</span><span lang="ru">Читать объявление</span></a></p>{% else %}{% assign hb = 'href="' | append: site.baseurl | append: '/' %}{{ a.content | replace: 'href="/', hb }}{% endif %}
+</li>

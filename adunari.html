@@ -1,0 +1,114 @@
+---
+layout: baza
+title: Adunările generale
+description: "Adunările generale ale proprietarilor de pe str. Liviu Deleanu 3: următoarea adunare, cum hotărăște adunarea, cine votează și rezultatele adunărilor trecute."
+meniu: adunari
+scripts: [adunari.js]
+actualizat: 2026-12-06
+---
+  <main id="main" tabindex="-1">
+  <h1 lang="ro">Adunările generale</h1>
+  <h1 lang="ru">Общие собрания</h1>
+  <p lang="ro">Adunarea Generală a proprietarilor hotărăște bugetul, cotizațiile, lucrările și alege Consiliul. Aici găsiți următoarea adunare, cum se votează și rezultatele celor trecute.</p>
+  <p lang="ru">Общее собрание собственников решает бюджет, взносы, работы и избирает Совет. Здесь — ближайшее собрание, как голосовать и итоги прошлых собраний.</p>
+
+{% for a in site.data.adunari %}{% unless a.stare == "incheiata" %}
+  <section class="notice assembly" id="urmatoarea" aria-labelledby="urm-h">
+    <span class="chip"><span lang="ro">{% if a.stare == "vot" %}Votul este deschis{% else %}În pregătire{% endif %}</span><span lang="ru">{% if a.stare == "vot" %}Голосование открыто{% else %}Готовится{% endif %}</span></span>
+    <h2 id="urm-h"><span lang="ro">{{ a.titlu.ro }}</span><span lang="ru">{{ a.titlu.ru }}</span></h2>
+    <dl class="facts-list">
+{%- for d in a.detalii %}
+      <div><dt><span lang="ro">{{ d.k.ro }}</span><span lang="ru">{{ d.k.ru }}</span></dt><dd><span lang="ro">{{ d.v.ro }}</span><span lang="ru">{{ d.v.ru }}</span></dd></div>
+{%- endfor %}
+    </dl>
+    <!-- P08: contorul de participare apare numai cât data/vot.json are o cifră actualizată în ultimele 5 zile -->
+    <div class="meter-wrap" id="vot-meter" hidden>
+      <p class="meter-k"></p>
+      <div class="meter" aria-hidden="true"><span class="fill"></span><span class="mark"></span></div>
+      <p class="hint"></p>
+    </div>
+  </section>
+{% endunless %}{% endfor %}
+
+  <section id="cum" aria-labelledby="cum-h">
+    <h2 id="cum-h"><span lang="ro">Cum hotărăște adunarea</span><span lang="ru">Как принимает решения собрание</span></h2>
+
+    <h3 lang="ro">Patru feluri de a hotărî</h3>
+    <h3 lang="ru">Четыре способа принять решение</h3>
+    <div class="ways">
+      <div class="card">
+        <h4 lang="ro">Ședință</h4><h4 lang="ru">Заседание</h4>
+        <p lang="ro">Proprietarii participă fizic sau online, dacă persoana poate fi identificată și poate vorbi și asculta (Legea nr.&nbsp;187/2022, art.&nbsp;36). Ședința este valabilă dacă participă proprietari cu peste jumătate din voturi. Altfel se ține o ședință repetată, între 48 de ore și 30 de zile mai târziu, valabilă cu peste un sfert din voturi.</p>
+        <p lang="ru">Собственники участвуют лично или онлайн, если человека можно идентифицировать и он может говорить и слушать (Закон № 187/2022, ст. 36). Заседание правомочно, если участвуют собственники с более чем половиной голосов. Иначе проводится повторное заседание — через 48 часов – 30 дней, правомочное при более чем четверти голосов.</p>
+        <p class="hint"><span lang="ro">Hotărârea: peste jumătate din voturile celor prezenți sau reprezentați.</span><span lang="ru">Решение: более половины голосов присутствующих или представленных.</span></p>
+      </div>
+      <div class="card">
+        <h4 lang="ro">Prin corespondență</h4><h4 lang="ru">По переписке</h4>
+        <p lang="ro">Fiecare apartament primește un buletin de vot și îl predă până la termenul din înștiințare.</p>
+        <p lang="ru">Каждая квартира получает бюллетень и сдаёт его до срока, указанного в уведомлении.</p>
+        <p class="hint"><span lang="ro">Hotărârea: peste jumătate din voturile tuturor proprietarilor, nu doar ale celor care au votat.</span><span lang="ru">Решение: более половины голосов всех собственников, а не только проголосовавших.</span></p>
+      </div>
+      <div class="card">
+        <h4 lang="ro">Formă mixtă</h4><h4 lang="ru">Смешанная форма</h4>
+        <p lang="ro">O ședință și, în paralel, vot prin buletine, ca la adunarea din 29 octombrie 2026.</p>
+        <p lang="ru">Заседание и параллельно голосование бюллетенями — как на собрании 29 октября 2026.</p>
+        <p class="hint"><span lang="ro">Hotărârea: ca prin corespondență, peste jumătate din voturile tuturor proprietarilor.</span><span lang="ru">Решение: как по переписке — более половины голосов всех собственников.</span></p>
+      </div>
+      <div class="card">
+        <h4 lang="ro">Hotărâre scrisă, fără adunare</h4><h4 lang="ru">Письменное решение без собрания</h4>
+        <p lang="ro">Proprietarii semnează direct textul hotărârii; nu se întocmește proces-verbal (art.&nbsp;34 alin.&nbsp;(9)).</p>
+        <p lang="ru">Собственники напрямую подписывают текст решения; протокол не составляется (ч. (9) ст. 34).</p>
+        <p class="hint"><span lang="ro">Hotărârea: semnăturile a cel puțin două treimi din voturile tuturor proprietarilor.</span><span lang="ru">Решение: подписи не менее двух третей голосов всех собственников.</span></p>
+      </div>
+    </div>
+
+
+    <h3 lang="ro">De la înștiințare la hotărâre</h3>
+    <h3 lang="ru">От уведомления до решения</h3>
+    <ol class="steps" lang="ro">
+      <li><strong>Convocarea.</strong> O convoacă administratorul, cel puțin o dată pe an; o pot cere și Consiliul, comisia de cenzori sau proprietarii a cel puțin 10% din apartamente (art.&nbsp;35). Orice proprietar poate cere ca un punct să fie pus pe ordinea de zi.</li>
+      <li><strong>Înștiințarea</strong> ajunge la fiecare proprietar personal, în cutia poștală, prin poștă sau electronic, pentru cine a cerut asta în scris, cu cel puțin 10 zile înainte. Ea spune data, locul, ordinea de zi, unde găsiți materialele și cvorumul. Afișul de pe panou și această pagină vă ajută să aflați, dar nu înlocuiesc înștiințarea.</li>
+      <li><strong>Votul</strong>, la ședință sau prin buletin, până la termen.</li>
+      <li><strong>Procesul-verbal</strong> se întocmește în cel mult 10 zile; cine nu este de acord poate depune o opinie separată în 3 zile (art.&nbsp;39).</li>
+      <li><strong>Hotărârile</strong> se afișează pe panoul informativ și se trimit pe e-mail celor care și-au dat adresa. Pe acest site apar rezultatele, în cifre totale.</li>
+    </ol>
+    <ol class="steps" lang="ru">
+      <li><strong>Созыв.</strong> Собрание созывает администратор не реже раза в год; потребовать созыва могут также Совет, ревизионная комиссия или собственники не менее 10% квартир (ст. 35). Любой собственник может попросить включить вопрос в повестку дня.</li>
+      <li><strong>Уведомление</strong> вручается каждому собственнику лично, в почтовый ящик, по почте или в электронном виде — тем, кто письменно об этом просил, не менее чем за 10 дней. В нём указаны дата, место, повестка дня, где найти материалы и кворум. Объявление на стенде и эта страница помогают узнать о собрании, но не заменяют уведомление.</li>
+      <li><strong>Голосование</strong> — на заседании или бюллетенем, до срока.</li>
+      <li><strong>Протокол</strong> составляется не позднее 10 дней; несогласный может подать особое мнение в течение 3 дней (ст. 39).</li>
+      <li><strong>Решения</strong> вывешиваются на информационном стенде и отправляются по e-mail тем, кто сообщил адрес. На этом сайте публикуются итоги — общими цифрами.</li>
+    </ol>
+
+    <h3 lang="ro">Cine votează și cum</h3>
+    <h3 lang="ru">Кто голосует и как</h3>
+    <ul class="paylist" lang="ro">
+      <li><strong>Un apartament = un vot.</strong> Coproprietarii aceluiași apartament completează un singur buletin.</li>
+      <li><strong>În locul proprietarului</strong> poate vota un reprezentant cu împuternicire scrisă (o persoană reprezintă cel mult 5 proprietari) sau o rudă de gradul I, fără împuternicire (art.&nbsp;38).</li>
+      <li><strong>Pe buletin</strong> marcați la fiecare punct „pentru” sau „împotrivă”. Un rând nemarcat se socotește „împotrivă” (art.&nbsp;38 alin.&nbsp;(10)). Un buletin nepredat nu ajută nicio hotărâre să treacă.</li>
+    </ul>
+    <ul class="paylist" lang="ru">
+      <li><strong>Одна квартира = один голос.</strong> Совладельцы одной квартиры заполняют один бюллетень.</li>
+      <li><strong>Вместо собственника</strong> может голосовать представитель с письменной доверенностью (один человек представляет не более 5 собственников) или родственник первой степени без доверенности (ст. 38).</li>
+      <li><strong>В бюллетене</strong> по каждому пункту отметьте «за» или «против». Строка без отметки считается голосом «против» (ч. (10) ст. 38). Несданный бюллетень не помогает принять ни одно решение.</li>
+    </ul>
+    <p class="actions"><button class="btn ghost" type="button" id="print-cum"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-printer"/></svg><span lang="ro">Tipăriți „Cum se votează” (A4)</span><span lang="ru">Распечатать «Как голосовать» (A4)</span></button></p>
+    <div class="print-only print-qr">
+      <img src="{{ site.baseurl }}/assets/qr-site.svg?v={{ site.versiune }}" alt="" width="110" height="110">
+      <p><span lang="ro">Mai multe pe site: apc-deleanu3.github.io → Adunări</span><span lang="ru">Подробнее на сайте: apc-deleanu3.github.io → Собрания</span></p>
+    </div>
+  </section>
+
+  <section id="arhiva" aria-labelledby="arh-h">
+    <h2 id="arh-h"><span lang="ro">Adunările trecute</span><span lang="ru">Прошедшие собрания</span></h2>
+    <ul class="docs">
+{%- for a in site.data.adunari %}{% if a.stare == "incheiata" %}
+      <li class="card past">
+        <h3><span lang="ro">{{ a.titlu.ro }}</span><span lang="ru">{{ a.titlu.ru }}</span></h3>
+        <p><span lang="ro">{{ a.rezumat.ro }}</span><span lang="ru">{{ a.rezumat.ru }}</span></p>
+        <p class="links">{% for l in a.legaturi %}<a class="more" href="{{ l.url | relative_url }}"><span lang="ro">{{ l.ro }}</span><span lang="ru">{{ l.ru }}</span></a>{% endfor %}</p>
+      </li>
+{%- endif %}{% endfor %}
+    </ul>
+  </section>
+  </main>

@@ -1,0 +1,6 @@
+{%- comment -%}
+  Politica de securitate a conținutului (P28): browserul încarcă numai fișiere de pe acest site.
+  Singurul script scris direct în pagină este cel din _includes/cap.html; amprenta lui este mai jos.
+  O pagină care trimite date în altă parte o declară în front matter: csp_connect (fetch) și csp_form (formular).
+{%- endcomment -%}
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NyigeFXK2e9RiLzStEK8cFfmB379tYSmcSzPl3klQMU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'{% if page.csp_connect %} {{ page.csp_connect }}{% endif %}; form-action 'self'{% if page.csp_form %} {{ page.csp_form }}{% endif %}; base-uri 'self'; object-src 'none'">

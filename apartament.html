@@ -1,0 +1,95 @@
+---
+layout: baza
+title: "Apartamentul meu"
+description: "Pentru apartamentul dvs. de la str. Liviu Deleanu 3: plata pe lună, partea din fondul de reparație, scara și următoarea adunare."
+meniu: apartament
+scripts: [apartament.js]
+---
+  <main id="main" tabindex="-1">
+  <h1 lang="ro">Apartamentul meu</h1>
+  <h1 lang="ru">Моя квартира</h1>
+  <p class="lead" lang="ro">Scrieți numărul apartamentului o dată: pagina arată cât plătiți pe lună, cât merge în fondul de reparație și scara dvs.</p>
+  <p class="lead" lang="ru">Введите номер квартиры один раз: страница покажет, сколько вы платите в месяц, сколько идёт в фонд ремонта и ваш подъезд.</p>
+
+  <section id="cotizatie" aria-labelledby="cot-h">
+    <h2 id="cot-h"><span lang="ro">Cât plătesc pe lună?</span><span lang="ru">Сколько я плачу в месяц?</span></h2>
+    <div class="grid2">
+      <div class="card">
+        <div class="field">
+          <label for="ap"><span lang="ro">Numărul apartamentului</span><span lang="ru">Номер квартиры</span></label>
+          <input id="ap" type="text" inputmode="numeric" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ex. 45">
+        </div>
+        <div class="ap-pick" id="ap-pick" aria-live="polite" hidden></div>
+        <p class="hint remember"><span lang="ro">Numărul apartamentului rămâne doar pe acest dispozitiv, ca să nu-l scrieți din nou; nu se trimite nicăieri.</span><span lang="ru">Номер квартиры сохраняется только на этом устройстве, чтобы не вводить его снова; никуда не отправляется.</span> <button class="linkbtn" type="button" data-forget="ap"><span lang="ro">Uitați apartamentul</span><span lang="ru">Забыть квартиру</span></button></p>
+        <div class="field field-next">
+          <label for="pers"><span lang="ro">Persoane în apartament</span><span lang="ru">Человек в квартире</span></label>
+          <input id="pers" type="number" inputmode="numeric" min="0" max="30" step="1" autocomplete="off">
+        </div>
+        <p class="hint"><span lang="ro">Numărul îl găsiți pe factura IMGFL, coloana „Consum”, la „Lift” și „Transportare deșeuri”. Cifra nu se salvează și nu se trimite nicăieri.</span><span lang="ru">Это число указано в счёте IMGFL, в колонке «Consum», в строках «Lift» и «Transportare deșeuri». Оно нигде не сохраняется и никуда не отправляется.</span></p>
+        <p class="hint"><span lang="ro">Suma se calculează după suprafața din registrul cadastral și după bugetul aprobat pentru 2026 și 2027. Luna de la care se plătește se anunță separat.</span><span lang="ru">Сумма рассчитывается по площади из кадастрового реестра и по бюджету, утверждённому на 2026 и 2027 годы. Месяц, с которого начинается оплата, будет объявлен отдельно.</span></p>
+        <div class="result" id="dues-out" aria-live="polite">
+          <p lang="ro">Cotizația din bugetul aprobat pentru 2026 și 2027 este de 3,70 lei pe m² pe lună: 2,70 lei asociației și 1,00 lei către IMGFL. La ea se adaugă ascensorul și deșeurile, care se plătesc pe persoană. Introduceți numărul apartamentului ca să vedeți suma exactă.</p>
+          <p lang="ru">Взнос по бюджету, утверждённому на 2026 и 2027 годы, — 3,70 лей за м² в месяц: 2,70 лей ассоциации и 1,00 лей IMGFL. К нему добавляются лифт и вывоз отходов, которые оплачиваются за каждого человека. Введите номер квартиры, чтобы увидеть точную сумму.</p>
+        </div>
+        <details class="alt">
+          <summary><span lang="ro">Calculați după suprafață (m²)</span><span lang="ru">Рассчитать по площади (м²)</span></summary>
+          <div class="field">
+            <label for="m2"><span lang="ro">Suprafața (m²)</span><span lang="ru">Площадь (м²)</span></label>
+            <input id="m2" type="number" inputmode="decimal" min="1" step="0.1">
+          </div>
+        </details>
+      </div>
+      <details class="money" id="money">
+        <summary><h3><span lang="ro">Unde merg banii</span><span lang="ru">Куда идут деньги</span></h3><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg></summary>
+        <p class="sub" id="money-sub"><span lang="ro">Din fiecare 100 lei plătiți asociației:</span><span lang="ru">Из каждых 100 лей, уплаченных ассоциации:</span></p>
+        <ol id="money-list">
+{%- for c in site.data.bani.componente %}
+          <li{% if c.cheie %} class="key"{% endif %}><span class="lbl"><span lang="ro">{{ c.ro }}</span><span lang="ru">{{ c.ru }}</span></span><span class="val">{{ c.din_100 }} lei</span><span class="bar" style="width:{{ c.lei_m2 | divided_by: site.data.bani.tarif_asociatie | times: 100 | round: 2 }}%"></span></li>
+{%- endfor %}
+        </ol>
+        <p class="hint"><span lang="ro">Suma către IMGFL (1,00 lei/m²), ascensorul și deșeurile nu intră în această împărțire.</span><span lang="ru">Сумма для IMGFL (1,00 лей/м²), лифт и вывоз отходов сюда не входят.</span></p>
+        <details class="alt">
+          <summary><span lang="ro">De ce ascensorul și deșeurile se plătesc pe persoană?</span><span lang="ru">Почему лифт и отходы оплачиваются за человека?</span></summary>
+          <p class="hint"><span lang="ro">Așa prevede Hotărârea Guvernului nr. 281/2024 (pct. 87 și 94). Tarifele le stabilesc prestatorii, nu bugetul asociației; pe factura IMGFL din august 2026: ascensor 24,15 lei, deșeuri 17,50 lei pe persoană. Cine este scutit de plata ascensorului stabilește tot Guvernul (pct. 88–89); scutirea o aplică cel care emite factura.</span><span lang="ru">Так предусмотрено Постановлением Правительства № 281/2024 (п. 87 и 94). Тарифы устанавливают поставщики услуг, а не бюджет ассоциации; по счёту IMGFL за август 2026 года: лифт 24,15 лей, отходы 17,50 лей за человека. Кто освобождён от оплаты лифта, тоже определяет Правительство (п. 88–89); освобождение применяет тот, кто выставляет счёт.</span></p>
+        </details>
+      </details>
+    </div>
+    <p><a class="more" href="bani.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-coin"/></svg><span lang="ro">Bugetul în cifre, factura explicată și cum plătiți</span><span lang="ru">Бюджет в цифрах, счёт по строкам и как оплатить</span></a></p>
+  </section>
+
+  <div class="grid2 ap-more">
+    <section class="card" id="scara" aria-labelledby="sc-h">
+      <h2 id="sc-h"><span lang="ro">Scara dvs.</span><span lang="ru">Ваш подъезд</span></h2>
+      <svg class="facade" viewBox="0 0 880 244" role="img" aria-label="Fațada blocului cu cele 6 scări"><g id="facade"></g></svg>
+      <ol class="scari" aria-hidden="true">
+        <li><span class="w" lang="ro">Scara </span><span class="w" lang="ru">Подъезд </span>1</li>
+        <li><span class="w" lang="ro">Scara </span><span class="w" lang="ru">Подъезд </span>2</li>
+        <li><span class="w" lang="ro">Scara </span><span class="w" lang="ru">Подъезд </span>3</li>
+        <li><span class="w" lang="ro">Scara </span><span class="w" lang="ru">Подъезд </span>4</li>
+        <li><span class="w" lang="ro">Scara </span><span class="w" lang="ru">Подъезд </span>5</li>
+        <li><span class="w" lang="ro">Scara </span><span class="w" lang="ru">Подъезд </span>6</li>
+      </ol>
+      <p class="hint" id="sc-out"><span lang="ro">Scara se colorează după ce scrieți numărul apartamentului.</span><span lang="ru">Подъезд подсветится, когда вы введёте номер квартиры.</span></p>
+    </section>
+    <section class="card" id="fond" aria-labelledby="fd-h">
+      <h2 id="fd-h"><span lang="ro">Partea dvs. din fondul de reparație</span><span lang="ru">Ваша доля в фонде ремонта</span></h2>
+      <div class="result" id="fond-out" aria-live="polite">
+        <p lang="ro">Din cotizația asociației, {{ site.data.bani.componente[0].lei_m2 | replace: ".", "," }} lei pe m² pe lună merg în fondul de reparație și dezvoltare, pe un cont separat. Scrieți numărul apartamentului ca să vedeți suma dvs.</p>
+        <p lang="ru">Из взноса ассоциации {{ site.data.bani.componente[0].lei_m2 | replace: ".", "," }} лей за м² в месяц идут в фонд ремонта и развития, на отдельный счёт. Введите номер квартиры, чтобы увидеть вашу сумму.</p>
+      </div>
+      <p><a class="more" href="calculator.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-tool"/></svg><span lang="ro">Cât mă costă reparațiile?</span><span lang="ru">Во сколько мне обойдётся ремонт?</span></a></p>
+    </section>
+  </div>
+
+{%- assign urm = false %}{% for a in site.data.adunari %}{% if a.stare == "pregatire" %}{% unless urm %}{% assign urm = a %}{% endunless %}{% endif %}{% endfor %}
+{%- if urm %}
+  <section class="card ap-ag" id="adunare" aria-labelledby="ag-h">
+    <h2 id="ag-h"><span lang="ro">Următoarea adunare</span><span lang="ru">Ближайшее собрание</span></h2>
+    <p class="who"><span lang="ro">{{ urm.titlu.ro }}</span><span lang="ru">{{ urm.titlu.ru }}</span></p>
+{%- for d in urm.detalii limit:1 %}
+    <p><span lang="ro">{{ d.v.ro }}</span><span lang="ru">{{ d.v.ru }}</span></p>
+{%- endfor %}
+    <p><a class="more" href="adunari.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-checkbox"/></svg><span lang="ro">Adunările și cum se votează</span><span lang="ru">Собрания и как голосовать</span></a></p>
+  </section>
+{%- endif %}
+  </main>

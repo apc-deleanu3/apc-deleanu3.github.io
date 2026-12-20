@@ -1,0 +1,37 @@
+---
+layout: baza
+title: Documente
+description: "Documentele asociației de proprietari de pe str. Liviu Deleanu 3: statutul, regulamentul, bugetul și adunările generale, cu stadiul fiecăruia, și cum cereți alte documente."
+meniu: documente
+actualizat: 2026-12-06
+---
+  <main id="main" tabindex="-1">
+  <h1 lang="ro">Documente</h1>
+  <h1 lang="ru">Документы</h1>
+  <p class="muted" lang="ro">Versiuni publice, fără date personale. Textul oficial este în limba română; fiecare document are și un rezumat în rusă. La fiecare vedeți dacă este în vigoare, adoptat sau doar proiect.</p>
+  <p class="muted" lang="ru">Публичные версии без персональных данных. Официальный текст — на румынском; у каждого документа есть краткое содержание на русском. У каждого видно, действует ли он, принят или это только проект.</p>
+{% for g in site.data.grupe_documente %}{% assign docs = site.pages | where: "categorie", g.id | sort: "ordine" %}{% if docs.size > 0 %}
+  <section class="lib" aria-labelledby="g-{{ g.id }}">
+    <h2 id="g-{{ g.id }}"><span lang="ro">{{ g.ro }}</span><span lang="ru">{{ g.ru }}</span></h2>
+    <ul class="docs">
+{%- for d in docs %}
+      {% include doc-link.html doc=d %}
+{%- endfor %}
+    </ul>
+  </section>
+{% endif %}{% endfor %}
+  <section class="lib" aria-labelledby="g-formulare">
+    <h2 id="g-formulare"><span lang="ro">Formulare</span><span lang="ru">Бланки</span></h2>
+    <p lang="ro">Împuternicirea pentru vot, cererea de informații și fișa proprietarului se vor putea descărca de aici. Până atunci le puteți cere la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</p>
+    <p lang="ru">Доверенность для голосования, запрос информации и карточку собственника можно будет скачать здесь. Пока их можно запросить по адресу <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</p>
+  </section>
+
+  <section id="cerere" aria-labelledby="cerere-h">
+    <h2 id="cerere-h"><span lang="ro">Cum cer un document</span><span lang="ru">Как запросить документ</span></h2>
+    <p lang="ro">Orice proprietar are dreptul să primească de la administratorul asociației informații despre activitatea asociației și să consulte documentele ei. Scrieți la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>. Administratorul răspunde în termen de o săptămână; dacă cererea necesită o apreciere juridică sau tehnică complexă, în termen de o lună.</p>
+    <p lang="ro">Administratorul poate refuza dacă informația sau accesul la documente ar cauza un prejudiciu intereselor legitime ale celorlalți proprietari sau ale terților. Dacă refuză, puteți cere adunării generale să hotărască dacă refuzul este întemeiat sau puteți depune o acțiune în instanța de judecată în termen de 2 săptămâni de la refuz. Cererea depusă la asociație poate fi făcută cunoscută organelor asociației și proprietarilor. (Legea nr.&nbsp;187/2022, art.&nbsp;63 alin.&nbsp;(3) și art.&nbsp;66)</p>
+    <p lang="ru">Каждый собственник вправе получать от администратора ассоциации информацию о деятельности ассоциации и знакомиться с её документами. Пишите на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>. Администратор отвечает в течение одной недели, а если запрос требует сложной юридической или технической оценки — в течение одного месяца.</p>
+    <p lang="ru">Администратор может отказать, если информация или доступ к документам нанесут ущерб законным интересам других собственников или третьих лиц. В случае отказа вы можете попросить общее собрание решить, обоснован ли отказ, или в течение 2 недель со дня отказа подать иск в суд. Запрос, поданный в ассоциацию, может быть доведён до сведения органов ассоциации и собственников. (Закон № 187/2022, ч. (3) ст. 63 и ст. 66)</p>
+    <p class="hint"><span lang="ro">Procesele-verbale ale adunărilor, contractele, rulajul contului și lista apartamentelor cu datorii (fără nume) sunt pentru proprietari, nu pentru un site deschis tuturor: unde le găsiți hotărăște adunarea generală.</span><span lang="ru">Протоколы собраний, договоры, движение по счёту и список квартир с долгами (без имён) — для собственников, а не для открытого сайта: где их найти, решает общее собрание.</span></p>
+  </section>
+  </main>

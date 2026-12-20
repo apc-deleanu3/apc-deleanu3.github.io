@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugestii | APC Deleanu 3</title>
+<meta name="description" content="Trimiteți asociației de proprietari de pe str. Liviu Deleanu 3 o sugestie sau o observație, fără nume și fără apartament.">
+<script>(function(){var d=document.documentElement,l=null,t=null;try{l=localStorage.getItem('apc-lang');t=localStorage.getItem('apc-text')}catch(e){}if(!l&&/^ru/i.test(navigator.language||''))l='ru';if(l==='ru')d.lang='ru';if(t==='mare')d.setAttribute('data-text','mare')})();</script>
+<link rel="stylesheet" href="assets/style.css?v=2026121903">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='26' height='24' fill='%238a949e'/%3E%3Crect x='13' y='20' width='6' height='10' fill='%232f7d5b'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+<p class="arhiva-bar"><span lang="ro"><strong>Versiunea veche a site-ului</strong> (arhivă, până la 20.12.2026). Site-ul actual: <a href="/">apc-deleanu3.github.io</a></span><span lang="ru"><strong>Старая версия сайта</strong> (архив, до 20.12.2026). Актуальный сайт: <a href="/">apc-deleanu3.github.io</a></span></p>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="./">APC Deleanu 3</a>
+    <div class="tools">
+      <button class="tbtn" type="button" data-text aria-pressed="false" title="Text mai mare / Крупный текст"><span aria-hidden="true">A+</span><span class="sr-only" lang="ro">Text mai mare</span><span class="sr-only" lang="ru">Крупный текст</span></button>
+      <div class="lang" role="group" aria-label="Limba / Язык">
+        <button type="button" data-lang="ro" aria-pressed="true">RO</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </div>
+  </header>
+  <nav class="crumbs"><a href="./#contact"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-arrow-left"/></svg><span lang="ro">Pagina blocului</span><span lang="ru">Страница дома</span></a></nav>
+
+  <main id="main">
+  <h1 lang="ro">Sugestii și observații</h1>
+  <h1 lang="ru">Предложения и замечания</h1>
+  <p lang="ro">Spuneți-ne ce merge bine, ce nu merge și ce ați schimba în bloc sau pe acest site. Mesajul este <strong>anonim</strong>: nu cerem date personale și nu înregistrăm adresa IP.</p>
+  <p lang="ru">Расскажите, что работает хорошо, что не работает и что бы вы изменили в доме или на этом сайте. Сообщение <strong>анонимно</strong>: мы не спрашиваем персональные данные и не записываем IP-адрес.</p>
+
+  <!-- data-endpoint: adresa aplicației web Google Apps Script (…/exec). Cât timp este goală, formularul
+       nu se arată și pagina trimite la e-mail. Nimic nu pleacă spre Google înainte de „Trimiteți mesajul”. -->
+  <form class="panel msg" id="msg-form" data-endpoint="https://script.google.com/macros/s/AKfycbwdm3LxsCWcHTYMYdzexZmL9t0XN0oDnFT5_yKvecHqbkIUxl4nZh-QbQfD4B4JrcFjEw/exec" novalidate hidden>
+    <label for="mesaj"><span lang="ro">Mesajul dvs.</span><span lang="ru">Ваше сообщение</span></label>
+    <textarea id="mesaj" name="mesaj" rows="8" maxlength="2000" required aria-describedby="mesaj-hint mesaj-count"></textarea>
+    <div class="msg-under">
+      <p class="hint" id="mesaj-hint"><span lang="ro">Nu scrieți nume, telefoane sau alte date personale.</span><span lang="ru">Не пишите имена, телефоны и другие персональные данные.</span></p>
+      <p class="hint count" id="mesaj-count">0 / 2000</p>
+    </div>
+    <!-- capcană pentru roboți: un om nu vede și nu completează acest câmp -->
+    <div class="trap" aria-hidden="true">
+      <label for="website">Website</label>
+      <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="actions">
+      <button class="btn" type="submit" id="msg-send"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-message-circle"/></svg><span lang="ro">Trimiteți mesajul</span><span lang="ru">Отправить сообщение</span></button>
+    </div>
+    <div id="msg-status" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="panel sent" id="msg-done" hidden tabindex="-1">
+    <p><strong lang="ro">Mulțumim! Mesajul a fost trimis.</strong><strong lang="ru">Спасибо! Сообщение отправлено.</strong></p>
+    <button class="btn ghost" type="button" id="msg-again"><span lang="ro">Scrieți alt mesaj</span><span lang="ru">Написать ещё</span></button>
+  </div>
+
+  <div class="panel" id="msg-off">
+    <p lang="ro">Formularul nu funcționează în acest moment. Scrieți-ne la <a href="mailto:apc.deleanu3@gmail.com?subject=Sugestie">apc.deleanu3@gmail.com</a>.</p>
+    <p lang="ru">Форма сейчас не работает. Напишите нам на <a href="mailto:apc.deleanu3@gmail.com?subject=Sugestie">apc.deleanu3@gmail.com</a>.</p>
+  </div>
+
+  <div class="msg-info">
+  <p class="hint" lang="ro">Mesajele le citesc membrii Consiliului. Se păstrează în Google Drive al asociației și se șterg automat după 12 luni. Pentru un răspuns scrieți la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>; pentru avarii sunați la numerele din <a href="./#avarii">„Avarii și urgențe”</a>.</p>
+  <p class="hint" lang="ru">Сообщения читают члены Совета. Они хранятся на Google Диске ассоциации и автоматически удаляются через 12 месяцев. Если нужен ответ, напишите на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>; при авариях звоните по номерам из раздела <a href="./#avarii">«Аварии и экстренные службы»</a>.</p>
+  </div>
+  </main>
+
+  <footer><a href="./"><span lang="ro">Înapoi la pagina blocului</span><span lang="ru">Назад на страницу дома</span></a></footer>
+</div>
+
+<script src="assets/site.js?v=20260930"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var t = APC.t;
+  var MAX = 2000, MIN_MS = 3000, opened = Date.now();
+  var form = $('msg-form'), text = $('mesaj'), count = $('mesaj-count'), status = $('msg-status');
+  var send = $('msg-send'), done = $('msg-done');
+  var endpoint = form.getAttribute('data-endpoint');
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(endpoint)) return;   // fără adresă: rămâne trimiterea la e-mail
+  form.hidden = false;
+  $('msg-off').hidden = true;
+
+  function counter() { count.textContent = text.value.length + ' / ' + MAX; }
+  text.addEventListener('input', counter);
+  counter();
+
+  function say(kind, ro, ru, withMail) {
+    status.innerHTML = '';
+    var p = document.createElement('p');
+    p.className = kind;
+    p.textContent = t(ro, ru);
+    if (withMail) {
+      p.appendChild(document.createTextNode(' '));
+      var a = document.createElement('a');
+      var note = document.createElement('span');
+      note.className = 'note';
+      note.textContent = t('Prin e-mail, mesajul nu mai este anonim.', 'По e-mail сообщение уже не анонимно.');
+      a.href = 'mailto:apc.deleanu3@gmail.com?subject=Sugestie&body=' + encodeURIComponent(text.value.slice(0, MAX));
+      a.textContent = t('trimiteți-l prin e-mail', 'отправьте его по e-mail');
+      p.appendChild(a);
+      p.appendChild(document.createTextNode('.'));
+      p.appendChild(note);
+    }
+    status.appendChild(p);
+  }
+  var last = null;
+  APC.onLang(function () { if (last) say.apply(null, last); });
+  function show(kind, ro, ru, withMail) { last = [kind, ro, ru, withMail]; say(kind, ro, ru, withMail); }
+  function fail() { show('err', 'Mesajul nu a putut fi trimis acum. Încercați mai târziu sau', 'Не удалось отправить сообщение. Попробуйте позже или', true); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (send.disabled) return;
+    var v = text.value.trim();
+    if (v.length < 3) { show('err', 'Scrieți mai întâi mesajul.', 'Сначала напишите сообщение.'); text.focus(); return; }
+    if (v.length > MAX) { show('err', 'Mesajul depășește 2000 de caractere.', 'Сообщение длиннее 2000 знаков.'); text.focus(); return; }
+    send.disabled = true;
+    show('wait', 'Se trimite…', 'Отправляется…');
+    var body = new URLSearchParams();
+    body.set('mesaj', v);
+    body.set('limba', APC.lang());
+    body.set('website', $('website').value);
+    // cine lipește un mesaj gata scris nu trebuie oprit de pragul pentru roboți: se așteaptă restul de timp
+    var wait = Math.max(0, MIN_MS + 200 - (Date.now() - opened));
+    setTimeout(function () {
+      body.set('t', String(Date.now() - opened));
+      fetch(endpoint, { method: 'POST', body: body, credentials: 'omit', referrerPolicy: 'no-referrer' })
+        .then(function (r) { return r.json(); })
+        .then(function (r) {
+          send.disabled = false;
+          if (r && r.ok) {
+            text.value = ''; counter(); last = null; status.innerHTML = '';
+            form.hidden = true; done.hidden = false; done.focus();
+          } else if (r && r.eroare === 'gol') { show('err', 'Scrieți mai întâi mesajul.', 'Сначала напишите сообщение.'); }
+          else if (r && r.eroare === 'lung') { show('err', 'Mesajul depășește 2000 de caractere.', 'Сообщение длиннее 2000 знаков.'); }
+          else fail();
+        })
+        .catch(function () { send.disabled = false; fail(); });
+    }, wait);
+  });
+
+  $('msg-again').addEventListener('click', function () {
+    done.hidden = true; form.hidden = false; opened = Date.now(); text.focus();
+  });
+})();
+</script>
+</body>
+</html>

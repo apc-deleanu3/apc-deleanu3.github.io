@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APC Deleanu 3//Adunarea Generala 29.10.2026//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ag-2026-10-29-ru@apc-deleanu3.github.io
+DTSTAMP:20261019T000000Z
+DTSTART:20261029T160000Z
+DTEND:20261029T180000Z
+SUMMARY:Общее собрание собственников (APC Deleanu
+  3)
+LOCATION:Перед подъездом 5\, ул. Ливиу Деляну 3
+ \, Кишинёв
+DESCRIPTION:Повестка дня: https://apc-deleanu3.github.io/#vot
+URL:https://apc-deleanu3.github.io/#vot
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Завтра в 18:00: Общее собрание\, перед
+  подъездом 5
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Сегодня в 18:00: Общее собрание\, пере
+ д подъездом 5
+END:VALARM
+END:VEVENT
+END:VCALENDAR

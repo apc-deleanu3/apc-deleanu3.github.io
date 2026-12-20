@@ -1,0 +1,75 @@
+---
+layout: baza
+title: Contact
+description: "Contactul asociației de proprietari de pe str. Liviu Deleanu 3, Chișinău: e-mail, problemă în părțile comune, sugestie fără nume."
+meniu: contact
+scripts: [sugestii.js]
+# formularul trimite mesajul la aplicația Google Apps Script a asociației, numai la „Trimiteți mesajul”
+csp_connect: "https://script.google.com https://script.googleusercontent.com"
+actualizat: 2026-12-20
+---
+  <main id="main" tabindex="-1">
+  <h1 lang="ro">Contact</h1>
+  <h1 lang="ru">Контакты</h1>
+  <p class="lead" lang="ro">Scrieți-ne pentru întrebări, documente sau o problemă în bloc. Pentru avarii sunați direct la numerele din <a href="{{ site.baseurl }}/#avarii">Avarii și urgențe</a>.</p>
+  <p class="lead" lang="ru">Пишите нам с вопросами, за документами или о проблеме в доме. При авариях звоните сразу по номерам из раздела <a href="{{ site.baseurl }}/#avarii">«Аварии и экстренные службы»</a>.</p>
+
+  <div class="contact-grid">
+    <section class="card contact-card" aria-labelledby="c-mail">
+      <h2 id="c-mail"><span lang="ro">E-mail</span><span lang="ru">Эл. почта</span></h2>
+      <p><a class="btn" href="mailto:apc.deleanu3@gmail.com"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-mail"/></svg>apc.deleanu3@gmail.com</a></p>
+      <p class="hint"><span lang="ro">Răspundem pe e-mail. Scrieți scara și apartamentul doar dacă întrebarea e despre apartamentul dvs.</span><span lang="ru">Отвечаем по эл. почте. Указывайте подъезд и квартиру, только если вопрос касается вашей квартиры.</span></p>
+    </section>
+    <section class="card contact-card" aria-labelledby="c-prob">
+      <h2 id="c-prob"><span lang="ro">O problemă în părțile comune</span><span lang="ru">Проблема в общих частях дома</span></h2>
+      <p><span lang="ro">Lift, lumina de pe scară, țevi, ușa de la intrare.</span><span lang="ru">Лифт, свет в подъезде, трубы, входная дверь.</span></p>
+      <p><a class="btn ghost" lang="ro" href="mailto:apc.deleanu3@gmail.com?subject=Problem%C4%83%20%C3%AEn%20p%C4%83r%C8%9Bile%20comune&amp;body=Ce%20nu%20func%C8%9Bioneaz%C4%83%20%28lift%2C%20lumin%C4%83%2C%20%C8%9Bevi%2C%20u%C8%99a%20de%20la%20intrare%20etc.%29%3A%0A%0AScara%3A%0AUnde%20%28etaj%2C%20subsol%2C%20intrare%29%3A%0A">Raportați problema</a><a class="btn ghost" lang="ru" href="mailto:apc.deleanu3@gmail.com?subject=%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0%20%D0%B2%20%D0%BE%D0%B1%D1%89%D0%B8%D1%85%20%D1%87%D0%B0%D1%81%D1%82%D1%8F%D1%85%20%D0%B4%D0%BE%D0%BC%D0%B0&amp;body=%D0%A7%D1%82%D0%BE%20%D0%BD%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%28%D0%BB%D0%B8%D1%84%D1%82%2C%20%D1%81%D0%B2%D0%B5%D1%82%2C%20%D1%82%D1%80%D1%83%D0%B1%D1%8B%2C%20%D0%B2%D1%85%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B2%D0%B5%D1%80%D1%8C%20%D0%B8%20%D1%82.%20%D0%BF.%29%3A%0A%0A%D0%9F%D0%BE%D0%B4%D1%8A%D0%B5%D0%B7%D0%B4%3A%0A%D0%93%D0%B4%D0%B5%20%28%D1%8D%D1%82%D0%B0%D0%B6%2C%20%D0%BF%D0%BE%D0%B4%D0%B2%D0%B0%D0%BB%2C%20%D0%B2%D1%85%D0%BE%D0%B4%29%3A%0A">Сообщить о проблеме</a></p>
+      <p class="hint"><span lang="ro">Se deschide un e-mail gata completat.</span><span lang="ru">Откроется готовое письмо.</span></p>
+    </section>
+  </div>
+
+  <section id="sugestie" aria-labelledby="sug-h">
+  <h2 id="sug-h"><span lang="ro">Sugestie sau observație, fără nume</span><span lang="ru">Предложение или замечание без имени</span></h2>
+  <p lang="ro">Spuneți-ne ce merge bine, ce nu merge și ce ați schimba în bloc sau pe acest site. Mesajul este <strong>anonim</strong>: nu cerem date personale și nu înregistrăm adresa IP.</p>
+  <p lang="ru">Расскажите, что работает хорошо, что не работает и что бы вы изменили в доме или на этом сайте. Сообщение <strong>анонимно</strong>: мы не спрашиваем персональные данные и не записываем IP-адрес.</p>
+
+  <!-- data-endpoint: adresa aplicației web Google Apps Script (…/exec). Cât timp este goală, formularul
+       nu se arată și pagina trimite la e-mail. Nimic nu pleacă spre Google înainte de „Trimiteți mesajul”. -->
+  <form class="panel msg" id="msg-form" data-endpoint="{% unless site.previzualizare %}https://script.google.com/macros/s/AKfycbwdm3LxsCWcHTYMYdzexZmL9t0XN0oDnFT5_yKvecHqbkIUxl4nZh-QbQfD4B4JrcFjEw/exec{% endunless %}" novalidate hidden>
+    <label for="mesaj"><span lang="ro">Mesajul dvs.</span><span lang="ru">Ваше сообщение</span></label>
+    <textarea id="mesaj" name="mesaj" rows="8" maxlength="2000" required aria-describedby="mesaj-hint mesaj-count"></textarea>
+    <div class="msg-under">
+      <p class="hint" id="mesaj-hint"><span lang="ro">Nu scrieți nume, telefoane sau alte date personale.</span><span lang="ru">Не пишите имена, телефоны и другие персональные данные.</span></p>
+      <p class="hint count" id="mesaj-count">0 / 2000</p>
+    </div>
+    <!-- capcană pentru roboți: un om nu vede și nu completează acest câmp -->
+    <div class="trap" aria-hidden="true">
+      <label for="website">Website</label>
+      <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="actions">
+      <button class="btn" type="submit" id="msg-send"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-message-circle"/></svg><span lang="ro">Trimiteți mesajul</span><span lang="ru">Отправить сообщение</span></button>
+    </div>
+    <div id="msg-status" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="panel sent" id="msg-done" hidden tabindex="-1">
+    <p><strong lang="ro">Mulțumim! Mesajul a fost trimis.</strong><strong lang="ru">Спасибо! Сообщение отправлено.</strong></p>
+    <button class="btn ghost" type="button" id="msg-again"><span lang="ro">Scrieți alt mesaj</span><span lang="ru">Написать ещё</span></button>
+  </div>
+
+  <div class="panel" id="msg-off">
+    <p lang="ro">Formularul nu funcționează în acest moment. Scrieți-ne la <a href="mailto:apc.deleanu3@gmail.com?subject=Sugestie">apc.deleanu3@gmail.com</a>.</p>
+    <p lang="ru">Форма сейчас не работает. Напишите нам на <a href="mailto:apc.deleanu3@gmail.com?subject=Sugestie">apc.deleanu3@gmail.com</a>.</p>
+  </div>
+
+  <p class="hint" lang="ro">Mesajele le citesc membrii Consiliului. Se păstrează în Google Drive al asociației și se șterg automat după 12 luni. Pentru un răspuns scrieți pe e-mail.</p>
+  <p class="hint" lang="ru">Сообщения читают члены Совета. Они хранятся на Google Диске ассоциации и автоматически удаляются через 12 месяцев. Если нужен ответ, напишите по эл. почте.</p>
+  </section>
+
+  <section aria-labelledby="c-adr">
+  <h2 id="c-adr"><span lang="ro">Asociația</span><span lang="ru">Ассоциация</span></h2>
+  <p><span lang="ro">Asociația de Proprietari din Condominiu A0120-0351 (A.P.C. <span class="nw">A0120-0351</span>), str. Liviu Deleanu&nbsp;3, <span class="nw">MD-2071</span>, Chișinău.</span><span lang="ru">Ассоциация собственников в кондоминиуме A0120-0351 (A.P.C. <span class="nw">A0120-0351</span>), ул. Ливиу Деляну&nbsp;3, <span class="nw">MD-2071</span>, Кишинёв.</span></p>
+  <p class="hint"><span lang="ro">Documentele se afișează și pe panoul informativ de la etajul 1 al fiecărei scări.</span><span lang="ru">Документы также висят на информационном стенде на 1-м этаже каждого подъезда.</span></p>
+  </section>
+  </main>

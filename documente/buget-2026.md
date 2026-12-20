@@ -2,10 +2,26 @@
 title: "Bugetul asociației 2026"
 title_ru: "Бюджет ассоциации на 2026 год"
 description: "Bugetul 2026 al A.P.C. A0120-0351, aprobat de Adunarea Generală (același și pentru 2027): cotizația lunară pe m², cheltuielile, fondul de reparație și taxa de aderare."
+meniu: bani
+categorie: buget
+ordine: 1
+stare: adoptat
+aprobat: "de Adunarea Generală în formă mixtă: ședința din 29.10.2026, vot prin corespondență încheiat la 18.11.2026; bugetul 2026 cu 123 de voturi „pentru”, același buget pentru 2027 cu 124 (proces-verbal nr. 02AB din 23.11.2026)"
+aprobat_ru: "Общим собранием в смешанной форме: заседание 29.10.2026, заочное голосование завершено 18.11.2026; бюджет на 2026 год — 123 голоса «за», такой же бюджет на 2027 год — 124 (протокол № 02AB от 23.11.2026)"
+in_vigoare: "anii 2026 și 2027; luna de la care se plătește se anunță separat"
+in_vigoare_ru: "2026 и 2027 годы; месяц, с которого начинается оплата, будет объявлен отдельно"
+versiune: "Anexa nr. 1 la buletinul de vot"
+versiune_ru: "Приложение № 1 к бюллетеню"
+actualizat: 2026-11-30
+icon: i-coin
+rezumat: "Aprobat, același și pentru 2027: cotizația pe m² și cheltuielile anuale"
+rezumat_ru: "Утверждён, такой же и на 2027 год: взнос за м² и годовые расходы"
+acasa: true
+ordine_acasa: 2
 ---
 
 <div class="summary" lang="ru" markdown="1">
-### Кратко по-русски
+<h2 class="sum-h">Кратко по-русски</h2>
 
 Бюджет утверждён Общим собранием (голосование завершено 18.11.2026; Приложение № 1 к бюллетеню), такой же бюджет — на 2027 год. Месяц, с которого начинается оплата, будет объявлен отдельно. Ежемесячный взнос: 1,00 лей/м² (IMGFL) + 2,70 лей/м² (ассоциация) = 3,70 лей/м². Из 2,70 лей: 1,35 — фонд ремонта и развития (отдельный счёт), 0,10 — резервный фонд, остальное — уборка и содержание (0,96), бухгалтерия (0,24) и непредвиденные расходы (0,05). Вступительный взнос — 100 лей с квартиры, один раз. Приложение № 1 рассчитано на 12 700 м²; фактическая площадь по кадастру — 12 779,5 м². Тарифы за м² не меняются: при 2,70 лей/м² ежемесячные платежи составляют 34 504,65 лей.
 
@@ -66,6 +82,6 @@ Factura lunară mai cuprinde servicii care nu fac parte din bugetul asociației 
 | Transportarea deșeurilor | pe persoană | 17,50 lei |
 | Radio | pe punct de radio, dacă îl aveți | 8,46 lei |
 
-Ascensorul și deșeurile se plătesc după numărul de persoane, nu după suprafață (Hotărârea Guvernului nr. 281/2024, pct. 87 și 94). Tarifele sunt cele de pe factura IMGFL din august 2026. Suma pentru apartamentul dvs., cu numărul de persoane, o vedeți în [calculatorul de pe pagina principală]({{ '/' | relative_url }}#cotizatie).
+Ascensorul și deșeurile se plătesc după numărul de persoane, nu după suprafață (Hotărârea Guvernului nr. 281/2024, pct. 87 și 94). Tarifele sunt cele de pe factura IMGFL din august 2026. Suma pentru apartamentul dvs., cu numărul de persoane, o vedeți în [calculatorul din pagina „Apartamentul meu”]({{ '/apartament.html' | relative_url }}#cotizatie).
 
 Exemplu: un apartament de 50 m² cu 2 persoane plătește 135,00 lei asociației + 50,00 lei IMGFL + 2 × 41,65 lei pentru ascensor și deșeuri = **268,30 lei pe lună**.

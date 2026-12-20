@@ -2,6 +2,19 @@
 title: "Adunarea Generală din 20 septembrie 2026 — ordinea de zi"
 title_ru: "Общее собрание 20 сентября 2026 — повестка дня"
 description: "Ordinea de zi a Adunării Generale din 20 septembrie 2026 a A.P.C. A0120-0351, cum se votează și unde se predă buletinul (termen: 5 octombrie 2026, ora 20:00)."
+meniu: adunari
+categorie: adunari
+ordine: 1
+data_adunarii: 2026-09-20
+stare: arhiva
+versiune: "Adunarea Generală din 20 septembrie 2026 (termen de vot: 05.10.2026); nu a întrunit cvorumul"
+versiune_ru: "Общее собрание 20 сентября 2026 (срок голосования — 05.10.2026); кворум не собран"
+actualizat: 2026-12-20
+icon: i-checkbox
+rezumat: "Adunarea Generală din 20 septembrie 2026, care nu a întrunit cvorumul"
+rezumat_ru: "Общее собрание 20 сентября 2026, на котором не был собран кворум"
+acasa: false
+ordine_acasa: 9
 ---
 
 <div class="facts" data-from="2026-10-05T20:00:00+03:00">
@@ -10,7 +23,7 @@ description: "Ordinea de zi a Adunării Generale din 20 septembrie 2026 a A.P.C.
 </div>
 
 <div class="summary" lang="ru" markdown="1">
-### Кратко по-русски
+<h2 class="sum-h">Кратко по-русски</h2>
 
 **Срок сдачи бюллетеней — не позднее 20:00 понедельника, 5 октября 2026.** Бюллетень сдаётся члену Совета — в почтовый ящик или лично; список членов Совета с телефонами — на обороте бюллетеня.
 

@@ -1,0 +1,21 @@
+---
+layout: baza
+title: Anunțuri
+description: "Anunțurile de durată ale asociației de proprietari de pe str. Liviu Deleanu 3: adunări, termene, lucrări, avarii programate."
+meniu: acasa
+actualizat: 2026-12-20
+---
+  <main id="main" tabindex="-1">
+  <h1 lang="ro">Anunțuri</h1>
+  <h1 lang="ru">Объявления</h1>
+  <p lang="ro">Anunțurile care contează mai mult de câteva zile: adunări, termene, lucrări, opriri programate. Fiecare dispare singur după data lui. Anunțurile de zi cu zi rămân pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul din scară.</p>
+  <p lang="ru">Объявления, которые важны дольше нескольких дней: собрания, сроки, работы, плановые отключения. Каждое исчезает само после своей даты. Повседневные объявления — в Viber-канале «Anunțuri APC Deleanu 3» и на стенде в подъезде.</p>
+  <ul class="anunturi">
+{%- assign lista = site.anunturi | sort: "date" | reverse %}{% assign fixate = lista | where: "fixat", true %}
+{%- for a in fixate %}
+    {% include anunt.html a=a %}
+{%- endfor %}{% for a in lista %}{% unless a.fixat %}
+    {% include anunt.html a=a %}
+{%- endunless %}{% endfor %}
+  </ul>
+  </main>

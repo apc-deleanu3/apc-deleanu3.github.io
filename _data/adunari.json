@@ -1,0 +1,55 @@
+[
+  {
+    "id": "2027-anuala",
+    "stare": "pregatire",
+    "titlu": { "ro": "Adunarea Generală anuală 2027", "ru": "Годовое общее собрание 2027" },
+    "detalii": [
+      { "k": { "ro": "Când", "ru": "Когда" },
+        "v": { "ro": "Data nu este stabilită încă. Ziua, ora și locul se anunță cu cel puțin 10 zile înainte, pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ din fiecare scară.",
+               "ru": "Дата ещё не определена. День, время и место объявляются не менее чем за 10 дней — в Viber-канале «Anunțuri APC Deleanu 3» и на информационном стенде в каждом подъезде." } },
+      { "k": { "ro": "Ordinea de zi și forma", "ru": "Повестка и форма" },
+        "v": { "ro": "Se publică aici și în înștiințare, odată cu data adunării.",
+               "ru": "Публикуются здесь и в уведомлении вместе с датой собрания." } },
+      { "k": { "ro": "Buletinul de vot", "ru": "Бюллетень" },
+        "v": { "ro": "Unde și până când se predă se scrie în înștiințare.",
+               "ru": "Где и до какого срока его сдать — указано в уведомлении." } }
+    ],
+    "note_interne": []
+  },
+  {
+    "id": "2026-10-29",
+    "stare": "incheiata",
+    "data": "2026-10-29",
+    "titlu": { "ro": "Adunarea Generală din 29 octombrie 2026", "ru": "Общее собрание 29 октября 2026" },
+    "acasa": {
+      "_cum": "Caseta verde de sus de pe pagina principală: se arată prima adunare din listă care are acest câmp; pasul următor, punctat, vine din adunarea în pregătire, numai dacă aceasta are câmpul acasa_pas (data hotărâtă). „prag”: cvorumul, marcat pe bară.",
+      "eticheta": { "ro": "vot încheiat 18.11.2026", "ru": "голосование завершено 18.11.2026" },
+      "titlu": { "ro": "Bugetul și Regulamentul au fost adoptate", "ru": "Бюджет и Правила приняты" },
+      "voturi": 130, "din": 222, "prag": 112,
+      "pasi": [
+        { "data": "29.10", "ro": "ședința", "ru": "заседание" },
+        { "data": "18.11", "ro": "votul încheiat", "ru": "голосование завершено" },
+        { "data": "28.11", "ro": "rezultatele publicate", "ru": "итоги опубликованы" }
+      ],
+      "buton": { "url": "/documente/rezultate-adunare-2026-10-29.html", "ro": "Rezultatele pe puncte", "ru": "Итоги по пунктам" }
+    },
+    "rezumat": { "ro": "Formă mixtă: ședința din 29.10.2026, în fața scării 5, și vot prin corespondență până la 18.11.2026. Au votat proprietarii a 130 din 222 de apartamente. Adoptate: bugetul pentru 2026 și 2027, Regulamentul și celelalte hotărâri, în afară de revocarea unui membru al Consiliului; doi membri noi aleși în Consiliu. Proces-verbal nr. 02AB din 23.11.2026.",
+                 "ru": "Смешанная форма: заседание 29.10.2026 перед подъездом 5 и голосование по переписке до 18.11.2026. Проголосовали собственники 130 из 222 квартир. Приняты бюджет на 2026 и 2027 годы, Правила и остальные решения, кроме отзыва члена Совета; в Совет избраны два новых члена. Протокол № 02AB от 23.11.2026." },
+    "legaturi": [
+      { "url": "/documente/rezultate-adunare-2026-10-29.html", "ro": "Rezultatele votului", "ru": "Итоги голосования" },
+      { "url": "/documente/buget-2026.html", "ro": "Bugetul adoptat", "ru": "Принятый бюджет" },
+      { "url": "/documente/regulament.html", "ro": "Regulamentul adoptat", "ru": "Принятые Правила" }
+    ]
+  },
+  {
+    "id": "2026-09",
+    "stare": "incheiata",
+    "data": "2026-09-20",
+    "titlu": { "ro": "Adunarea Generală din 20 septembrie 2026", "ru": "Общее собрание 20 сентября 2026" },
+    "rezumat": { "ro": "Adunarea din 20.09.2026 și cea repetată din 23.09.2026, cu vot prin buletine până la 05.10.2026, nu au întrunit cvorumul.",
+                 "ru": "Собрание 20.09.2026 и повторное собрание 23.09.2026, с голосованием бюллетенями до 05.10.2026, не собрали кворум." },
+    "legaturi": [
+      { "url": "/documente/adunarea-generala-2026.html", "ro": "Ordinea de zi și regulile de atunci", "ru": "Повестка и правила того созыва" }
+    ]
+  }
+]

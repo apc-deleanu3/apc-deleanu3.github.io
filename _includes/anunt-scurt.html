@@ -1,0 +1,4 @@
+{%- comment -%} Un anunț pe pagina blocului: ziua, luna și titlul, cu legătură spre pagina lui. {%- endcomment -%}
+{%- assign a = include.a -%}{%- assign luni_ro = "ian.,feb.,mar.,apr.,mai,iun.,iul.,aug.,sept.,oct.,nov.,dec." | split: "," -%}{%- assign luni_ru = "янв.,февр.,марта,апр.,мая,июня,июля,авг.,сент.,окт.,нояб.,дек." | split: "," -%}
+{%- assign zi = a.date | date: "%d" | plus: 0 -%}{%- assign luna = a.date | date: "%m" | plus: 0 | minus: 1 %}
+          <li{% if a.expira %} data-until="{{ a.expira }}"{% endif %}><a href="{{ a.url | relative_url }}"><span class="zi">{{ zi }}<small><span lang="ro">{{ luni_ro[luna] }}</span><span lang="ru">{{ luni_ru[luna] }}</span></small></span><span><span lang="ro">{{ a.titlu }}</span><span lang="ru">{{ a.titlu_ru }}</span></span></a></li>

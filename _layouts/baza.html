@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+{% include cap.html %}
+</head>
+<body id="top">
+<a class="skip" href="#main"><span lang="ro">Salt la conținut</span><span lang="ru">Перейти к содержанию</span></a>
+{% if site.previzualizare %}<p class="preview-bar"><span lang="ro"><strong>Previzualizare</strong>, nu este site-ul oficial. Site-ul oficial: <a href="https://apc-deleanu3.github.io/">apc-deleanu3.github.io</a></span><span lang="ru"><strong>Предварительная версия</strong>, не официальный сайт. Официальный сайт: <a href="https://apc-deleanu3.github.io/">apc-deleanu3.github.io</a></span></p>
+{% endif %}<header class="site-head">
+  <div class="wrap topbar">
+    <a class="brand" href="{{ site.baseurl }}/"><svg class="ic brand-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-4h4v4"/></svg>APC Deleanu 3</a>
+{% unless page.fara_meniu %}    <div class="head-menu">{% include meniu.html %}</div>
+{% endunless %}    <div class="tools">
+      <button class="tbtn tema" type="button" data-tema title="Luminos sau întunecat / Светлая или тёмная тема"><svg class="ic i-dark" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-moon"/></svg><svg class="ic i-light" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-sun"/></svg><span class="sr-only i-dark" lang="ro">Treceți la fundal întunecat</span><span class="sr-only i-dark" lang="ru">Включить тёмную тему</span><span class="sr-only i-light" lang="ro">Treceți la fundal luminos</span><span class="sr-only i-light" lang="ru">Включить светлую тему</span></button>
+      <button class="tbtn" type="button" data-text aria-pressed="false" title="Text mai mare / Крупный текст"><span aria-hidden="true">A+</span><span class="sr-only" lang="ro">Text mai mare</span><span class="sr-only" lang="ru">Крупный текст</span></button>
+      <div class="lang" role="group" aria-label="Limba / Язык">
+        <button type="button" data-lang="ro" aria-pressed="true">RO</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+{{ content }}
+</div>
+<div class="foot-band"><div class="wrap">
+{% include subsol.html %}
+</div></div>
+{% unless page.fara_meniu %}{% include bara-jos.html %}{% endunless %}
+<a class="to-top" href="#top"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-arrow-up"/></svg><span lang="ro">Sus</span><span lang="ru">Наверх</span></a>
+<script src="{{ site.baseurl }}/assets/site.js?v={{ site.versiune }}"></script>
+{% for s in page.scripts %}<script src="{{ site.baseurl }}/assets/{{ s }}?v={{ site.versiune }}"></script>
+{% endfor %}</body>
+</html>

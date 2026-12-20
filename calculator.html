@@ -1,29 +1,13 @@
-<!DOCTYPE html>
-<html lang="ro">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cât mă costă reparațiile? | APC Deleanu 3</title>
-<meta name="description" content="Costul reparațiilor la str. Liviu Deleanu 3, împărțit pe apartamente după suprafață: partea apartamentului dvs. și o simulare.">
-<script>(function(){var d=document.documentElement,l=null,t=null;try{l=localStorage.getItem('apc-lang');t=localStorage.getItem('apc-text')}catch(e){}if(!l&&/^ru/i.test(navigator.language||''))l='ru';if(l==='ru')d.lang='ru';if(t==='mare')d.setAttribute('data-text','mare')})();</script>
-<link rel="stylesheet" href="assets/style.css?v=2026121903">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='26' height='24' fill='%238a949e'/%3E%3Crect x='13' y='20' width='6' height='10' fill='%232f7d5b'/%3E%3C/svg%3E">
-</head>
-<body id="top">
-<div class="wrap">
-  <header class="topbar">
-    <a class="brand" href="./">APC Deleanu 3</a>
-    <div class="tools">
-      <button class="tbtn" type="button" data-text aria-pressed="false" title="Text mai mare / Крупный текст"><span aria-hidden="true">A+</span><span class="sr-only" lang="ro">Text mai mare</span><span class="sr-only" lang="ru">Крупный текст</span></button>
-      <div class="lang" role="group" aria-label="Limba / Язык">
-        <button type="button" data-lang="ro" aria-pressed="true">RO</button>
-        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
-      </div>
-    </div>
-  </header>
-  <nav class="crumbs"><a href="./#reparatii"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-arrow-left"/></svg><span lang="ro">Pagina blocului</span><span lang="ru">Страница дома</span></a></nav>
+---
+layout: baza
+title: "Cât mă costă reparațiile?"
+description: "Costul reparațiilor la str. Liviu Deleanu 3, împărțit pe apartamente după suprafață: partea apartamentului dvs. și o simulare."
+meniu: apartament
+scripts: [calculator.js]
+---
+  <nav class="crumbs"><a href="{{ site.baseurl }}/apartament.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-arrow-left"/></svg><span lang="ro">Apartamentul meu</span><span lang="ru">Моя квартира</span></a></nav>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
   <h1 lang="ro">Cât mă costă reparațiile?</h1>
   <h1 lang="ru">Во сколько мне обойдётся ремонт?</h1>
   <p lang="ro">Costul fiecărei lucrări se împarte între apartamente proporțional cu suprafața. Dacă Adunarea Generală hotărăște ca o lucrare să fie plătită doar de o scară, costul se împarte între apartamentele acelei scări.</p>
@@ -36,6 +20,7 @@
     </div>
     <div class="ap-pick" id="ap-pick" aria-live="polite" hidden></div>
     <p class="hint" id="ap-info" aria-live="polite"></p>
+    <p class="hint remember"><span lang="ro">Numărul apartamentului și simularea rămân doar pe acest dispozitiv; nu se trimit nicăieri.</span><span lang="ru">Номер квартиры и расчёт сохраняются только на этом устройстве и никуда не отправляются.</span> <button class="linkbtn" type="button" data-forget="ap"><span lang="ro">Uitați apartamentul și simularea</span><span lang="ru">Забыть квартиру и расчёт</span></button></p>
   </div>
 
   <div class="panel" id="official">
@@ -57,11 +42,11 @@
   </div>
 
   <details class="panel" id="sim">
-    <summary><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-chevron-right"/></svg><span lang="ro">Simulare: adăugați lucrări și vedeți calculul</span><span lang="ru">Расчёт на примере: добавьте работы</span></summary>
+    <summary><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg><span lang="ro">Simulare: adăugați lucrări și vedeți calculul</span><span lang="ru">Расчёт на примере: добавьте работы</span></summary>
     <p class="hint" lang="ro">O simulare nu este o decizie a asociației. Datele rămân doar pe acest dispozitiv.</p>
     <p class="hint" lang="ru">Расчёт на примере — не решение ассоциации. Данные остаются только на этом устройстве.</p>
     <div id="work-list"></div>
-    <button class="btn ghost" id="add" type="button"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-plus"/></svg><span lang="ro">Adăugați o lucrare</span><span lang="ru">Добавить работу</span></button>
+    <button class="btn ghost" id="add" type="button"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-plus"/></svg><span lang="ro">Adăugați o lucrare</span><span lang="ru">Добавить работу</span></button>
     <div class="row">
       <div>
         <label for="fund"><span lang="ro">Acoperit din fondul de reparație (lei)</span><span lang="ru">Покрывается из фонда ремонта (лей)</span></label>
@@ -83,10 +68,10 @@
   </details>
 
   <details class="panel" id="all-ap">
-    <summary><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-chevron-right"/></svg><span lang="ro">Toate apartamentele (tabel și CSV)</span><span lang="ru">Все квартиры (таблица и CSV)</span></summary>
+    <summary><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg><span lang="ro">Toate apartamentele (tabel și CSV)</span><span lang="ru">Все квартиры (таблица и CSV)</span></summary>
     <p class="hint" lang="ro">Rezultatul simulării de mai sus, pentru fiecare apartament.</p>
     <p class="hint" lang="ru">Результат расчёта выше для каждой квартиры.</p>
-    <p><button class="btn ghost" id="csv" type="button"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-download"/></svg><span lang="ro">Descărcați CSV</span><span lang="ru">Скачать CSV</span></button></p>
+    <p><button class="btn ghost" id="csv" type="button"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-download"/></svg><span lang="ro">Descărcați CSV</span><span lang="ru">Скачать CSV</span></button></p>
     <div class="tbl-wrap" tabindex="0" role="region" aria-label="Toate apartamentele / Все квартиры">
     <table class="tbl" id="all">
       <thead><tr>
@@ -104,184 +89,3 @@
   </details>
 
   </main>
-
-  <footer><a href="./"><span lang="ro">Înapoi la pagina blocului</span><span lang="ru">Назад на страницу дома</span></a></footer>
-</div>
-<a class="to-top" href="#top"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-arrow-up"/></svg><span lang="ro">Sus</span><span lang="ru">Наверх</span></a>
-
-<script src="assets/site.js?v=20260930"></script>
-<script>
-(function () {
-  var $ = function (id) { return document.getElementById(id); };
-  var t = APC.t, fmt = APC.fmt, lei = function (n) { return fmt(n) + t(' lei', ' лей'); };
-  var num = function (v) { return parseFloat(String(v).replace(/\s/g, '').replace(',', '.')) || 0; };
-  var norm = APC.apKey;
-  var APTS = [], BYKEY = {}, OFFICIAL = [], SIM = [];
-
-  function scopeName(sc) { return sc ? t('Scara ', 'Подъезд ') + sc : t('Tot blocul', 'Весь дом'); }
-
-  // split each active work's cost by surface among the apartments it concerns
-  function split(works, fund, months) {
-    var active = works.filter(function (w) { return w.on !== false && w.cost > 0; });
-    var total = active.reduce(function (s, w) { return s + w.cost; }, 0);
-    fund = Math.min(Math.max(fund || 0, 0), total);
-    var ratio = total > 0 ? (total - fund) / total : 0;
-    var shares = {};
-    APTS.forEach(function (a) { shares[a.key] = { a: a, total: 0, parts: [] }; });
-    active.forEach(function (w) {
-      var scope = APTS.filter(function (a) { return !w.scara || a.sc === w.scara; });
-      var m2 = scope.reduce(function (s, a) { return s + a.m2; }, 0);
-      scope.forEach(function (a) {
-        var v = m2 > 0 ? Math.round(w.cost * ratio * a.m2 / m2 * 100) / 100 : 0;
-        shares[a.key].total += v; shares[a.key].parts.push({ name: w.name || '—', name_ru: w.name_ru, scara: w.scara, v: v });
-      });
-    });
-    var payingM2 = APTS.reduce(function (s, a) { return s + (shares[a.key].parts.length ? a.m2 : 0); }, 0);
-    return { total: total, split: total - fund, perM2: payingM2 ? (total - fund) / payingM2 : 0, shares: shares, months: Math.max(1, months || 1) };
-  }
-
-  function receipt(el, res, emptyText) {
-    el.innerHTML = '';
-    var a = BYKEY[norm($('ap').value)];
-    if (!a) { var p = document.createElement('p'); p.className = 'hint'; p.textContent = t('Introduceți numărul apartamentului mai sus ca să vedeți partea dvs.', 'Введите номер квартиры выше, чтобы увидеть вашу долю.'); el.appendChild(p); return; }
-    var s = res.shares[a.key];
-    if (!s.parts.length) { var q = document.createElement('p'); q.className = 'hint'; q.textContent = emptyText; el.appendChild(q); return; }
-    var ul = document.createElement('ul'); ul.className = 'works';
-    s.parts.forEach(function (part) {
-      var li = document.createElement('li'), left = document.createElement('span'), sc = document.createElement('span'), sum = document.createElement('span');
-      left.textContent = t(part.name, part.name_ru || part.name); sc.className = 'scope'; sc.textContent = scopeName(part.scara); left.appendChild(sc);
-      sum.className = 'sum'; sum.textContent = lei(part.v);
-      li.appendChild(left); li.appendChild(sum); ul.appendChild(li);
-    });
-    var tot = document.createElement('li'); tot.className = 'total';
-    var l1 = document.createElement('span'); l1.textContent = t('Total pentru apartamentul ', 'Итого для квартиры ') + a.ap;
-    var l2 = document.createElement('span'); l2.className = 'sum'; l2.textContent = lei(s.total);
-    tot.appendChild(l1); tot.appendChild(l2); ul.appendChild(tot);
-    el.appendChild(ul);
-    if (res.months > 1) { var m = document.createElement('p'); m.className = 'hint'; m.textContent = t('În ' + res.months + ' rate: ' + fmt(s.total / res.months) + ' lei pe lună.', 'В рассрочку на ' + res.months + ' мес.: ' + fmt(s.total / res.months) + ' лей в месяц.'); el.appendChild(m); }
-  }
-
-  function apInfo() {
-    var raw = $('ap').value.trim(), a = BYKEY[norm(raw)], el = $('ap-info');
-    el.style.color = '';
-    if (!raw) { el.textContent = t('Suma se calculează după suprafața din registrul cadastral.', 'Сумма рассчитывается по площади из кадастрового реестра.'); return; }
-    if (!a) { if (APTS.length) { el.textContent = t('Nu am găsit apartamentul „' + raw + '”. Verificați numărul (de exemplu 45 sau 24a).', 'Квартира «' + raw + '» не найдена. Проверьте номер (например, 45 или 24a).'); el.style.color = 'var(--danger)'; } return; }
-    el.textContent = t('Apartamentul ' + a.ap + ' · scara ' + a.sc + ' · ' + fmt(a.m2) + ' m²', 'Квартира ' + a.ap + ' · подъезд ' + a.sc + ' · ' + fmt(a.m2) + ' м²');
-    APC.store.set('apc-ap', a.ap);
-  }
-
-  function renderOfficial() {
-    if (!OFFICIAL.length) { $('off-none').hidden = false; $('off-some').hidden = true; return; }
-    $('off-none').hidden = true; $('off-some').hidden = false;
-    var ul = $('off-list'); ul.innerHTML = '';
-    var total = 0;
-    OFFICIAL.forEach(function (w) {
-      var li = document.createElement('li'), left = document.createElement('span'), sc = document.createElement('span'), sum = document.createElement('span');
-      left.textContent = t(w.name, w.name_ru || w.name); sc.className = 'scope'; sc.textContent = scopeName(w.scara); left.appendChild(sc);
-      sum.className = 'sum'; sum.textContent = lei(w.cost); total += w.cost;
-      li.appendChild(left); li.appendChild(sum); ul.appendChild(li);
-    });
-    var tl = document.createElement('li'); tl.className = 'total';
-    var a1 = document.createElement('span'); a1.textContent = t('Total', 'Итого');
-    var a2 = document.createElement('span'); a2.className = 'sum'; a2.textContent = lei(total);
-    tl.appendChild(a1); tl.appendChild(a2); ul.appendChild(tl);
-    receipt($('off-mine'), split(OFFICIAL, 0, 1), t('Lucrările aprobate nu privesc scara dvs.', 'Утверждённые работы не касаются вашего подъезда.'));
-  }
-
-  // simulation editor: every field has a visible label, on phones too
-  function renderWorks() {
-    var box = $('work-list'); box.innerHTML = '';
-    SIM.forEach(function (w, i) {
-      var id = 'w' + i, card = document.createElement('div'); card.className = 'work';
-      var opts = '<option value="0">' + t('Tot blocul', 'Весь дом') + '</option>';
-      for (var s = 1; s <= 6; s++) opts += '<option value="' + s + '"' + (w.scara === s ? ' selected' : '') + '>' + t('Scara ', 'Подъезд ') + s + '</option>';
-      card.innerHTML =
-        '<div class="name"><label for="' + id + 'n"></label><input type="text" id="' + id + 'n"></div>' +
-        '<div><label for="' + id + 's"></label><select id="' + id + 's">' + opts + '</select></div>' +
-        '<div><label for="' + id + 'c"></label><input type="number" id="' + id + 'c" min="0" step="100" inputmode="decimal"></div>' +
-        '<div class="opts"><label class="check"><input type="checkbox" id="' + id + 'o"><span></span></label>' +
-        '<button class="del" type="button"><svg class="ic" aria-hidden="true"><use xlink:href="assets/icons.svg?v=20260930#i-trash"/></svg><span></span></button></div>';
-      var q = function (sel) { return card.querySelector(sel); };
-      q('label[for="' + id + 'n"]').textContent = t('Lucrarea', 'Работа');
-      q('label[for="' + id + 's"]').textContent = t('Pentru', 'Для');
-      q('label[for="' + id + 'c"]').textContent = t('Cost (lei)', 'Стоимость (лей)');
-      q('.check span').textContent = t('Inclusă în calcul', 'Учитывать в расчёте');
-      q('.del span').textContent = t('Ștergeți', 'Удалить');
-      var nameIn = q('#' + id + 'n'), costIn = q('#' + id + 'c'), onIn = q('#' + id + 'o'), scIn = q('#' + id + 's');
-      nameIn.value = w.name || ''; nameIn.placeholder = t('ex. Hidroizolarea acoperișului', 'напр. Гидроизоляция крыши');
-      costIn.value = w.cost || ''; onIn.checked = w.on !== false;
-      nameIn.addEventListener('input', function () { w.name = nameIn.value; calc(); });
-      costIn.addEventListener('input', function () { w.cost = num(costIn.value); calc(); });
-      onIn.addEventListener('change', function () { w.on = onIn.checked; calc(); });
-      scIn.addEventListener('change', function () { w.scara = parseInt(scIn.value, 10); calc(); });
-      q('.del').addEventListener('click', function () { SIM.splice(i, 1); renderWorks(); calc(); $('add').focus(); });
-      box.appendChild(card);
-    });
-  }
-
-  var last = null;
-  function calc() {
-    var res = split(SIM, num($('fund').value), Math.round(num($('months').value)) || 1);
-    last = res;
-    $('t-total').textContent = lei(res.total);
-    $('t-split').textContent = lei(res.split);
-    $('t-m2').textContent = lei(res.perM2);
-    receipt($('sim-mine'), res, t('Lucrările din simulare nu privesc scara dvs.', 'Работы в расчёте не касаются вашего подъезда.'));
-    var mine = norm($('ap').value), rows = '';
-    APTS.forEach(function (a) {
-      var tot = res.shares[a.key].total;
-      rows += '<tr' + (a.key === mine ? ' class="mine"' : '') + '><td>' + a.ap + '</td><td>' + a.sc + '</td><td class="num">' + fmt(a.m2) + '</td><td class="num">' + fmt(tot) + '</td><td class="num">' + fmt(tot / res.months) + '</td></tr>';
-    });
-    document.querySelector('#all tbody').innerHTML = rows;
-    APC.store.set('apc-repairs', JSON.stringify({ r: SIM, f: $('fund').value, m: $('months').value }));
-  }
-
-  function csv() {
-    if (!last) return;
-    var rows = [['apartament', 'scara', 'suprafata_m2', 'total_lei', 'pe_luna_lei']];
-    var dec = function (n) { return n.toFixed(2).replace('.', ','); };
-    APTS.forEach(function (a) { var tot = last.shares[a.key].total; rows.push([a.ap, a.sc, dec(a.m2), dec(tot), dec(tot / last.months)]); });
-    var link = document.createElement('a');
-    link.href = URL.createObjectURL(new Blob(['﻿' + rows.map(function (r) { return r.join(';'); }).join('\n')], { type: 'text/csv;charset=utf-8' }));
-    link.download = 'reparatii-pe-apartamente.csv'; document.body.appendChild(link); link.click(); link.remove();
-    setTimeout(function () { URL.revokeObjectURL(link.href); }, 2000);
-  }
-
-  $('add').addEventListener('click', function () {
-    SIM.push({ on: true, name: '', scara: 0, cost: 0 }); renderWorks(); calc();
-    var inputs = document.querySelectorAll('#work-list input[type=text]'); if (inputs.length) inputs[inputs.length - 1].focus();
-  });
-  $('open-sim').addEventListener('click', function () { $('sim').open = true; $('sim').scrollIntoView(); if (!SIM.length) $('add').click(); });
-  $('fund').addEventListener('input', calc);
-  $('months').addEventListener('input', calc);
-  $('ap').addEventListener('input', function () { apInfo(); renderOfficial(); calc(); });
-  $('csv').addEventListener('click', csv);
-  function title() { document.title = t('Cât mă costă reparațiile?', 'Во сколько мне обойдётся ремонт?') + ' | APC Deleanu 3'; }
-  APC.onLang(function () { apInfo(); renderOfficial(); renderWorks(); calc(); title(); $('ap').placeholder = t('ex. 45', 'напр. 45'); });
-  title();
-  $('ap').placeholder = t('ex. 45', 'напр. 45');
-
-  Promise.all([
-    fetch('data/apartamente.csv', { cache: 'no-cache' }).then(function (r) { return r.text(); }),
-    fetch('data/reparatii.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return { lucrari: [] }; })
-  ]).then(function (res) {
-    var lines = res[0].trim().split(/\r?\n/), head = lines.shift().split(',');
-    lines.forEach(function (l) {
-      var c = l.split(','), o = {};
-      head.forEach(function (h, i) { o[h.trim()] = (c[i] || '').trim(); });
-      if (!o.apartament) return;
-      var a = { ap: o.apartament, key: norm(o.apartament), sc: parseInt(o.scara, 10), m2: num(o.suprafata_m2) };
-      APTS.push(a); BYKEY[a.key] = a;
-    });
-    OFFICIAL = (res[1].lucrari || []).map(function (l) { return { on: true, name: l.denumire, name_ru: l.denumire_ru, scara: l.scara || 0, cost: l.cost_lei || 0 }; });
-    var saved = null; try { saved = JSON.parse(APC.store.get('apc-repairs') || 'null'); } catch (e) {}
-    if (saved && saved.r && saved.r.length) { SIM = saved.r; $('fund').value = saved.f || 0; $('months').value = saved.m || 1; }
-    else SIM = OFFICIAL.map(function (w) { return { on: true, name: w.name, scara: w.scara, cost: w.cost }; });
-    var ap = APC.store.get('apc-ap'); if (ap && !$('ap').value) $('ap').value = ap;
-    APC.apPicker($('ap'), $('ap-pick'), function (k) { return !!BYKEY[k]; })();
-    apInfo(); renderOfficial(); renderWorks(); calc();
-  });
-})();
-</script>
-</body>
-</html>

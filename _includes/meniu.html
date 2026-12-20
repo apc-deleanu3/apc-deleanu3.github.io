@@ -1,0 +1,7 @@
+<nav class="menu" aria-label="Meniu / Меню">
+  <ul>
+{%- for m in site.data.meniu %}
+    <li><a href="{{ m.url | relative_url }}"{% if page.meniu == m.id %} aria-current="page"{% endif %}><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#{{ m.icon }}"/></svg>{% if m.scurt %}<span class="lbl-lung"><span lang="ro">{{ m.ro }}</span><span lang="ru">{{ m.ru }}</span></span><span class="lbl-scurt"><span lang="ro">{{ m.scurt.ro }}</span><span lang="ru">{{ m.scurt.ru }}</span></span>{% else %}<span lang="ro">{{ m.ro }}</span><span lang="ru">{{ m.ru }}</span>{% endif %}</a></li>
+{%- endfor %}
+  </ul>
+</nav>

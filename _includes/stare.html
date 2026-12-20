@@ -1,0 +1,28 @@
+{%- comment -%}
+  Caseta „Stadiul documentului” (P02). Totul vine din front matter-ul paginii; nu există altă listă:
+  stare (proiect | adoptat | in_vigoare | inlocuit | rezultate | arhiva, vezi _data/stari.json),
+  aprobat / aprobat_ru, sursa / sursa_ru, in_vigoare / in_vigoare_ru, versiune / versiune_ru, inlocuit_de (adresa versiunii noi).
+{%- endcomment -%}
+{%- assign st = site.data.stari[page.stare] -%}
+{%- if st %}
+<div class="status status-{{ st.cls }}" role="note" aria-label="Stadiul documentului / Статус документа">
+  <p class="status-k"><span lang="ro">{{ st.ro }}</span><span lang="ru">{{ st.ru }}</span></p>
+  <dl>
+{%- if page.aprobat %}
+    <div><dt><span lang="ro">Aprobat</span><span lang="ru">Утверждение</span></dt><dd><span lang="ro">{{ page.aprobat }}</span><span lang="ru">{{ page.aprobat_ru | default: page.aprobat }}</span></dd></div>
+{%- endif %}
+{%- if page.sursa %}
+    <div><dt><span lang="ro">Sursa</span><span lang="ru">Источник</span></dt><dd><span lang="ro">{{ page.sursa }}</span><span lang="ru">{{ page.sursa_ru | default: page.sursa }}</span></dd></div>
+{%- endif %}
+{%- if page.in_vigoare %}
+    <div><dt><span lang="ro">Se aplică</span><span lang="ru">Применяется</span></dt><dd><span lang="ro">{{ page.in_vigoare }}</span><span lang="ru">{{ page.in_vigoare_ru | default: page.in_vigoare }}</span></dd></div>
+{%- endif %}
+{%- if page.versiune %}
+    <div><dt><span lang="ro">Versiunea de pe pagină</span><span lang="ru">Версия на странице</span></dt><dd><span lang="ro">{{ page.versiune }}</span><span lang="ru">{{ page.versiune_ru | default: page.versiune }}</span></dd></div>
+{%- endif %}
+{%- if page.inlocuit_de %}
+    <div><dt><span lang="ro">Versiunea nouă</span><span lang="ru">Новая редакция</span></dt><dd><a href="{{ page.inlocuit_de | relative_url }}">{{ page.inlocuit_de }}</a></dd></div>
+{%- endif %}
+  </dl>
+</div>
+{%- endif %}

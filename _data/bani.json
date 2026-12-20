@@ -1,0 +1,34 @@
+{
+  "_cum": "Singura sursă pentru cotizație, buget și tarife (R4). O citesc pagina bani.html și pagina blocului; scripturile o primesc prin data/bani.json, generat din acest fișier. Cifrele vin din bugetul adoptat (Anexa nr. 1) și din factura IMGFL; nu se schimbă decât după o hotărâre a adunării sau o factură nouă.",
+  "aprobat": {
+    "ro": "Adoptat de Adunarea Generală (vot încheiat la 18.11.2026; proces-verbal nr. 02AB din 23.11.2026), același buget pentru 2026 și 2027. Luna de la care se plătește se anunță separat.",
+    "ru": "Принят Общим собранием (голосование завершено 18.11.2026; протокол № 02AB от 23.11.2026), один и тот же бюджет на 2026 и 2027 годы. Месяц, с которого начинается оплата, будет объявлен отдельно."
+  },
+  "tarif_asociatie": 2.70,
+  "tarif_imgfl": 1.00,
+  "suprafata_m2": 12779.5,
+  "suprafata_anexa_m2": 12700,
+  "apartamente": 222,
+  "componente": [
+    { "id": "fond", "cheie": true, "lei_m2": 1.35, "din_100": 50, "lunar_anexa": 17102.00, "anual_anexa": 205224.00,
+      "ro": "Fondul de reparație și dezvoltare (cont separat)", "ru": "Фонд ремонта и развития (отдельный счёт)" },
+    { "id": "curatenie", "lei_m2": 0.96, "din_100": 35, "lunar_anexa": 12235.00, "anual_anexa": 146820.00,
+      "ro": "Curățenie și întreținere", "ru": "Уборка и содержание" },
+    { "id": "contabilitate", "lei_m2": 0.24, "din_100": 9, "lunar_anexa": 3048.00, "anual_anexa": 36576.00,
+      "ro": "Contabilitate", "ru": "Бухгалтерия" },
+    { "id": "rezerva", "lei_m2": 0.10, "din_100": 4, "lunar_anexa": 1270.00, "anual_anexa": 15240.00,
+      "ro": "Fondul de rezervă", "ru": "Резервный фонд" },
+    { "id": "neprevazute", "lei_m2": 0.05, "din_100": 2, "lunar_anexa": 635.00, "anual_anexa": 7620.00,
+      "ro": "Cheltuieli neprevăzute (birotică, comisioane)", "ru": "Непредвиденные расходы (канцелярия, комиссии)" }
+  ],
+  "imgfl_randuri": [
+    { "factura": "Deservire bloc locativ", "lei_m2": 0.62 },
+    { "factura": "Des. echipament tehn.", "lei_m2": 0.38 }
+  ],
+  "pe_persoana": [
+    { "id": "lift", "factura": "Lift deservire tehn.", "lei": 24.15, "ro": "Ascensor", "ru": "Лифт" },
+    { "id": "deseuri", "factura": "Transportare deșeuri", "lei": 17.50, "ro": "Transportarea deșeurilor", "ru": "Вывоз отходов" }
+  ],
+  "radio": 8.46,
+  "sursa_tarife": { "ro": "factura IMGFL din august 2026", "ru": "счёт IMGFL за август 2026" }
+}

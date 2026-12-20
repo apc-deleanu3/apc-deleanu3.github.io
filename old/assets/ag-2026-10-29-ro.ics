@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APC Deleanu 3//Adunarea Generala 29.10.2026//RO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ag-2026-10-29-ro@apc-deleanu3.github.io
+DTSTAMP:20261019T000000Z
+DTSTART:20261029T160000Z
+DTEND:20261029T180000Z
+SUMMARY:Adunarea Generală a proprietarilor (APC Deleanu 3)
+LOCATION:În fața scării 5\, str. Liviu Deleanu 3\, Chișinău
+DESCRIPTION:Ordinea de zi: https://apc-deleanu3.github.io/#vot
+URL:https://apc-deleanu3.github.io/#vot
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mâine\, la ora 18:00: Adunarea Generală\, în fața scării 5
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Astăzi\, la ora 18:00: Adunarea Generală\, în fața scării 
+ 5
+END:VALARM
+END:VEVENT
+END:VCALENDAR

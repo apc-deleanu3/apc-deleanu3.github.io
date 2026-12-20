@@ -2,10 +2,24 @@
 title: "Statutul A.P.C. A0120-0351"
 title_ru: "Устав A.P.C. A0120-0351"
 description: "Statutul asociației de proprietari A.P.C. A0120-0351 (redacția din 10.07.2026), cu un rezumat „Pe scurt” în română și rusă."
+meniu: documente
+categorie: statut
+ordine: 1
+stare: in_vigoare
+in_vigoare: "de la înregistrarea de stat a asociației (pct. 18.2)"
+in_vigoare_ru: "с государственной регистрации ассоциации (п. 18.2)"
+versiune: "redacția din 10.07.2026; versiune publică, fără date personale"
+versiune_ru: "редакция от 10.07.2026; публичная версия, без персональных данных"
+actualizat: 2026-09-30
+icon: i-file-text
+rezumat: "Redacția din 10.07.2026, cu un rezumat „Pe scurt”"
+rezumat_ru: "Редакция от 10.07.2026, с кратким содержанием"
+acasa: true
+ordine_acasa: 4
 ---
 
 <div class="summary" lang="ro" markdown="1">
-### Pe scurt: ce înseamnă statutul pentru dvs.
+<h2 class="sum-h">Pe scurt: ce înseamnă statutul pentru dvs.</h2>
 
 *Statutul în vigoare: redacția din 10.07.2026, care se aplică de la înregistrarea de stat a asociației (pct. 18.2). Numerele punctelor sunt cele din documentul original.*
 
@@ -19,7 +33,7 @@ description: "Statutul asociației de proprietari A.P.C. A0120-0351 (redacția d
 </div>
 
 <div class="summary" lang="ru" markdown="1">
-### Кратко по-русски
+<h2 class="sum-h">Кратко по-русски</h2>
 
 *Действующий устав — редакция от 10.07.2026; он применяется с государственной регистрации ассоциации (п. 18.2). Номера пунктов — как в оригинале. Официальный текст — на румынском языке.* Главное:
 

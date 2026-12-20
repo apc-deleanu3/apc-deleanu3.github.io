@@ -1,0 +1,19 @@
+---
+layout: baza
+---
+{%- comment -%} Pagina unui anunț din _anunturi/ (titlu, titlu_ru, date, expira; textul în <div lang="ro"> și <div lang="ru">). {%- endcomment -%}
+  <nav class="crumbs">
+    <a href="{{ site.baseurl }}/anunturi.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-arrow-left"/></svg><span lang="ro">Toate anunțurile</span><span lang="ru">Все объявления</span></a>
+  </nav>
+  <main id="main" tabindex="-1">
+  <article class="anunt-pag">
+    <p class="anunt-d"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d.%m.%Y" }}</time></p>
+    <h1><span lang="ro">{{ page.titlu }}</span><span lang="ru">{{ page.titlu_ru }}</span></h1>
+{%- if page.expira %}
+    <p class="anunt-exp" data-from="{{ page.expira }}"><span lang="ro">Anunțul nu mai este de actualitate: a fost afișat până la {{ page.expira | date: "%d.%m.%Y" }}.</span><span lang="ru">Объявление уже неактуально: оно было опубликовано до {{ page.expira | date: "%d.%m.%Y" }}.</span></p>
+{%- endif %}
+    <div class="anunt-text">
+{% assign hb = 'href="' | append: site.baseurl | append: '/' %}{{ content | replace: 'href="/', hb }}
+    </div>
+  </article>
+  </main>

@@ -2,10 +2,23 @@
 title: "Adunarea Generală din 29 octombrie 2026 — rezultatele votului"
 title_ru: "Общее собрание 29 октября 2026 — итоги голосования"
 description: "Rezultatele votului la Adunarea Generală a A.P.C. A0120-0351 din 29 octombrie 2026 (vot prin corespondență până la 18 noiembrie 2026): voturi „pentru” și „împotrivă” la fiecare punct."
+meniu: adunari
+categorie: adunari
+ordine: 2
+data_adunarii: 2026-10-29
+stare: rezultate
+sursa: "proces-verbal nr. 02AB din 23.11.2026, semnat de președintele și secretarul adunării"
+sursa_ru: "протокол № 02AB от 23.11.2026, подписанный председателем и секретарём собрания"
+actualizat: 2026-11-30
+icon: i-checkbox
+rezumat: "Voturile „pentru” și „împotrivă” la fiecare punct; 130 de buletine"
+rezumat_ru: "Голоса «за» и «против» по каждому пункту; 130 бюллетеней"
+acasa: true
+ordine_acasa: 1
 ---
 
 <div class="summary" lang="ru" markdown="1">
-### Кратко по-русски
+<h2 class="sum-h">Кратко по-русски</h2>
 
 Общее собрание собственников прошло **29 октября 2026** перед подъездом 5 в смешанной форме; заочное голосование (по переписке) продолжалось до **18 ноября 2026, 20:00**. Проголосовали собственники **130 из 222 квартир**: 64 очно и 66 заочно; все голоса действительны. Решение принято, если «за» проголосовали более половины всех собственников — **не менее 112**.
 
