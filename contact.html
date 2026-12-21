@@ -1,7 +1,7 @@
 ---
 layout: baza
 title: Contact
-description: "Contactul asociației de proprietari de pe str. Liviu Deleanu 3, Chișinău: e-mail, problemă în părțile comune, sugestie fără nume."
+description: "Contactul asociației de proprietari de pe str. Liviu Deleanu 3, Chișinău: e-mail, problemă în părțile comune, sugestie sau observație."
 meniu: contact
 scripts: [sugestii.js]
 # formularul trimite mesajul la aplicația Google Apps Script a asociației, numai la „Trimiteți mesajul”
@@ -29,9 +29,9 @@ actualizat: 2026-12-20
   </div>
 
   <section id="sugestie" aria-labelledby="sug-h">
-  <h2 id="sug-h"><span lang="ro">Sugestie sau observație, fără nume</span><span lang="ru">Предложение или замечание без имени</span></h2>
-  <p lang="ro">Spuneți-ne ce merge bine, ce nu merge și ce ați schimba în bloc sau pe acest site. Mesajul este <strong>anonim</strong>: nu cerem date personale și nu înregistrăm adresa IP.</p>
-  <p lang="ru">Расскажите, что работает хорошо, что не работает и что бы вы изменили в доме или на этом сайте. Сообщение <strong>анонимно</strong>: мы не спрашиваем персональные данные и не записываем IP-адрес.</p>
+  <h2 id="sug-h"><span lang="ro">Sugestie sau observație</span><span lang="ru">Предложение или замечание</span></h2>
+  <p lang="ro">Spuneți-ne ce merge bine, ce nu merge și ce ați schimba în bloc sau pe acest site. Numele este <strong>opțional</strong>: dacă doriți, îl puteți scrie în mesaj. Nu cerem alte date personale și nu înregistrăm adresa IP.</p>
+  <p lang="ru">Расскажите, что работает хорошо, что не работает и что бы вы изменили в доме или на этом сайте. Имя указывать <strong>не обязательно</strong>: при желании напишите его в сообщении. Других персональных данных мы не спрашиваем и IP-адрес не записываем.</p>
 
   <!-- data-endpoint: adresa aplicației web Google Apps Script (…/exec). Cât timp este goală, formularul
        nu se arată și pagina trimite la e-mail. Nimic nu pleacă spre Google înainte de „Trimiteți mesajul”. -->
@@ -39,7 +39,7 @@ actualizat: 2026-12-20
     <label for="mesaj"><span lang="ro">Mesajul dvs.</span><span lang="ru">Ваше сообщение</span></label>
     <textarea id="mesaj" name="mesaj" rows="8" maxlength="2000" required aria-describedby="mesaj-hint mesaj-count"></textarea>
     <div class="msg-under">
-      <p class="hint" id="mesaj-hint"><span lang="ro">Nu scrieți nume, telefoane sau alte date personale.</span><span lang="ru">Не пишите имена, телефоны и другие персональные данные.</span></p>
+      <p class="hint" id="mesaj-hint"><span lang="ro">Numele este opțional.</span><span lang="ru">Имя — по желанию.</span></p>
       <p class="hint count" id="mesaj-count">0 / 2000</p>
     </div>
     <!-- capcană pentru roboți: un om nu vede și nu completează acest câmp -->
