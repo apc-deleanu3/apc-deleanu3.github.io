@@ -5,13 +5,17 @@ description: "Asociația de proprietari A.P.C. A0120-0351, str. Liviu Deleanu 3,
 og_title: "APC Deleanu 3 — blocul nostru, într-un singur loc"
 og_description: "Site-ul oficial al asociației de proprietari de pe str. Liviu Deleanu 3, Chișinău."
 meniu: acasa
-scripts: [acasa.js]
+scripts: [acasa.js, bloc.js]
+# Zăpada, ghirlanda, bradul împodobit și urarea din desenul blocului apar între aceste date (LL-ZZ/LL-ZZ),
+# în fiecare an, singure; gol = niciodată. Restul desenului (blocul, luminile, bradul simplu) rămâne tot anul.
+festiv: "12-01/01-14"
 actualizat: 2026-12-19
 ---
   <main id="main" tabindex="-1">
   <div class="azi-h">
     <p class="addr" lang="ro">Str. Liviu Deleanu 3, Chișinău · 222&nbsp;de&nbsp;apartamente · 6&nbsp;scări</p>
     <p class="addr" lang="ru">ул. Ливиу Деляну 3, Кишинёв · 222&nbsp;квартиры · 6&nbsp;подъездов</p>
+    <div class="bloc-scena"><svg class="bloc" id="bloc" viewBox="0 0 960 270" aria-hidden="true" focusable="false" data-festiv="{{ page.festiv }}"></svg></div>
     <h1 lang="ro">Ce e nou în bloc</h1>
     <h1 lang="ru">Что нового в доме</h1>
   </div>

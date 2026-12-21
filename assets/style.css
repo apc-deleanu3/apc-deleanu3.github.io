@@ -857,3 +857,61 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
   .avarii-btn { display: flex; align-items: center; gap: .6rem; margin: .8rem 0 0; padding: .75rem 1rem; min-height: 3rem; border: 2px solid var(--danger); border-radius: 14px; color: var(--danger); font-weight: 700; text-decoration: none; background: var(--card); margin: 0 0 1.1rem; }
   .avarii-btn .ic { width: 1.4rem; height: 1.4rem; flex: none; }
 }
+
+/* --- the block drawn on the home page (assets/bloc.js): evening sky, windows lighting up; .festiv adds
+   snow, the garland, the decorated tree and the greeting (dates: `festiv` in the front matter of index.html) */
+.bloc-scena { margin: .7rem 0 1.1rem; border-radius: var(--radius-lg); overflow: hidden; background: #0d4a52;
+  --cer-sus: #0b434a; --cer-jos: #3d8a90; --zid: #e6ebec; --parapet: #c7d2d5; --rost: #d3dcde;
+  --geam: #3b5f66; --lumina: #ffd77a; --lumina-2: #fff0c4; --lumina-3: #c4e4ff; --sol: #2c6a6f; --nea: #f5f9fa;
+  --brad: #1d6b57; --brad-2: #17594a; --usa: #0f5c63; }
+@media screen {
+  :root[data-theme="dark"] .bloc-scena { background: #0a1a1d;
+    --cer-sus: #071215; --cer-jos: #18393e; --zid: #3b4b50; --parapet: #2e3c40; --rost: #34454a;
+    --geam: #1f2d33; --sol: #1c3236; --nea: #d9e4e7; --brad: #1b5a4b; --brad-2: #154a3e; --usa: #5fbcc1; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .bloc-scena { background: #0a1a1d;
+    --cer-sus: #071215; --cer-jos: #18393e; --zid: #3b4b50; --parapet: #2e3c40; --rost: #34454a;
+    --geam: #1f2d33; --sol: #1c3236; --nea: #d9e4e7; --brad: #1b5a4b; --brad-2: #154a3e; --usa: #5fbcc1; }
+}
+.bloc { display: block; width: 100%; height: auto; -webkit-tap-highlight-color: transparent; }
+.bloc .cer-sus { stop-color: var(--cer-sus); }
+.bloc .cer-jos { stop-color: var(--cer-jos); }
+.bloc .cer-sus-fill { fill: var(--cer-sus); }
+.bloc .luna { fill: #fff3cf; }
+.bloc .stele circle { fill: #fff; opacity: .75; animation: bloc-sclipire 4s ease-in-out infinite; }
+.bloc .parapet { fill: var(--parapet); }
+.bloc .zid { fill: var(--zid); }
+.bloc .rost { stroke: var(--rost); stroke-width: 1.5; }
+.bloc .win { fill: var(--geam); cursor: pointer; transition: fill .6s ease; }
+.bloc .win.on { fill: var(--lumina); }
+.bloc .win.on.c2 { fill: var(--lumina-2); }
+.bloc .win.on.c3 { fill: var(--lumina-3); }
+.bloc .win.scara { fill: var(--lumina-2); opacity: .55; cursor: default; }
+.bloc .usa { fill: var(--usa); }
+.bloc .cozoroc { fill: var(--parapet); }
+.bloc .nr { fill: var(--usa); font: 700 9px var(--sans); }
+.bloc .sol { fill: var(--sol); }
+.bloc .nea { fill: var(--nea); }
+.bloc .ace { fill: var(--brad); }
+.bloc .ace:nth-of-type(2) { fill: var(--brad-2); }
+.bloc .trunchi { fill: #6b4b32; }
+.bloc .urare text { fill: #fff6d8; font: 700 22px var(--sans); letter-spacing: .02em; }
+.bloc .fir { fill: none; stroke: #0b2c30; stroke-width: 1; opacity: .6; }
+.bloc .bec { animation: bloc-bec 1.8s steps(1, end) infinite; }
+.bloc .b0 { fill: #ff6b5e; } .bloc .b1 { fill: #ffd25a; } .bloc .b2 { fill: #7fe0c8; } .bloc .b3 { fill: #8fb8ff; }
+.bloc .stea { fill: #ffd25a; transform-box: fill-box; transform-origin: center; animation: bloc-stea 3s ease-in-out infinite; }
+.bloc .brad { cursor: default; }
+.bloc.festiv .brad { cursor: pointer; }
+.bloc.brad-stins .decor .bec { animation: none; opacity: .25; }
+.bloc .ninsoare circle { fill: #fff; opacity: .85; animation: bloc-ninsoare 10s linear infinite; }
+/* outside the season: no snow, no garland, no greeting, a plain fir */
+.bloc:not(.festiv) .nea, .bloc:not(.festiv) .ghirlanda, .bloc:not(.festiv) .urare,
+.bloc:not(.festiv) .decor, .bloc:not(.festiv) .ninsoare { display: none; }
+.bloc.pauza *, .bloc.pauza { animation-play-state: paused !important; }
+@keyframes bloc-sclipire { 0%, 100% { opacity: .8; } 50% { opacity: .25; } }
+@keyframes bloc-bec { 0% { opacity: 1; } 50% { opacity: .35; } }
+@keyframes bloc-stea { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+@keyframes bloc-ninsoare { 0% { transform: translate(0, 0); } 50% { transform: translate(9px, 150px); } 100% { transform: translate(0, 300px); } }
+@media (prefers-reduced-motion: reduce) { .bloc *, .bloc .ninsoare circle { animation: none !important; } }
+@media print { .bloc-scena { display: none; } }
