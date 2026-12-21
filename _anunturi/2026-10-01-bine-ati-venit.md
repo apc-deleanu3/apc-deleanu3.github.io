@@ -10,7 +10,7 @@ Proprietarii blocului de pe str. Liviu Deleanu 3, cu cele 222 de apartamente și
 
 De acum, bugetul, fondul de reparații și deciziile despre bloc le hotărăsc chiar proprietarii de aici, în Adunarea Generală, unde fiecare apartament are un vot.
 
-Pe acest site găsiți anunțurile, [cât plătiți](/apartament.html), [documentele](/documente.html), [adunările](/adunari.html) și numerele pentru avarii. Anunțurile scurte apar pe canalul Viber „Anunțuri APC Deleanu 3”.
+Pe acest site găsiți anunțurile, [cât plătiți](/bani.html#cotizatie), [documentele](/documente.html), [adunările](/adunari.html) și numerele pentru avarii. Anunțurile scurte apar pe canalul Viber „Anunțuri APC Deleanu 3”.
 
 Mulțumim tuturor vecinilor care au ajutat la înființarea asociației. Întrebările și propunerile le așteptăm la [apc.deleanu3@gmail.com](mailto:apc.deleanu3@gmail.com) sau prin [formularul de sugestii](/contact.html#sugestie).
 </div>
@@ -19,7 +19,7 @@ Mulțumim tuturor vecinilor care au ajutat la înființarea asociației. Întreb
 
 Теперь бюджет, фонд ремонта и решения о доме принимают сами собственники на Общем собрании, где у каждой квартиры один голос.
 
-На этом сайте — объявления, [сколько платить](/apartament.html), [документы](/documente.html), [собрания](/adunari.html) и аварийные номера. Короткие объявления публикуются в Viber-канале «Anunțuri APC Deleanu 3».
+На этом сайте — объявления, [сколько платить](/bani.html#cotizatie), [документы](/documente.html), [собрания](/adunari.html) и аварийные номера. Короткие объявления публикуются в Viber-канале «Anunțuri APC Deleanu 3».
 
 Спасибо всем соседям, которые помогли создать ассоциацию. Вопросы и предложения ждём на [apc.deleanu3@gmail.com](mailto:apc.deleanu3@gmail.com) или через [форму предложений](/contact.html#sugestie).
 </div>

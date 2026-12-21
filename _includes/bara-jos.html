@@ -1,4 +1,4 @@
-{%- comment -%} Bara de jos de pe telefon (varianta C2): aceleași pagini ca meniul de sus, fără paginile cu "jos": false în _data/meniu.json (Bani, Avarii: Art, 20.12.2026; Anunțuri, 21.12.2026, are „Toate” de pe prima pagină; pagina Avarii, avarii.html, are butonul roșu de sus de pe prima pagină și legătura din subsol); "scurt" e eticheta mai scurtă. {%- endcomment -%}
+{%- comment -%} Bara de jos de pe telefon (varianta C2): aceleași pagini ca meniul de sus, fără paginile cu "jos": false în _data/meniu.json (Avarii: Art, 20.12.2026; Anunțuri, 21.12.2026, are „Toate” de pe prima pagină; Bani a luat locul lui „Eu” la 21.12.2026; pagina Avarii, avarii.html, are butonul roșu de sus de pe prima pagină și legătura din subsol); "scurt" e eticheta mai scurtă. {%- endcomment -%}
 <nav class="tabbar" aria-label="Meniu rapid / Быстрое меню">
   <ul>
 {%- for m in site.data.meniu %}{% unless m.jos == false %}

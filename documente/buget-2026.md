@@ -83,6 +83,6 @@ Factura lunară mai cuprinde servicii care nu fac parte din bugetul asociației 
 | Transportarea deșeurilor | pe persoană | 17,50 lei |
 | Radio | pe punct de radio, dacă îl aveți | 8,46 lei |
 
-Ascensorul și deșeurile se plătesc după numărul de persoane, nu după suprafață (Hotărârea Guvernului nr. 281/2024, pct. 87 și 94). Tarifele sunt cele de pe factura IMGFL din august 2026. Suma pentru apartamentul dvs., cu numărul de persoane, o vedeți în [calculatorul din pagina „Apartamentul meu”]({{ '/apartament.html' | relative_url }}#cotizatie).
+Ascensorul și deșeurile se plătesc după numărul de persoane, nu după suprafață (Hotărârea Guvernului nr. 281/2024, pct. 87 și 94). Tarifele sunt cele de pe factura IMGFL din august 2026. Suma pentru apartamentul dvs., cu numărul de persoane, o vedeți în [calculatorul „Cât plătesc eu” din pagina „Bani”]({{ '/bani.html' | relative_url }}#cotizatie).
 
 Exemplu: un apartament de 50 m² cu 2 persoane plătește 135,00 lei asociației + 50,00 lei IMGFL + 2 × 41,65 lei pentru ascensor și deșeuri = **268,30 lei pe lună**.

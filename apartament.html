@@ -1,110 +1,20 @@
 ---
-layout: baza
-title: "Apartamentul meu"
-description: "Pentru apartamentul dvs. de la str. Liviu Deleanu 3: cât plătiți pe lună, ce înseamnă fiecare rând de pe factură și cum plătiți."
-meniu: apartament
-scripts: [apartament.js]
-actualizat: 2026-12-21
+layout: null
 ---
-{%- comment -%} Pagina „Eu”: tot ce ține de factura unui apartament (cât, ce înseamnă fiecare rând, cum se plătește).
-  Bugetul blocului și fondul de reparație sunt pe bani.html. Cifrele vin numai din _data/bani.json. {%- endcomment -%}
-{%- assign b = site.data.bani -%}
-{%- assign fond_m2 = b.componente[0].lei_m2 -%}
-{%- assign lift = b.pe_persoana[0] -%}{%- assign des = b.pe_persoana[1] -%}
-  <main id="main" tabindex="-1">
-  <h1 lang="ro">Apartamentul meu</h1>
-  <h1 lang="ru">Моя квартира</h1>
-  <p class="lead" lang="ro">Cât plătiți pe lună, ce înseamnă fiecare rând de pe factură și cum plătiți.</p>
-  <p class="lead" lang="ru">Сколько вы платите в месяц, что означает каждая строка счёта и как оплатить.</p>
-
-  <section id="cotizatie" class="grid2 plata-grid" aria-label="Plata pe lună / Платёж в месяц">
-    <div class="card ap-in">
-      <div class="ap-fields">
-        <div class="field">
-          <label for="ap"><span lang="ro">Apartamentul nr.</span><span lang="ru">Квартира №</span></label>
-          <input id="ap" type="text" inputmode="numeric" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ex. 45">
-        </div>
-        <div class="field">
-          <label for="pers"><span lang="ro">Persoane</span><span lang="ru">Жильцов</span></label>
-          <input id="pers" type="number" inputmode="numeric" min="0" max="30" step="1" autocomplete="off">
-        </div>
-      </div>
-      <div class="ap-pick" id="ap-pick" aria-live="polite" hidden></div>
-      <p class="hint"><span lang="ro">Numărul de persoane îl găsiți pe factura IMGFL, coloana „Consum”, la „Lift” și „Transportare deșeuri”.</span><span lang="ru">Число жильцов указано в счёте IMGFL, в колонке «Consum», в строках «Lift» и «Transportare deșeuri».</span></p>
-      <p class="hint remember"><span lang="ro">Numărul apartamentului rămâne doar pe acest dispozitiv; numărul de persoane nu se salvează. Nimic nu se trimite.</span><span lang="ru">Номер квартиры остаётся только на этом устройстве; число жильцов не сохраняется. Ничего не отправляется.</span> <button class="linkbtn" type="button" data-forget="ap"><span lang="ro">Uitați apartamentul</span><span lang="ru">Забыть квартиру</span></button></p>
-      <details class="alt">
-        <summary><span lang="ro">Calculați după suprafață (m²)</span><span lang="ru">Рассчитать по площади (м²)</span></summary>
-        <div class="field">
-          <label for="m2"><span lang="ro">Suprafața (m²)</span><span lang="ru">Площадь (м²)</span></label>
-          <input id="m2" type="number" inputmode="decimal" min="1" step="0.1">
-        </div>
-      </details>
-    </div>
-
-    <div class="card factura-card" aria-live="polite">
-      <div class="ap-head">
-        <h2><span lang="ro">Plata pe lună</span><span lang="ru">Платёж в месяц</span></h2>
-        <svg class="facade" viewBox="0 0 880 244" role="img" aria-label="Fațada blocului cu cele 6 scări"><g id="facade"></g></svg>
-      </div>
-      <p class="who" id="ap-who" hidden></p>
-      <p class="big" id="ap-total" hidden></p>
-      <p class="err" id="ap-err" hidden></p>
-      <p class="hint" id="ap-ask"><span lang="ro">Scrieți numărul apartamentului: rândurile de mai jos arată atunci suma dvs.</span><span lang="ru">Введите номер квартиры, и строки ниже покажут вашу сумму.</span></p>
-      <ul class="factura">
-        <li data-k="asociatie"><span class="r"><b><span lang="ro">Asociația</span><span lang="ru">Ассоциация</span></b><span class="d"><span lang="ro">după suprafață, bugetul aprobat</span><span lang="ru">по площади, утверждённый бюджет</span></span><span class="calc"></span></span><span class="val">{% include suma.html n=b.tarif_asociatie %}&nbsp;<span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></span></li>
-        <li data-k="fond" class="sub"><span class="r"><b><span lang="ro">din care fondul de reparație</span><span lang="ru">в том числе фонд ремонта</span></b><span class="d"><span lang="ro">cont separat, numai pentru lucrările aprobate</span><span lang="ru">отдельный счёт, только на утверждённые работы</span></span><span class="calc"></span></span><span class="val">{% include suma.html n=fond_m2 %}&nbsp;<span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></span></li>
-        <li data-k="imgfl"><span class="r"><b>IMGFL</b><span class="d"><span lang="ro">după suprafață; pe factură: {% for r in b.imgfl_randuri %}„{{ r.factura }}”{% unless forloop.last %} și {% endunless %}{% endfor %}</span><span lang="ru">по площади; в счёте: {% for r in b.imgfl_randuri %}«{{ r.factura }}»{% unless forloop.last %} и {% endunless %}{% endfor %}</span></span><span class="calc"></span></span><span class="val">{% include suma.html n=b.tarif_imgfl %}&nbsp;<span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></span></li>
-        <li data-k="lift"><span class="r"><b><span lang="ro">{{ lift.ro }}</span><span lang="ru">{{ lift.ru }}</span></b><span class="d"><span lang="ro">pe persoană; tariful îl stabilește prestatorul</span><span lang="ru">за человека; тариф устанавливает поставщик</span></span><span class="calc"></span></span><span class="val">{% include suma.html n=lift.lei %}&nbsp;<span lang="ro">lei/pers.</span><span lang="ru">лей/чел.</span></span></li>
-        <li data-k="deseuri"><span class="r"><b><span lang="ro">Deșeuri</span><span lang="ru">Отходы</span></b><span class="d"><span lang="ro">pe persoană; tariful îl stabilește prestatorul</span><span lang="ru">за человека; тариф устанавливает поставщик</span></span><span class="calc"></span></span><span class="val">{% include suma.html n=des.lei %}&nbsp;<span lang="ro">lei/pers.</span><span lang="ru">лей/чел.</span></span></li>
-      </ul>
-      <p class="hint"><span lang="ro">Radio: + {% include suma.html n=b.radio %} lei, numai dacă aveți punct de radio.</span><span lang="ru">Радио: + {% include suma.html n=b.radio %} лей, только если есть радиоточка.</span></p>
-      <p class="hint"><span lang="ro">O singură dată: contribuția unică de 100 lei pe apartament, hotărâtă de Adunarea Generală din 29 octombrie 2026. Când se plătește se anunță.</span><span lang="ru">Один раз: единовременный взнос 100 лей с квартиры, решение Общего собрания от 29 октября 2026 года. Срок оплаты будет объявлен.</span></p>
-      <p class="hint"><span lang="ro">Ascensorul, deșeurile și IMGFL sunt pe factura IMGFL și acum; nou este partea asociației. Luna de la care se plătește se anunță separat.</span><span lang="ru">Лифт, отходы и IMGFL есть в счёте IMGFL и сейчас; новое — часть ассоциации. Месяц начала оплаты будет объявлен отдельно.</span></p>
-      <details class="alt">
-        <summary><span lang="ro">De ce ascensorul și deșeurile se plătesc pe persoană?</span><span lang="ru">Почему лифт и отходы — за человека?</span></summary>
-        <p class="hint"><span lang="ro">Așa prevede Hotărârea Guvernului nr.&nbsp;281/2024 (pct.&nbsp;87 și 94). Tarifele le stabilesc prestatorii, nu bugetul asociației; cele de aici sunt de pe {{ b.sursa_tarife.ro }}. Cine este scutit de plata ascensorului stabilește Guvernul (pct.&nbsp;88–89); scutirea o aplică cel care emite factura.</span><span lang="ru">Так предусмотрено Постановлением Правительства № 281/2024 (п. 87 и 94). Тарифы устанавливают поставщики, а не бюджет ассоциации; здесь — из {{ b.sursa_tarife.ru }}. Кто освобождён от оплаты лифта, определяет Правительство (п. 88–89); освобождение применяет тот, кто выставляет счёт.</span></p>
-      </details>
-    </div>
-  </section>
-
-  <section id="plati" aria-labelledby="plati-h">
-    <h2 id="plati-h"><span lang="ro">Cum plătesc?</span><span lang="ru">Как оплатить?</span></h2>
-    <div class="grid2 plati-grid">
-      <div>
-        <ul class="paylist" lang="ro">
-          <li><strong>Plătiți după factura lunară a asociației.</strong> Pe factură sunt suma pentru apartamentul dvs., termenul de plată și datele bancare ale asociației.</li>
-          <li><strong>Datele bancare nu se publică pe site.</strong> Le găsiți pe factură; le puteți cere și la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</li>
-          <li>Data primei facturi se anunță pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ din scară.</li>
-        </ul>
-        <ul class="paylist" lang="ru">
-          <li><strong>Оплачивайте по ежемесячному счёту ассоциации.</strong> В счёте указаны сумма для вашей квартиры, срок оплаты и банковские реквизиты ассоциации.</li>
-          <li><strong>Банковские реквизиты на сайте не публикуются.</strong> Они есть в счёте; их также можно запросить по адресу <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</li>
-          <li>О первом счёте сообщим в Viber-канале «Anunțuri APC Deleanu 3» и на информационном стенде в подъезде.</li>
-        </ul>
-      </div>
-      <div class="warn">
-        <svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-alert-triangle"/></svg>
-        <div>
-          <strong lang="ro">Atenție la înșelăciuni</strong><strong lang="ru">Осторожно, мошенники</strong>
-          <p lang="ro">Datele bancare oficiale sunt numai cele de pe factura lunară a asociației. Asociația nu vă cere niciodată să plătiți pe un card sau într-un cont primit prin telefon, SMS sau Viber și nu trimite linkuri de plată. Dacă cineva vă cere bani în numele asociației, nu plătiți: întrebați un membru al Consiliului sau scrieți-ne la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</p>
-          <p lang="ru">Официальные банковские реквизиты — только те, что указаны в ежемесячном счёте ассоциации. Ассоциация никогда не просит перевести деньги на карту или счёт, присланные по телефону, SMS или Viber, и не присылает ссылки для оплаты. Если кто-то просит у вас деньги от имени ассоциации, не платите: спросите члена Совета или напишите нам на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="azi-linkuri ap-next">
-    <a class="ap-link ap-link-2" href="{{ site.baseurl }}/bani.html">
-      <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-coin"/></svg></span>
-      <span><b><span lang="ro">Unde merg banii</span><span lang="ru">Куда идут деньги</span></b>
-      <span class="sub"><span lang="ro">Bugetul blocului și fondul de reparație</span><span lang="ru">Бюджет дома и фонд ремонта</span></span></span>
-      <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
-    </a>
-    <a class="ap-link ap-link-2" href="{{ site.baseurl }}/calculator.html">
-      <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-tool"/></svg></span>
-      <span><b><span lang="ro">Cât mă costă reparațiile?</span><span lang="ru">Во сколько мне обойдётся ремонт?</span></b>
-      <span class="sub"><span lang="ro">Partea apartamentului dvs. din fiecare lucrare</span><span lang="ru">Доля вашей квартиры в каждой работе</span></span></span>
-      <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
-    </a>
-  </div>
-  </main>
+{%- comment -%} „Apartamentul meu” (Eu) s-a mutat în pagina Bani, în lista derulantă „Cât plătesc eu” (Art, 21.12.2026).
+  Pagina rămâne doar ca să nu se rupă linkurile vechi (bugetul, mesajele din Viber, semnele de carte). {%- endcomment -%}
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% include csp.html %}
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ site.baseurl }}/bani.html#cotizatie">
+<title>Cât plătesc eu | APC Deleanu 3</title>
+<link rel="canonical" href="{{ '/bani.html' | absolute_url }}">
+</head>
+<body>
+<p>Pagina s-a mutat: <a href="{{ site.baseurl }}/bani.html#cotizatie">Cât plătesc eu</a>. · Страница переехала: <a href="{{ site.baseurl }}/bani.html#cotizatie">Сколько я плачу</a>.</p>
+</body>
+</html>
