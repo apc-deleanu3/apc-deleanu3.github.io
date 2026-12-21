@@ -419,6 +419,10 @@ details.panel[open] > summary { margin-bottom: .6rem; }
 }
 
 /* suggestions page */
+.msg .chips { margin: 0 0 .3rem; }
+.msg button.chip { min-height: 2.75rem; padding: .45rem 1rem; border: 2px solid var(--green); background: var(--green-tint); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+.msg button.chip:hover { background: var(--card); }
+.msg .chips-hint { margin: 0 0 1rem; }
 .msg label { display: block; font-weight: 700; margin-bottom: .35rem; }
 .msg textarea { display: block; width: 100%; min-height: 11rem; padding: .6rem .7rem; border: 2px solid var(--line-strong); border-radius: var(--radius); background: var(--paper); color: var(--ink); font: 1.0625rem/1.5 var(--sans); resize: vertical; }
 .msg-under { display: flex; justify-content: space-between; align-items: baseline; gap: .3rem 1rem; flex-wrap: wrap; }
