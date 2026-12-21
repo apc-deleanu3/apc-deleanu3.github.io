@@ -1,6 +1,12 @@
+{%- comment -%} Un anunț pe anunturi.html, ca o fișă separată: data, titlul, rezumatul scurt (`rezumat`/`rezumat_ru` din front matter) și „Citește tot” spre pagina lui. Toată fișa se poate apăsa. Fără rezumat, fișa arată textul întreg. {%- endcomment -%}
 {%- assign a = include.a -%}
 <li class="anunt" id="a-{{ a.date | date: '%Y-%m-%d' }}"{% if a.expira %} data-until="{{ a.expira }}"{% endif %}>
-  <p class="anunt-d"><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%d.%m.%Y" }}</time></p>
-  <h3><a href="{{ a.url | relative_url }}"><span lang="ro">{{ a.titlu }}</span><span lang="ru">{{ a.titlu_ru }}</span></a></h3>
-  {% if include.scurt %}<p class="anunt-more"><a href="{{ a.url | relative_url }}"><span lang="ro">Citiți anunțul</span><span lang="ru">Читать объявление</span></a></p>{% else %}{% assign hb = 'href="' | append: site.baseurl | append: '/' %}{{ a.content | replace: 'href="/', hb }}{% endif %}
+  <p class="anunt-d"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-clock"/></svg><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%d.%m.%Y" }}</time></p>
+  <h2><a href="{{ a.url | relative_url }}"><span lang="ro">{{ a.titlu }}</span><span lang="ru">{{ a.titlu_ru }}</span></a></h2>
+{%- if a.rezumat %}
+  <p class="anunt-rez"><span lang="ro">{{ a.rezumat }}</span><span lang="ru">{{ a.rezumat_ru }}</span></p>
+{%- else %}
+  <div class="anunt-rez">{% assign hb = 'href="' | append: site.baseurl | append: '/' %}{{ a.content | replace: 'href="/', hb }}</div>
+{%- endif %}
+  <p class="anunt-more" aria-hidden="true"><span lang="ro">Citește tot</span><span lang="ru">Читать полностью</span><svg class="ic"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg></p>
 </li>

@@ -39,7 +39,7 @@ actualizat: 2026-12-19
     </section>
 {%- endif %}
     <div class="azi-side">
-      <a class="avarii-btn" href="#avarii"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-phone-call"/></svg><span lang="ro">Avarii: numere de urgență</span><span lang="ru">Аварии: экстренные телефоны</span></a>
+      <a class="avarii-btn" href="{{ site.baseurl }}/avarii.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-phone-call"/></svg><span lang="ro">Avarii: numere de urgență</span><span lang="ru">Аварии: экстренные телефоны</span></a>
       <section id="anunturi" aria-labelledby="an-h">
         <h2 id="an-h"><span><span lang="ro">Anunțuri</span><span lang="ru">Объявления</span></span><a href="{{ site.baseurl }}/anunturi.html"><span lang="ro">Toate</span><span lang="ru">Все</span></a></h2>
         <ul class="azi-news">
@@ -48,19 +48,21 @@ actualizat: 2026-12-19
 {%- for a in lista %}{% unless a.fixat %}{% if n < 3 %}{% include anunt-scurt.html a=a %}{% assign n = n | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
         </ul>
       </section>
-      <a class="ap-link" href="{{ site.baseurl }}/apartament.html">
-        <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-door"/></svg></span>
-        <span><b><span lang="ro">Apartamentul meu</span><span lang="ru">Моя квартира</span><span class="ap-saved" id="ap-saved" hidden></span></b>
-        <span class="sub"><span lang="ro">Plata pe lună, partea din fond, scara dvs.</span><span lang="ru">Платёж в месяц, доля в фонде, ваш подъезд</span></span></span>
-        <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
-      </a>
-      <a class="ap-link ap-link-2" href="{{ site.baseurl }}/bani.html">
-        <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-coin"/></svg></span>
-        <span><b><span lang="ro">Bani</span><span lang="ru">Деньги</span></b>
-        <span class="sub"><span lang="ro">Bugetul în cifre, factura explicată, cum plătiți</span><span lang="ru">Бюджет в цифрах, счёт по строкам, как оплатить</span></span></span>
-        <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
-      </a>
     </div>
+  </div>
+  <div class="azi-linkuri">
+    <a class="ap-link" href="{{ site.baseurl }}/apartament.html">
+      <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-door"/></svg></span>
+      <span><b><span lang="ro">Apartamentul meu</span><span lang="ru">Моя квартира</span><span class="ap-saved" id="ap-saved" hidden></span></b>
+      <span class="sub"><span lang="ro">Plata pe lună, partea din fond, scara dvs.</span><span lang="ru">Платёж в месяц, доля в фонде, ваш подъезд</span></span></span>
+      <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
+    </a>
+    <a class="ap-link ap-link-2" href="{{ site.baseurl }}/bani.html">
+      <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-coin"/></svg></span>
+      <span><b><span lang="ro">Bani</span><span lang="ru">Деньги</span></b>
+      <span class="sub"><span lang="ro">Bugetul în cifre, factura explicată, cum plătiți</span><span lang="ru">Бюджет в цифрах, счёт по строкам, как оплатить</span></span></span>
+      <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
+    </a>
   </div>
 
   <section id="viber">
@@ -127,31 +129,6 @@ actualizat: 2026-12-19
   </section>
 
 
-  <section id="avarii">
-    <h2 lang="ro">Avarii și urgențe</h2>
-    <h2 lang="ru">Аварии и экстренные службы</h2>
-    <p lang="ro">Apăsați pe un rând ca să sunați.</p>
-    <p lang="ru">Нажмите на строку, чтобы позвонить.</p>
-    <ul class="calls">
-      <li><a class="call" href="tel:112"><span class="dot"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-sos"/></svg></span><span class="txt"><span class="what"><span lang="ro">Urgențe: incendiu, ambulanță, poliție</span><span lang="ru">Экстренные службы: пожар, скорая, полиция</span></span><span class="who"><span lang="ro">Serviciul național 112</span><span lang="ru">Национальная служба 112</span></span></span><span class="num">112</span></a></li>
-      <li><a class="call" href="tel:904"><span class="dot"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-flame"/></svg></span><span class="txt"><span class="what"><span lang="ro">Miros de gaz</span><span lang="ru">Запах газа</span></span><span class="who"><span lang="ro">Chișinău-Gaz, non-stop</span><span lang="ru">Chișinău-Gaz, круглосуточно</span></span></span><span class="num">904</span></a></li>
-      <li><a class="call" href="tel:+37322256666"><span class="dot"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-droplet"/></svg></span><span class="txt"><span class="what"><span lang="ro">Apă și canalizare</span><span lang="ru">Вода и канализация</span></span><span class="who"><span lang="ro">Dispeceratul Apă-Canal Chișinău</span><span lang="ru">Диспетчерская Apă-Canal Chișinău</span></span></span><span class="num">022 25 66 66</span></a></li>
-      <li><a class="call" href="tel:+37322431111"><span class="dot"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-bolt"/></svg></span><span class="txt"><span class="what"><span lang="ro">Curent electric</span><span lang="ru">Электричество</span></span><span class="who"><span lang="ro">Premier Energy Distribution, non-stop</span><span lang="ru">Premier Energy Distribution, круглосуточно</span></span></span><span class="num">022 43 11 11</span></a></li>
-      <li><a class="call" href="tel:1300"><span class="dot"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-temperature"/></svg></span><span class="txt"><span class="what"><span lang="ro">Căldură și apă caldă</span><span lang="ru">Отопление и горячая вода</span></span><span class="who"><span lang="ro">Termoelectrica, non-stop (sau 022&nbsp;447&nbsp;447)</span><span lang="ru">Termoelectrica, круглосуточно (или 022&nbsp;447&nbsp;447)</span></span></span><span class="num">1300</span></a></li>
-      <!-- iconița liftului (Tabler „elevator”, MIT) este desenată direct aici: icons.svg rămâne neschimbat și nu cere o versiune nouă -->
-      <li><a class="call" href="tel:+37322471101"><span class="dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z"/><path d="M10 10l2 -2l2 2"/><path d="M10 14l2 2l2 -2"/></svg></span><span class="txt"><span class="what"><span lang="ro">Lift oprit, defect sau blocat</span><span lang="ru">Лифт не работает или застрял</span></span><span class="who"><span lang="ro">Liftservice, dispecerat non-stop</span><span lang="ru">Liftservice, диспетчерская, круглосуточно</span></span></span><span class="num">022 47 11 01</span></a></li>
-      <li><a class="call" href="tel:+37322232011"><span class="dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z"/><path d="M10 10l2 -2l2 2"/><path d="M10 14l2 2l2 -2"/></svg></span><span class="txt"><span class="what"><span lang="ro">Lift: a doua linie</span><span lang="ru">Лифт: второй номер</span></span><span class="who"><span lang="ro">Liftservice, serviciul de intervenție Buiucani, non-stop</span><span lang="ru">Liftservice, аварийная служба сектора Буюкань, круглосуточно</span></span></span><span class="num">022 23 20 11</span></a></li>
-    </ul>
-    <div class="warn">
-      <svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-flame"/></svg>
-      <div>
-        <strong lang="ro">Miros de gaz?</strong><strong lang="ru">Пахнет газом?</strong>
-        <p lang="ro">Nu aprindeți focul și nu fumați. Nu aprindeți și nu stingeți lumina, nu porniți și nu opriți aparatele electrice, nu folosiți soneria. Închideți robinetele de gaz, deschideți geamurile și sunați la 904.</p>
-        <p lang="ru">Не зажигайте огонь и не курите. Не включайте и не выключайте свет и электроприборы, не пользуйтесь дверным звонком. Закройте газовые краны, откройте окна и звоните 904.</p>
-      </div>
-    </div>
-    <p class="hint"><span lang="ro">Numerele au fost verificate pe site-urile furnizorilor în septembrie 2026.</span><span lang="ru">Номера проверены на сайтах поставщиков в сентябре 2026 года.</span></p>
-  </section>
   <section id="intrebari" class="faq">
     <h2 lang="ro">Întrebări frecvente</h2>
     <h2 lang="ru">Частые вопросы</h2>
@@ -172,8 +149,8 @@ actualizat: 2026-12-19
     <details>
       <summary><span lang="ro">Cui mă adresez pentru o problemă în bloc?</span><span lang="ru">Куда обращаться с проблемой в доме?</span><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg></summary>
       <div>
-        <p lang="ro">Scrieți în comunitatea Viber, cu scara și etajul, sau pe e-mail la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>. Pentru urgențe, sunați la numerele din secțiunea <a href="#avarii">Avarii și urgențe</a>.</p>
-        <p lang="ru">Пишите в Viber-сообщество, указав подъезд и этаж, или на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>. В экстренных случаях звоните по номерам из раздела <a href="#avarii">«Аварии и экстренные службы»</a>.</p>
+        <p lang="ro">Scrieți în comunitatea Viber, cu scara și etajul, sau pe e-mail la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>. Pentru urgențe, sunați la numerele de pe pagina <a href="{{ site.baseurl }}/avarii.html">Avarii și urgențe</a>.</p>
+        <p lang="ru">Пишите в Viber-сообщество, указав подъезд и этаж, или на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>. В экстренных случаях звоните по номерам на странице <a href="{{ site.baseurl }}/avarii.html">«Аварии и экстренные службы»</a>.</p>
       </div>
     </details>
   </section>

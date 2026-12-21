@@ -6,6 +6,9 @@
   var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
   var t = APC.t, fmt = APC.fmt;
 
+  // vechea adresă /#avarii (secțiunea de pe prima pagină, până la 21.12.2026) duce la pagina Avarii
+  if (location.hash === '#avarii') { location.replace('avarii.html'); return; }
+
   // --- general assembly notice: countdown, auto-switch when the assembly starts, calendar
   // (the home page built from _data/adunari.json has no countdown box: these do nothing then)
   var notice = $('vot'), deadline = notice ? new Date(notice.getAttribute('data-deadline')) : null;

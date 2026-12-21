@@ -1,6 +1,8 @@
 ---
 titlu: "Compensații la încălzire 2026–2027: înregistrarea a început"
 titlu_ru: "Компенсации за отопление 2026–2027: регистрация началась"
+rezumat: "Înregistrarea pentru „Ajutor la contor” (noiembrie–martie) se face pe compensatii.gov.md. Asociația nu înregistrează pe nimeni."
+rezumat_ru: "Регистрация на «Ajutor la contor» (ноябрь–март) — на compensatii.gov.md. Ассоциация никого не регистрирует."
 date: 2026-11-02
 expira: "2027-04-01T00:00:00+03:00"
 ---

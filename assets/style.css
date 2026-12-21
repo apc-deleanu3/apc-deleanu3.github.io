@@ -562,10 +562,22 @@ div.ph, p.ph, section.ph, li.ph { display: block; padding: .6rem .8rem; margin: 
 .btn, .warn a, .doc-link .t, #dues-out p, #ap-info, .call .who { overflow-wrap: anywhere; }
 
 /* Anunțuri */
-.anunturi{list-style:none;padding:0;margin:0 0 1rem}
-.anunt{border-left:4px solid var(--green);padding:.25rem 0 .25rem 1rem;margin:0 0 1.25rem}
-.anunt h3{margin:.1rem 0 .4rem}
-.anunt-d{margin:0;font-size:.9em;color:var(--muted)}
+/* anunturi.html: fiecare anunț e o fișă separată (Art, 21.12.2026: „nu ca un singur articol”);
+   toată fișa se apasă (legătura din titlu se întinde peste ea) */
+.anunturi { list-style: none; padding: 0; margin: 1.25rem 0 2rem; display: grid; gap: 1rem; max-width: 46rem; }
+.anunt { position: relative; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--green); border-radius: var(--radius-lg); padding: 1rem 1.2rem 1.1rem; margin: 0; transition: border-color .15s, box-shadow .15s; }
+.anunt:hover { border-color: var(--green); box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.anunt h2 { margin: .35rem 0 .45rem; font-size: 1.25rem; line-height: 1.3; }
+.anunt h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.anunt h2 a:focus-visible { outline: none; }
+.anunt:focus-within { outline: 3px solid var(--green); outline-offset: 2px; }
+.anunt-rez { margin: 0 0 .6rem; color: var(--ink); }
+.anunt-d { display: inline-flex; align-items: center; gap: .35rem; margin: 0; padding: .15rem .6rem; border-radius: 999px; background: var(--green-tint); color: var(--green-dark); font-size: .9em; font-weight: 700; }
+.anunt-d .ic { width: 1em; height: 1em; }
+.anunt-pag .anunt-d { background: none; padding: 0; color: var(--muted); font-weight: 400; }
+.anunt-pag .anunt-d .ic { display: none; }
+.anunt-more { display: inline-flex; align-items: center; gap: .2rem; margin: 0; color: var(--green-dark); font-weight: 700; }
+.anunt-more .ic { width: 1.1em; height: 1.1em; }
 
 /* ------------------------------------------------------------------------------------------------
    Varianta A „Îngrijit” (20.12.2026): bară albă cu meniul pe toate paginile, banda de stare a adunării,
@@ -742,7 +754,7 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
 
 .azi-side h2 { font-size: 1.3rem; margin: .2rem 0 .6rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .azi-side h2 a { font-family: var(--sans); font-size: .95rem; font-weight: 700; }
-.azi-news { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .6rem; }
+.azi-news { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
 .azi-news a { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: .8rem; align-items: center; padding: .7rem .9rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; font-weight: 700; line-height: 1.3; }
 .azi-news a:hover { border-color: var(--green); }
 .azi-news .zi { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 3.2rem; border-radius: 10px; background: var(--green-tint); color: var(--green-dark); font-size: 1.25rem; line-height: 1; }
@@ -793,8 +805,8 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
 .anunt-pag h1 { margin-top: .2rem; }
 .anunt-pag .anunt-d { margin: .5rem 0 0; }
 .anunt-exp { padding: .6rem .9rem; border-radius: var(--radius); background: var(--pin-tint); border: 1px solid var(--pin); }
-.anunt h3 a { color: var(--ink); text-decoration: none; }
-.anunt h3 a:hover { color: var(--green-dark); text-decoration: underline; }
+.anunt h2 a { color: var(--ink); text-decoration: none; }
+.anunt:hover h2 a { color: var(--green-dark); text-decoration: underline; }
 
 /* contact page */
 .contact-grid { display: grid; gap: 1rem; margin: 1.25rem 0 .5rem; }
@@ -829,9 +841,15 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
 /* menu items with a short label ("Eu"): the long one where the menu has its own line, the short one in the single header row */
 .menu .lbl-scurt { display: none; }
 @media (min-width: 1100px) { .site-head .menu .lbl-lung { display: none; } .site-head .menu .lbl-scurt { display: inline; } }
-/* the single header row has no room for 7 icons: text only there (icons stay in the second-row menu and the bottom bar) */
-@media (min-width: 1100px) { .site-head .head-menu .menu .ic { display: none; } .site-head .head-menu .menu a { padding: 0 .55rem; } .site-head .head-menu .menu { min-width: 0; } }
-.ap-link-2 { margin-top: .6rem; background: var(--card); border-color: var(--line); }
+/* the single header row has no room for 8 icons: text only there (icons stay in the second-row menu and the bottom bar);
+   padding .35rem so the 8 Russian labels (with „Объявления”) fit at 1100px */
+@media (min-width: 1100px) { .site-head .head-menu .menu .ic { display: none; } .site-head .head-menu .menu a { padding: 0 .35rem; } .site-head .head-menu .menu { min-width: 0; } }
+.ap-link-2 { background: var(--card); border-color: var(--line); }
+/* Apartamentul meu și Bani: rândul lor, sub caseta adunării și anunțuri, nu în coloana anunțurilor (Art, 21.12.2026) */
+.azi { margin-bottom: 1rem; }
+.azi-linkuri { display: grid; gap: .6rem; margin: 0 0 1.75rem; }
+@media (min-width: 640px) { .azi-linkuri { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .azi-side h2 { margin-top: 0; } }
 .ap-link-2 .ap-ic { background: var(--green-tint); color: var(--green-dark); }
 /* phone: the emergency numbers are not in the bottom bar (Contact is), so the home page has a red button at the top */
 .avarii-btn { display: none; }

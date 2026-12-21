@@ -10,7 +10,7 @@ previzualizare: false
 markdown: kramdown
 # Versiunea fișierelor style.css, site.js, icons.svg și a celorlalte din assets/: după orice schimbare
 # a lor, puneți aici data zilei (AAAAMMZZ). Toate paginile o citesc de aici.
-versiune: "2026122101"
+versiune: "2026122104"
 defaults:
   - scope:
       path: "documente"
@@ -25,7 +25,7 @@ defaults:
       type: "anunturi"
     values:
       layout: anunt
-      meniu: acasa
+      meniu: anunturi
 exclude:
   - README.md
 

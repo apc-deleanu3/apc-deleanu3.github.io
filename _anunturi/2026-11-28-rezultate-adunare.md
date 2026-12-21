@@ -1,6 +1,8 @@
 ---
 titlu: "Rezultatele Adunării Generale din 29 octombrie 2026"
 titlu_ru: "Итоги Общего собрания 29 октября 2026"
+rezumat: "Votul s-a încheiat la 18.11.2026: au votat 130 din 222 de apartamente. Bugetul pentru 2026 și 2027 și Regulamentul au fost adoptate."
+rezumat_ru: "Голосование завершилось 18.11.2026: проголосовали 130 из 222 квартир. Бюджет на 2026 и 2027 годы и Правила приняты."
 date: 2026-11-28
 expira: "2027-05-30T00:00:00+03:00"
 ---
