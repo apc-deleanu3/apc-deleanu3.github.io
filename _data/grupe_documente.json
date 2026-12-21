@@ -1,7 +1,7 @@
 [
   { "id": "statut", "ro": "Statutul", "ru": "Устав" },
   { "id": "regulament", "ro": "Regulamentul", "ru": "Правила" },
-  { "id": "buget", "ro": "Bugetul", "ru": "Бюджет" },
-  { "id": "adunari", "ro": "Adunările generale", "ru": "Общие собрания" },
+  { "id": "buget", "ro": "Bugetul", "ru": "Бюджет", "dupa_data": "an" },
+  { "id": "adunari", "ro": "Adunările generale", "ru": "Общие собрания", "dupa_data": "data_adunarii" },
   { "id": "ghiduri", "ro": "Pe înțelesul tuturor", "ru": "Простыми словами" }
 ]

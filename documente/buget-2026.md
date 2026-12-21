@@ -5,6 +5,7 @@ description: "Bugetul 2026 al A.P.C. A0120-0351, aprobat de Adunarea Generală (
 meniu: bani
 categorie: buget
 ordine: 1
+an: 2026
 stare: adoptat
 aprobat: "de Adunarea Generală în formă mixtă: ședința din 29.10.2026, vot prin corespondență încheiat la 18.11.2026; bugetul 2026 cu 123 de voturi „pentru”, același buget pentru 2027 cu 124 (proces-verbal nr. 02AB din 23.11.2026)"
 aprobat_ru: "Общим собранием в смешанной форме: заседание 29.10.2026, заочное голосование завершено 18.11.2026; бюджет на 2026 год — 123 голоса «за», такой же бюджет на 2027 год — 124 (протокол № 02AB от 23.11.2026)"

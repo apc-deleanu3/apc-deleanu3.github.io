@@ -26,7 +26,7 @@ actualizat: 2026-12-06
   <table class="tbl stack-sm">
     <thead><tr><th scope="col"><span lang="ro">Trimestrul</span><span lang="ru">Квартал</span></th><th scope="col" class="num"><span lang="ro">Încasat</span><span lang="ru">Поступило</span></th><th scope="col" class="num"><span lang="ro">Cheltuit</span><span lang="ru">Потрачено</span></th><th scope="col" class="num"><span lang="ro">Sold</span><span lang="ru">Остаток</span></th></tr></thead>
     <tbody>
-{%- for t in f.trimestre %}
+{%- comment %} trimestre se scriu în fond.json de la cel mai vechi; pe pagină cel mai recent e sus {% endcomment %}{%- for t in f.trimestre reversed %}
       <tr><td>{{ t.trimestru }}</td><td class="num" data-ro="Încasat" data-ru="Поступило">{% include suma.html n=t.incasat %}</td><td class="num" data-ro="Cheltuit" data-ru="Потрачено">{% include suma.html n=t.cheltuit %}</td><td class="num" data-ro="Sold" data-ru="Остаток">{% include suma.html n=t.sold %}</td></tr>
 {%- endfor %}
     </tbody>

@@ -10,7 +10,7 @@ actualizat: 2026-12-06
   <h1 lang="ru">Документы</h1>
   <p class="muted" lang="ro">Versiuni publice, fără date personale. Textul oficial este în limba română; fiecare document are și un rezumat în rusă. La fiecare vedeți dacă este în vigoare, adoptat sau doar proiect.</p>
   <p class="muted" lang="ru">Публичные версии без персональных данных. Официальный текст — на румынском; у каждого документа есть краткое содержание на русском. У каждого видно, действует ли он, принят или это только проект.</p>
-{% for g in site.data.grupe_documente %}{% assign docs = site.pages | where: "categorie", g.id | sort: "ordine" %}{% if docs.size > 0 %}
+{% for g in site.data.grupe_documente %}{% assign docs = site.pages | where: "categorie", g.id | sort: "ordine" %}{% if g.dupa_data %}{% assign docs = docs | sort: g.dupa_data | reverse %}{% endif %}{% if docs.size > 0 %}
   <section class="lib" aria-labelledby="g-{{ g.id }}">
     <h2 id="g-{{ g.id }}"><span lang="ro">{{ g.ro }}</span><span lang="ru">{{ g.ru }}</span></h2>
     <ul class="docs">

@@ -2,8 +2,6 @@
 titlu: "Bine ați venit: blocul nostru are propria asociație"
 titlu_ru: "Добро пожаловать: у нашего дома своя ассоциация"
 date: 2026-10-01
-# fixat: apare primul în listă și pe pagina blocului, oricât de vechi ar fi
-fixat: true
 ---
 <div lang="ro" markdown="1">
 Proprietarii blocului de pe str. Liviu Deleanu 3, cu cele 222 de apartamente și 6 scări ale sale, au înființat **Asociația de Proprietari din Condominiu A0120-0351**. Asociația este înregistrată, iar [Statutul](/documente/statut.html) în vigoare este redacția din 10.07.2026.

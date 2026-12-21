@@ -15,13 +15,13 @@ actualizat: 2026-12-06
   <section id="arhiva" aria-labelledby="arh-h">
     <h2 id="arh-h"><span lang="ro">Adunările trecute</span><span lang="ru">Прошедшие собрания</span></h2>
     <ul class="docs">
-{%- for a in site.data.adunari %}{% if a.stare == "incheiata" %}
+{%- assign trecute = site.data.adunari | where: "stare", "incheiata" | sort: "data" | reverse %}{% for a in trecute %}
       <li class="card past">
         <h3><span lang="ro">{{ a.titlu.ro }}</span><span lang="ru">{{ a.titlu.ru }}</span></h3>
         <p><span lang="ro">{{ a.rezumat.ro }}</span><span lang="ru">{{ a.rezumat.ru }}</span></p>
         <p class="links">{% for l in a.legaturi %}<a class="more" href="{{ l.url | relative_url }}"><span lang="ro">{{ l.ro }}</span><span lang="ru">{{ l.ru }}</span></a>{% endfor %}</p>
       </li>
-{%- endif %}{% endfor %}
+{%- endfor %}
     </ul>
   </section>
 
