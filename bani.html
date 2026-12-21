@@ -1,30 +1,37 @@
 ---
 layout: baza
-title: Bani — cât plătiți și unde merg
-description: "Cotizația lunară la str. Liviu Deleanu 3: cât plătiți pe m² și pe persoană, ce înseamnă fiecare rând de pe factură și bugetul asociației în cifre."
+title: Bani — bugetul blocului și fondul de reparație
+description: "Banii asociației de pe str. Liviu Deleanu 3: bugetul aprobat în cifre, unde merge fiecare leu și fondul de reparație și dezvoltare."
 meniu: bani
-actualizat: 2026-12-06
+actualizat: 2026-12-21
 ---
+{%- comment -%} Pagina „Bani”: banii blocului (bugetul, împărțirea, fondul de reparație). Factura unui apartament și
+  „Cum plătesc?” sunt pe apartament.html. Cifrele vin numai din _data/bani.json; trimestrele fondului din _data/fond.json. {%- endcomment -%}
 {%- assign b = site.data.bani -%}
 {%- assign total = b.tarif_asociatie | plus: b.tarif_imgfl -%}
 {%- assign lunar = b.suprafata_m2 | times: b.tarif_asociatie -%}
 {%- assign fond_m2 = b.componente[0].lei_m2 -%}
 {%- assign fond_lunar = b.suprafata_m2 | times: fond_m2 -%}
+{%- assign fond_anual = fond_lunar | times: 12 -%}
 {%- assign anual = lunar | times: 12 -%}
-{%- assign pers2 = b.pe_persoana[0].lei | plus: b.pe_persoana[1].lei | times: 2 -%}
-{%- assign ex = 50 | times: total | plus: pers2 -%}
   <main id="main" tabindex="-1">
-  <h1 lang="ro">Bani: cât plătiți și unde merg</h1>
-  <h1 lang="ru">Деньги: сколько вы платите и куда они идут</h1>
+  <h1 lang="ro">Bani: bugetul și fondul de reparație</h1>
+  <h1 lang="ru">Деньги: бюджет и фонд ремонта</h1>
   <p class="muted"><span lang="ro">{{ b.aprobat.ro }}</span><span lang="ru">{{ b.aprobat.ru }}</span> <a href="{{ site.baseurl }}/documente/buget-2026.html"><span lang="ro">Bugetul în detaliu</span><span lang="ru">Бюджет подробно</span></a></p>
+
+  <a class="ap-link bani-eu" href="{{ site.baseurl }}/apartament.html">
+    <span class="ap-ic"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-door"/></svg></span>
+    <span><b><span lang="ro">Cât plătiți dvs.?</span><span lang="ru">Сколько платите вы?</span></b>
+    <span class="sub"><span lang="ro">Suma pentru apartamentul dvs., factura rând cu rând și cum plătiți</span><span lang="ru">Сумма для вашей квартиры, счёт по строкам и как оплатить</span></span></span>
+    <svg class="ic go" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-chevron-right"/></svg>
+  </a>
 
   <section aria-labelledby="cifre-h" class="first">
     <h2 id="cifre-h"><span lang="ro">Bugetul în cifre</span><span lang="ru">Бюджет в цифрах</span></h2>
-    <ul class="kpis">
+    <ul class="kpis kpis-3">
       <li><span class="k"><span lang="ro">Cotizația pe lună</span><span lang="ru">Взнос в месяц</span></span><span class="v">{% include suma.html n=total %} <span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></span><span class="s"><span lang="ro">{% include suma.html n=b.tarif_asociatie %} asociației + {% include suma.html n=b.tarif_imgfl %} IMGFL</span><span lang="ru">{% include suma.html n=b.tarif_asociatie %} ассоциации + {% include suma.html n=b.tarif_imgfl %} IMGFL</span></span></li>
-      <li class="key"><span class="k"><span lang="ro">Fondul de reparație</span><span lang="ru">Фонд ремонта</span></span><span class="v">{% include suma.html n=fond_m2 %} <span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></span><span class="s"><span lang="ro">cont separat; {% include suma.html n=fond_lunar %} lei pe lună pentru tot blocul; <a href="{{ site.baseurl }}/fond.html">raportul fondului</a></span><span lang="ru">отдельный счёт; {% include suma.html n=fond_lunar %} лей в месяц на весь дом; <a href="{{ site.baseurl }}/fond.html">отчёт фонда</a></span></span></li>
       <li><span class="k"><span lang="ro">Asociația, pe an</span><span lang="ru">Ассоциация, в год</span></span><span class="v">{% include suma.html n=anual %} <span lang="ro">lei</span><span lang="ru">лей</span></span><span class="s"><span lang="ro">{{ b.apartamente }} de apartamente, 12&nbsp;779,5 m²</span><span lang="ru">{{ b.apartamente }} квартиры, 12 779,5 м²</span></span></li>
-      <li><span class="k"><span lang="ro">Exemplu: 50 m², 2 persoane</span><span lang="ru">Пример: 50 м², 2 человека</span></span><span class="v">{% include suma.html n=ex %} <span lang="ro">lei/lună</span><span lang="ru">лей/мес.</span></span><span class="s"><a href="{{ site.baseurl }}/apartament.html#cotizatie"><span lang="ro">Calculați pentru apartamentul dvs.</span><span lang="ru">Рассчитать для своей квартиры</span></a></span></li>
+      <li class="key"><span class="k"><span lang="ro">Fondul de reparație</span><span lang="ru">Фонд ремонта</span></span><span class="v">{% include suma.html n=fond_m2 %} <span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></span><span class="s"><span lang="ro">{% include suma.html n=fond_lunar %} lei pe lună pentru tot blocul; <a href="#fond">raportul fondului</a></span><span lang="ru">{% include suma.html n=fond_lunar %} лей в месяц на весь дом; <a href="#fond">отчёт фонда</a></span></span></li>
     </ul>
 
     <div class="money">
@@ -34,63 +41,47 @@ actualizat: 2026-12-06
         <li{% if c.cheie %} class="key"{% endif %}><span class="lbl"><span lang="ro">{{ c.ro }}</span><span lang="ru">{{ c.ru }}</span></span><span class="val">{{ c.din_100 }} <span lang="ro">lei</span><span lang="ru">лей</span></span><span class="bar" style="width:{{ c.lei_m2 | divided_by: b.tarif_asociatie | times: 100 | round: 2 }}%"></span></li>
 {%- endfor %}
       </ol>
+      <p class="hint"><span lang="ro">Suma către IMGFL ({% include suma.html n=b.tarif_imgfl %} lei/m²), ascensorul și deșeurile nu intră în această împărțire: le stabilesc prestatorii.</span><span lang="ru">Сумма для IMGFL ({% include suma.html n=b.tarif_imgfl %} лей/м²), лифт и отходы сюда не входят: их устанавливают поставщики.</span></p>
     </div>
 
-    <h3 lang="ro">Cum se ajunge la {% include suma.html n=b.tarif_asociatie %} lei pe m²</h3>
-    <h3 lang="ru">Как получается {% include suma.html n=b.tarif_asociatie %} лей за м²</h3>
-    <div class="tbl-wrap" tabindex="0" role="region" aria-label="Bugetul asociației / Бюджет ассоциации">
-    <table class="tbl">
-      <thead><tr><th><span lang="ro">Ce</span><span lang="ru">Статья</span></th><th class="num">lei/m²</th><th class="num"><span lang="ro">Pe lună (lei)</span><span lang="ru">В месяц (лей)</span></th><th class="num"><span lang="ro">Pe an (lei)</span><span lang="ru">В год (лей)</span></th></tr></thead>
-      <tbody>
+    <details class="tabel">
+      <summary><span lang="ro">Cum se ajunge la {% include suma.html n=b.tarif_asociatie %} lei pe m² (tabelul pe lună și pe an)</span><span lang="ru">Как получается {% include suma.html n=b.tarif_asociatie %} лей за м² (таблица по месяцам и за год)</span></summary>
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="Bugetul asociației / Бюджет ассоциации">
+      <table class="tbl">
+        <thead><tr><th><span lang="ro">Ce</span><span lang="ru">Статья</span></th><th class="num">lei/m²</th><th class="num"><span lang="ro">Pe lună (lei)</span><span lang="ru">В месяц (лей)</span></th><th class="num"><span lang="ro">Pe an (lei)</span><span lang="ru">В год (лей)</span></th></tr></thead>
+        <tbody>
 {%- for c in b.componente %}
-        <tr><td><span lang="ro">{{ c.ro }}</span><span lang="ru">{{ c.ru }}</span></td><td class="num">{% include suma.html n=c.lei_m2 %}</td><td class="num">{% include suma.html n=c.lunar_anexa %}</td><td class="num">{% include suma.html n=c.anual_anexa %}</td></tr>
+          <tr><td><span lang="ro">{{ c.ro }}</span><span lang="ru">{{ c.ru }}</span></td><td class="num">{% include suma.html n=c.lei_m2 %}</td><td class="num">{% include suma.html n=c.lunar_anexa %}</td><td class="num">{% include suma.html n=c.anual_anexa %}</td></tr>
+{%- endfor %}
+        </tbody>
+      </table>
+      </div>
+      <p class="hint"><span lang="ro">Fiecare cheltuială pe an, împărțită la 12 luni și la suprafața blocului, dă partea ei pe m². Sumele din tabel sunt cele din Anexa nr. 1, calculată pentru 12&nbsp;700 m²; la suprafața reală din registrul cadastral (12&nbsp;779,5 m²) plățile lunare însumează {% include suma.html n=lunar %} lei.</span><span lang="ru">Каждый годовой расход, делённый на 12 месяцев и на площадь дома, даёт свою долю на м². Суммы в таблице — из Приложения № 1, рассчитанного на 12 700 м²; при реальной площади по кадастру (12 779,5 м²) ежемесячные платежи составляют {% include suma.html n=lunar %} лей.</span></p>
+    </details>
+  </section>
+
+  <section id="fond" aria-labelledby="fond-h">
+    <h2 id="fond-h"><span lang="ro">Fondul de reparație și dezvoltare</span><span lang="ru">Фонд ремонта и развития</span></h2>
+    <p lang="ro">Din fiecare factură, {% include suma.html n=fond_m2 %} lei/m² merg într-un cont bancar separat al asociației: planificat {% include suma.html n=fond_lunar %} lei pe lună, {% include suma.html n=fond_anual %} lei pe an. Din el se plătesc numai lucrările din lege: reparații ale părților comune și dezvoltarea blocului (Legea nr.&nbsp;187/2022, art.&nbsp;54 alin.&nbsp;(7) și art.&nbsp;55). Aici se publică o dată pe trimestru cât a intrat, cât s-a cheltuit și pe ce.</p>
+    <p lang="ru">С каждого счёта {% include suma.html n=fond_m2 %} лей/м² поступают на отдельный банковский счёт ассоциации: по плану {% include suma.html n=fond_lunar %} лей в месяц, {% include suma.html n=fond_anual %} лей в год. С него оплачиваются только работы, предусмотренные законом: ремонт общих частей и развитие дома (Закон № 187/2022, ч. (7) ст. 54 и ст. 55). Здесь раз в квартал публикуется, сколько поступило, сколько потрачено и на что.</p>
+{%- assign f = site.data.fond %}
+{%- if f and f.trimestre and f.trimestre.size > 0 %}
+    <div class="tbl-wrap fond-tbl">
+    <table class="tbl stack-sm">
+      <thead><tr><th scope="col"><span lang="ro">Trimestrul</span><span lang="ru">Квартал</span></th><th scope="col" class="num"><span lang="ro">Încasat</span><span lang="ru">Поступило</span></th><th scope="col" class="num"><span lang="ro">Cheltuit</span><span lang="ru">Потрачено</span></th><th scope="col" class="num"><span lang="ro">Sold</span><span lang="ru">Остаток</span></th></tr></thead>
+      <tbody>
+{%- for t in f.trimestre reversed %}
+        <tr><td>{{ t.trimestru }}</td><td class="num" data-ro="Încasat" data-ru="Поступило">{% include suma.html n=t.incasat %}</td><td class="num" data-ro="Cheltuit" data-ru="Потрачено">{% include suma.html n=t.cheltuit %}</td><td class="num" data-ro="Sold" data-ru="Остаток">{% include suma.html n=t.sold %}</td></tr>
 {%- endfor %}
       </tbody>
     </table>
     </div>
-    <p class="hint"><span lang="ro">Fiecare cheltuială pe an, împărțită la 12 luni și la suprafața blocului, dă partea ei pe m². Sumele din tabel sunt cele din Anexa nr. 1, calculată pentru 12&nbsp;700 m²; la suprafața reală din registrul cadastral (12&nbsp;779,5 m²) plățile lunare însumează {% include suma.html n=lunar %} lei.</span><span lang="ru">Каждый годовой расход, делённый на 12 месяцев и на площадь дома, даёт свою долю на м². Суммы в таблице — из Приложения № 1, рассчитанного на 12 700 м²; при реальной площади по кадастру (12 779,5 м²) ежемесячные платежи составляют {% include suma.html n=lunar %} лей.</span></p>
-  </section>
-
-  <section aria-labelledby="factura-h">
-    <h2 id="factura-h"><span lang="ro">Factura explicată, rând cu rând</span><span lang="ru">Счёт — строка за строкой</span></h2>
-    <p class="hint"><span lang="ro">Mai jos sunt părțile facturii. Denumirea exactă a fiecărui rând se adaugă aici după prima factură a asociației.</span><span lang="ru">Ниже — части счёта. Точные названия строк добавятся здесь после первого счёта ассоциации.</span></p>
-    <ul class="bill-lines">
-      <li class="key"><strong><span lang="ro">Asociația — {% include suma.html n=b.tarif_asociatie %} lei/m²</span><span lang="ru">Ассоциация — {% include suma.html n=b.tarif_asociatie %} лей/м²</span></strong>
-        <span lang="ro">După suprafața apartamentului. Contribuția la fondul de reparație și dezvoltare ({% include suma.html n=fond_m2 %} lei/m²) apare pe un rând separat și merge într-un cont bancar separat, folosit numai pentru scopurile din lege (Legea nr.&nbsp;187/2022, art.&nbsp;54 alin.&nbsp;(7) și art.&nbsp;55).</span>
-        <span lang="ru">По площади квартиры. Взнос в фонд ремонта и развития ({% include suma.html n=fond_m2 %} лей/м²) указывается отдельной строкой и идёт на отдельный банковский счёт, который используется только на цели, указанные в законе (Закон № 187/2022, ч. (7) ст. 54 и ст. 55).</span></li>
-      <li><strong>IMGFL — {% include suma.html n=b.tarif_imgfl %} <span lang="ro">lei/m²</span><span lang="ru">лей/м²</span></strong>
-        <span lang="ro">Întreprinderea Municipală de Gestionare a Fondului Locativ. Pe factura IMGFL apare ca două rânduri:{% for r in b.imgfl_randuri %} „{{ r.factura }}” ({% include suma.html n=r.lei_m2 %} lei/m²){% unless forloop.last %} și{% endunless %}{% endfor %}.</span>
-        <span lang="ru">Муниципальное предприятие по управлению жилищным фондом. В счёте IMGFL — две строки:{% for r in b.imgfl_randuri %} «{{ r.factura }}» ({% include suma.html n=r.lei_m2 %} лей/м²){% unless forloop.last %} и{% endunless %}{% endfor %}.</span></li>
-{%- for p in b.pe_persoana %}
-      <li><strong><span lang="ro">{{ p.ro }} — {% include suma.html n=p.lei %} lei pe persoană</span><span lang="ru">{{ p.ru }} — {% include suma.html n=p.lei %} лей за человека</span></strong>
-        <span lang="ro">Rândul „{{ p.factura }}”. Se plătește după numărul de persoane, nu după suprafață (Hotărârea Guvernului nr.&nbsp;281/2024, pct.&nbsp;87 și 94); tariful îl stabilește prestatorul, nu bugetul asociației.</span>
-        <span lang="ru">Строка «{{ p.factura }}». Оплачивается по числу жильцов, а не по площади (Постановление Правительства № 281/2024, п. 87 и 94); тариф устанавливает поставщик, а не бюджет ассоциации.</span></li>
-{%- endfor %}
-      <li><strong><span lang="ro">Radio — {% include suma.html n=b.radio %} lei</span><span lang="ru">Радио — {% include suma.html n=b.radio %} лей</span></strong>
-        <span lang="ro">Numai dacă aveți punct de radio.</span><span lang="ru">Только если у вас есть радиоточка.</span></li>
-    </ul>
-    <p class="hint"><span lang="ro">Tarifele pe persoană și pentru radio sunt cele de pe {{ b.sursa_tarife.ro }}. Cine este scutit de plata ascensorului stabilește Guvernul (Hotărârea nr.&nbsp;281/2024, pct.&nbsp;88–89), nu asociația.</span><span lang="ru">Тарифы за человека и за радио — из {{ b.sursa_tarife.ru }}. Кто освобождён от оплаты лифта, определяет Правительство (Постановление № 281/2024, п. 88–89), а не ассоциация.</span></p>
-  </section>
-
-  <section id="plati" aria-labelledby="plati-h">
-    <h2 id="plati-h"><span lang="ro">Cum plătesc?</span><span lang="ru">Как оплатить?</span></h2>
-    <ul class="paylist" lang="ro">
-      <li><strong>Plătiți după factura lunară a asociației.</strong> Pe factură sunt suma pentru apartamentul dvs., termenul de plată și datele bancare ale asociației.</li>
-      <li><strong>Datele bancare nu se publică pe site.</strong> Le găsiți pe factură; le puteți cere și la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</li>
-      <li>Data primei facturi se anunță pe canalul Viber „Anunțuri APC Deleanu 3” și pe panoul informativ din scară.</li>
-    </ul>
-    <ul class="paylist" lang="ru">
-      <li><strong>Оплачивайте по ежемесячному счёту ассоциации.</strong> В счёте указаны сумма для вашей квартиры, срок оплаты и банковские реквизиты ассоциации.</li>
-      <li><strong>Банковские реквизиты на сайте не публикуются.</strong> Они есть в счёте; их также можно запросить по адресу <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</li>
-      <li>О первом счёте сообщим в Viber-канале «Anunțuri APC Deleanu 3» и на информационном стенде в подъезде.</li>
-    </ul>
-    <div class="warn">
-      <svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-alert-triangle"/></svg>
-      <div>
-        <strong lang="ro">Atenție la înșelăciuni</strong><strong lang="ru">Осторожно, мошенники</strong>
-        <p lang="ro">Datele bancare oficiale sunt numai cele de pe factura lunară a asociației. Asociația nu vă cere niciodată să plătiți pe un card sau într-un cont primit prin telefon, SMS sau Viber și nu trimite linkuri de plată. Dacă cineva vă cere bani în numele asociației, nu plătiți: întrebați un membru al Consiliului sau scrieți-ne la <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</p>
-        <p lang="ru">Официальные банковские реквизиты — только те, что указаны в ежемесячном счёте ассоциации. Ассоциация никогда не просит перевести деньги на карту или счёт, присланные по телефону, SMS или Viber, и не присылает ссылки для оплаты. Если кто-то просит у вас деньги от имени ассоциации, не платите: спросите члена Совета или напишите нам на <a href="mailto:apc.deleanu3@gmail.com">apc.deleanu3@gmail.com</a>.</p>
-      </div>
+{%- else %}
+    <div class="card">
+      <p lang="ro"><strong>Contul bancar separat al fondului nu este încă deschis.</strong> Primul raport (cât a intrat, cât s-a cheltuit și soldul) apare aici după primul trimestru de la deschiderea contului. Anunțul se face și pe canalul Viber „Anunțuri APC Deleanu 3”.</p>
+      <p lang="ru"><strong>Отдельный банковский счёт фонда ещё не открыт.</strong> Первый отчёт (сколько поступило, сколько потрачено и остаток) появится здесь после первого квартала с момента открытия счёта. Об этом сообщат и в Viber-канале «Anunțuri APC Deleanu 3».</p>
     </div>
+{%- endif %}
+    <p><a class="more" href="{{ site.baseurl }}/calculator.html"><svg class="ic" aria-hidden="true"><use xlink:href="{{ site.baseurl }}/assets/icons.svg?v={{ site.versiune }}#i-tool"/></svg><span lang="ro">Lucrările aprobate și partea fiecărui apartament</span><span lang="ru">Утверждённые работы и доля каждой квартиры</span></a></p>
   </section>
   </main>

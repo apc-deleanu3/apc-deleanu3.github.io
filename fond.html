@@ -1,47 +1,18 @@
 ---
-layout: baza
-title: Fondul de reparație
-description: "Fondul de reparație și dezvoltare al blocului de pe str. Liviu Deleanu 3: cât intră, cât s-a cheltuit și pe ce, soldul contului."
-meniu: bani
-actualizat: 2026-12-06
+layout: null
 ---
-{%- assign b = site.data.bani -%}
-{%- assign fond_m2 = b.componente[0].lei_m2 -%}
-{%- assign fond_lunar = b.suprafata_m2 | times: fond_m2 -%}
-{%- assign fond_anual = fond_lunar | times: 12 -%}
-  <main id="main" tabindex="-1">
-  <h1 lang="ro">Fondul de reparație și dezvoltare</h1>
-  <h1 lang="ru">Фонд ремонта и развития</h1>
-  <p lang="ro">Din fiecare factură, {% include suma.html n=fond_m2 %} lei/m² merg într-un cont bancar separat al asociației. Din el se plătesc numai lucrările din lege: reparații ale părților comune și dezvoltarea blocului (Legea nr.&nbsp;187/2022, art.&nbsp;54 alin.&nbsp;(7) și art.&nbsp;55). După deschiderea contului, aici se publică o dată pe trimestru cât a intrat, cât s-a cheltuit și pe ce.</p>
-  <p lang="ru">С каждого счёта {% include suma.html n=fond_m2 %} лей/м² поступают на отдельный банковский счёт ассоциации. С него оплачиваются только работы, предусмотренные законом: ремонт общих частей и развитие дома (Закон № 187/2022, ч. (7) ст. 54 и ст. 55). После открытия счёта здесь раз в квартал будет публиковаться, сколько поступило, сколько потрачено и на что.</p>
-
-  <ul class="kpis">
-    <li class="key"><span class="k"><span lang="ro">Intră pe lună, planificat</span><span lang="ru">Поступает в месяц, по плану</span></span><span class="v">{% include suma.html n=fond_lunar %} <span lang="ro">lei</span><span lang="ru">лей</span></span><span class="s"><span lang="ro">{% include suma.html n=fond_anual %} lei pe an</span><span lang="ru">{% include suma.html n=fond_anual %} лей в год</span></span></li>
-  </ul>
-{%- assign f = site.data.fond %}
-{%- if f and f.trimestre and f.trimestre.size > 0 %}
-  <h2 lang="ro">Pe trimestre</h2>
-  <h2 lang="ru">По кварталам</h2>
-  <div class="tbl-wrap fond-tbl">
-  <table class="tbl stack-sm">
-    <thead><tr><th scope="col"><span lang="ro">Trimestrul</span><span lang="ru">Квартал</span></th><th scope="col" class="num"><span lang="ro">Încasat</span><span lang="ru">Поступило</span></th><th scope="col" class="num"><span lang="ro">Cheltuit</span><span lang="ru">Потрачено</span></th><th scope="col" class="num"><span lang="ro">Sold</span><span lang="ru">Остаток</span></th></tr></thead>
-    <tbody>
-{%- comment %} trimestre se scriu în fond.json de la cel mai vechi; pe pagină cel mai recent e sus {% endcomment %}{%- for t in f.trimestre reversed %}
-      <tr><td>{{ t.trimestru }}</td><td class="num" data-ro="Încasat" data-ru="Поступило">{% include suma.html n=t.incasat %}</td><td class="num" data-ro="Cheltuit" data-ru="Потрачено">{% include suma.html n=t.cheltuit %}</td><td class="num" data-ro="Sold" data-ru="Остаток">{% include suma.html n=t.sold %}</td></tr>
-{%- endfor %}
-    </tbody>
-  </table>
-  </div>
-
-  <h2 lang="ro">Pe ce s-a cheltuit</h2>
-  <h2 lang="ru">На что потрачено</h2>
-  <p lang="ro">Fiecare plată din fond are o hotărâre a adunării sau a Consiliului în spate. Lucrările aprobate și stadiul lor sunt în <a href="{{ site.baseurl }}/#reparatii">lista reparațiilor</a>.</p>
-  <p lang="ru">За каждым платежом из фонда стоит решение собрания или Совета. Утверждённые работы и их состояние — в <a href="{{ site.baseurl }}/#reparatii">списке ремонтов</a>.</p>
-{%- else %}
-  <div class="card">
-    <p lang="ro"><strong>Contul bancar separat al fondului nu este încă deschis.</strong> Primul raport (cât a intrat, cât s-a cheltuit și soldul) apare aici după primul trimestru de la deschiderea contului. Anunțul se face și pe canalul Viber „Anunțuri APC Deleanu 3”.</p>
-    <p lang="ru"><strong>Отдельный банковский счёт фонда ещё не открыт.</strong> Первый отчёт (сколько поступило, сколько потрачено и остаток) появится здесь после первого квартала с момента открытия счёта. Об этом сообщат и в Viber-канале «Anunțuri APC Deleanu 3».</p>
-  </div>
-{%- endif %}
-  <p><a href="{{ site.baseurl }}/bani.html"><span lang="ro">Tot bugetul asociației</span><span lang="ru">Весь бюджет ассоциации</span></a></p>
-  </main>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% include csp.html %}
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ site.baseurl }}/bani.html#fond">
+<title>Fondul de reparație | APC Deleanu 3</title>
+<link rel="canonical" href="{{ '/bani.html' | absolute_url }}">
+</head>
+<body>
+<p>Pagina s-a mutat: <a href="{{ site.baseurl }}/bani.html#fond">Fondul de reparație</a>. · Страница переехала: <a href="{{ site.baseurl }}/bani.html#fond">Фонд ремонта</a>.</p>
+</body>
+</html>

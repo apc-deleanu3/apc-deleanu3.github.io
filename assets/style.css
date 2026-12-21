@@ -129,11 +129,6 @@ section { padding: 2rem 0; border-top: 1px solid var(--line); }
 .facade .win { fill: var(--paper); }
 .facade .door { fill: var(--green); }
 .facade .ground { stroke: var(--ink); stroke-width: 2; }
-.scari { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); list-style: none; margin: .4rem 0 0; padding: 0; text-align: center; }
-.scari li { font-weight: 700; color: var(--muted); padding: .15rem 0; border-radius: 999px; }
-.scari li.mine { background: var(--green); color: var(--on-green); }
-.scari .w { font-weight: 400; }
-@media (max-width: 520px) { .scari .w { display: none; } }
 
 /* vote notice */
 .notice { background: var(--pin-tint); border: 1px solid var(--pin); border-left-width: 6px; border-radius: var(--radius-lg); padding: 1.1rem 1.2rem 1.2rem; margin: 0 0 1.5rem; }
@@ -176,18 +171,6 @@ section { padding: 2rem 0; border-top: 1px solid var(--line); }
 .field label { display: block; font-weight: 700; margin-bottom: .35rem; }
 .field input, .field select { font: 700 1.35rem var(--sans); height: 3.25rem; width: 11ch; max-width: 100%; padding: .4rem .7rem; border: 2px solid var(--line-strong); border-radius: var(--radius); background: var(--paper); color: var(--ink); }
 .hint { color: var(--muted); font-size: 1rem; margin: .4rem 0 0; }
-.result { margin-top: .9rem; }
-.result .who { font-weight: 700; margin: 0; }
-.result .big { font-family: var(--serif); font-weight: 700; font-size: 2.2rem; line-height: 1.15; margin: .3rem 0 0; }
-.result .big small { font-family: var(--sans); font-weight: 400; font-size: 1.05rem; color: var(--muted); }
-.result .split { color: var(--muted); margin: .25rem 0 0; }
-.result .err { color: var(--danger); font-weight: 700; margin: 0; }
-.result .plus { font-weight: 700; margin: .35rem 0 0; }
-.result .bill { list-style: none; margin: .6rem 0 0; padding: .5rem 0 0; border-top: 1px dashed var(--line-strong); display: grid; gap: .45rem; }
-.result .bill li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; align-items: baseline; }
-.result .bill .grp { display: block; color: var(--muted); font-size: .95rem; }
-.result .bill .val { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.field-next { margin-top: 1rem; }
 .ap-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .6rem; }
 .ap-pick[hidden] { display: none; }
 .ap-pick .q { font-weight: 700; margin-right: .2rem; }
@@ -199,12 +182,6 @@ details.alt .field { margin-top: .5rem; }
 
 /* where the money goes: one hue for the repair fund, grey for the rest; every value labelled */
 .money h3 { margin-top: 0; }
-details.money > summary { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 2.75rem; cursor: pointer; list-style: none; }
-details.money > summary::-webkit-details-marker { display: none; }
-details.money > summary h3 { margin: 0; }
-details.money > summary .ic { color: var(--green); transition: transform .15s; }
-details.money[open] > summary .ic { transform: rotate(90deg); }
-details.money[open] > summary { margin-bottom: .4rem; }
 .money .sub { color: var(--muted); margin: 0 0 .8rem; }
 .money ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
 .money li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .15rem .75rem; align-items: baseline; }
@@ -524,10 +501,6 @@ section.first { border-top: 0; padding-top: .5rem; }
 .kpis .k { color: var(--muted); font-size: 1rem; }
 .kpis .v { font-family: var(--serif); font-weight: 700; font-size: 1.5rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .kpis .s { font-size: .95rem; color: var(--muted); }
-.bill-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
-.bill-lines li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: .8rem 1rem; }
-.bill-lines li.key { border-color: var(--green); }
-.bill-lines strong { display: block; margin-bottom: .2rem; }
 
 /* PLACEHOLDER: a fact or a decision is still missing. Nothing with class "ph" may go live:
    the preview lists them, and README says how to check before publishing. */
@@ -547,7 +520,7 @@ div.ph, p.ph, section.ph, li.ph { display: block; padding: .6rem .8rem; margin: 
   a { color: #000; }
   .call .num { color: #000; }
   /* keep the bars and the building drawing even when "background graphics" is off */
-  .money .bar, .meter, .meter .fill, .facade, .scari li.mine, .doc blockquote { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .money .bar, .meter, .meter .fill, .facade, .doc blockquote { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .money .bar { background: #777; }
   .money li.key .bar { background: #111; }
   .doc table.stack tr { break-inside: avoid; }
@@ -559,7 +532,7 @@ div.ph, p.ph, section.ph, li.ph { display: block; padding: .6rem .8rem; margin: 
 }
 
 /* very large system text sizes: long words and addresses wrap instead of pushing the page sideways */
-.btn, .warn a, .doc-link .t, #dues-out p, #ap-info, .call .who { overflow-wrap: anywhere; }
+.btn, .warn a, .doc-link .t, .factura-card .who, #ap-info, .call .who { overflow-wrap: anywhere; }
 
 /* Anunțuri */
 /* anunturi.html: fiecare anunț e o fișă separată (Art, 21.12.2026: „nu ca un singur articol”);
@@ -824,12 +797,6 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
 
 /* ---- Varianta G: „Apartamentul meu” (apartament.html) și cardul spre ea de pe prima pagină ---- */
 .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 1.2rem; }
-.ap-more { margin: 1.5rem 0; align-items: start; }
-.ap-more .card h2, .ap-ag h2 { font-size: 1.25rem; }
-.ap-more .facade { margin-top: .3rem; }
-#sc-out { margin: .6rem 0 0; }
-.ap-ag { margin: 0 0 1.75rem; }
-.ap-ag .who { font-weight: 700; margin: 0 0 .3rem; }
 .ap-link { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) auto; gap: .8rem; align-items: center; padding: .8rem .9rem; background: var(--green-tint); border: 1px solid transparent; border-radius: 14px; color: var(--ink); text-decoration: none; line-height: 1.3; }
 .ap-link:hover { border-color: var(--green); }
 .ap-link .ap-ic { display: flex; align-items: center; justify-content: center; width: 3.2rem; height: 3.2rem; border-radius: 10px; background: var(--green); color: var(--on-green); }
@@ -915,3 +882,38 @@ html.head-mic .site-head { top: calc(-1 * var(--head-fold, 0px)); box-shadow: 0 
 @keyframes bloc-ninsoare { 0% { transform: translate(0, 0); } 50% { transform: translate(9px, 150px); } 100% { transform: translate(0, 300px); } }
 @media (prefers-reduced-motion: reduce) { .bloc *, .bloc .ninsoare circle { animation: none !important; } }
 @media print { .bloc-scena { display: none; } }
+
+/* ---- Art, 21.12.2026 (varianta B): „Eu” = factura apartamentului (apartament.html), „Bani” = bugetul blocului și fondul de reparație (bani.html) ---- */
+.plata-grid { align-items: start; margin-bottom: 1.75rem; }
+.ap-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+.ap-fields .field input { width: 100%; max-width: 9rem; }
+.ap-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .8rem; align-items: center; margin-bottom: .3rem; }
+.ap-head h2 { margin: 0; }
+.ap-head .facade { width: 8rem; height: auto; }
+.factura-card h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
+.factura-card .who { font-weight: 700; margin: 0; }
+.factura-card .big { font-family: var(--serif); font-weight: 700; font-size: 2.2rem; line-height: 1.15; margin: .2rem 0 .3rem; font-variant-numeric: tabular-nums; }
+.factura-card .big small { font-family: var(--sans); font-weight: 400; font-size: 1rem; color: var(--muted); }
+.factura-card .err { color: var(--danger); font-weight: 700; margin: 0; }
+#ap-ask { margin: 0 0 .4rem; }
+.factura { list-style: none; margin: .5rem 0 .6rem; padding: 0; border-top: 1px dashed var(--line-strong); }
+.factura li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .75rem; align-items: baseline; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.factura .r { min-width: 0; }
+.factura b { display: block; }
+.factura .d, .factura .calc { display: block; color: var(--muted); font-size: .95rem; line-height: 1.35; }
+.factura .calc:empty { display: none; }
+.factura .calc { font-variant-numeric: tabular-nums; }
+.factura .val { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; }
+.factura li:not(.has) .val { font-weight: 400; color: var(--muted); }
+.factura li.sub { margin-left: 1rem; padding: .45rem .6rem; border-bottom: 0; border-left: 3px solid var(--green); background: var(--green-tint); border-radius: 0 var(--radius) var(--radius) 0; margin-bottom: .2rem; }
+.factura li.sub b { font-weight: 600; }
+.plati-grid { align-items: start; }
+.plati-grid .warn { margin-top: .3rem; }
+.ap-next { margin-top: 1.5rem; }
+/* Bani */
+.kpis-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 760px) { .kpis-3 { grid-template-columns: minmax(0, 1fr); } }
+.kpis a.kpi-link { color: inherit; }
+.bani-eu { margin: 0 0 1.6rem; }
+details.tabel { margin-top: 1rem; }
+details.tabel > summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; font-weight: 700; color: var(--green-dark); }
